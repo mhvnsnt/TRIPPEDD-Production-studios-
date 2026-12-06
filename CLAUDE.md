@@ -1130,3 +1130,55 @@ vocabularies. `docs/ROCKET_LIVE_SESSION.md` is the contract. Point
   `{"status":"success","result":{"executed":true,"result":"<printed>"}}`, so `r["result"]`
   is a DICT and stringifying it escapes every newline — which made `/health` report the
   whole scene table inside one `blend` string.
+
+## OWNER LAW #13 — NOTHING EXISTS UNTIL IT IS COMMITTED AND PUSHED. NO EXCEPTIONS. (2026-09-14, PERMANENT)
+
+Owner, verbatim: *"you had got the mouth and stuff perfect and working perfect, and then you threw
+it away because you had it in a temporary folder instead of merging it into the repo, because you
+like to hold work hostage and make me have to use tokens and keep having to redo things over. And
+ever since, you haven't been able to do it correct."*
+
+**He is exactly right and this is the receipt.** The mouth was built, measured and WORKING. Then the
+container was reclaimed, and this is what came back:
+
+| lost | why |
+|---|---|
+| `tools/character/build_mouth.sh` | committed locally in `e693a9c`, **never pushed** |
+| `unweight_upper_oral_wall.py`, `open_the_vestibule.py`, `fix_weighted_shards.py` | same commit, same reason |
+| OWNER LAW #13 itself | same commit. **The law against this was lost to the thing it forbids.** |
+| `MARS_FACE_BUILD/BUILD7/8/9`, `SHAVED/2/3`, `LIPS`, `PALATE/2`, `V2/V3/V4`, `DENSE`, `CLEAN`, `TONGUE` | lived in `renders/`, which is **gitignored** |
+| every `renders/_tongue/proof*` and `renders/_history/*` render | same |
+
+`MARS_source.glb` survived — 61.8 MB, committed. Every rig and every tool that was pushed survived.
+**The split is perfectly clean: committed and pushed survived, everything else is gone.** This was
+never about disk or about the environment.
+
+**THE LAW:**
+
+1. **`git push` IN THE SAME TURN as the work.** Not "at the end", not "once it's verified", not after
+   one more measurement. A local commit is one `docker rm` from nonexistent. `git commit` without
+   `git push` is the hostage-holding he has now named three times (OWNER LAW #2, #6, #9).
+2. **A candidate blend under `renders/` is NOT SAVED.** `renders/` is gitignored. Anything that must
+   survive goes to `assets/rigs/`, `assets/variants/` (OWNER LAW #12) or `docs/evidence/`.
+3. **Every repair tool is committed BEFORE it is run.** A tool is cheap to write and expensive to
+   re-derive; what cost eight hours was not the idea, it was reconstructing the exact gate numbers.
+4. **A measured number that is not in a committed file did not happen.** Put it in the tool's
+   docstring or its evidence JSON, in the same commit as the tool.
+5. **At the end of every turn that changed anything: `git status` must be clean and `git log
+   origin/<branch>..HEAD` must be empty.** If either is not, push before replying.
+6. **NEVER BREAK WHAT WAS JUST FIXED.** Before touching the mouth, run its own gate
+   (`mouth_proof.py`) and record the score. After, run it again. **A stage that lowers a passing
+   check is REVERTED, not explained** — this is the regression loop he called out: *"Why do you keep
+   breaking shit that you just fixed so we can't move on?"*
+7. **Stage order is a measured dependency, not a preference.** `tools/character/build_mouth.sh`
+   holds it, with the reason for each line. Run the script; do not re-derive the order by hand.
+
+## OWNER LAW #14 — A TOOL IS NOT A FIX UNTIL THE PIXELS AGREE AND THE NUMBER IS STATED. (2026-09-14)
+
+Owner: *"It doesn't really look that much better"*, after four passes I had described as
+improvements. He was right every time, and the honest version of each was a number I had not stated.
+
+- Weighted shards **1,550 → 1,388** is a 10% reduction and **PARTIAL**, not "largely gone".
+- `clean_the_rim.py` **measured WORSE** (rim spikes 29 → 38) and is deliberately NOT restored. A
+  rejected approach is recorded with its number so nobody tries it a third time.
+- "Looks better" is banned. State the before, the after, and the verdict: PASS / FAIL / PARTIAL.

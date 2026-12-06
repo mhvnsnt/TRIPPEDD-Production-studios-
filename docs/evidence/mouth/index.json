@@ -11,68 +11,69 @@
   },
   "qc": {
     "physical": {
-      "verified": true,
+      "verified": false,
       "checks": [
         {
           "check": "REST reads as a closed mouth",
-          "pass": true,
-          "detail": "cavity 0.6% + tongue 0.0% of the mouth area"
+          "pass": false,
+          "detail": "cavity 1.3% + tongue 0.1% of the mouth area"
         },
         {
           "check": "REST shows at most a hint of upper teeth",
           "pass": true,
-          "detail": "teeth 0.0%"
+          "detail": "teeth 0.8%"
         },
         {
           "check": "OPEN parts the lips",
           "pass": true,
-          "detail": "gap 11.13% of head height vs 0.00% at rest"
+          "detail": "gap 10.71% of head height vs 0.00% at rest"
         },
         {
           "check": "WIDE shows real teeth",
           "pass": true,
-          "detail": "teeth 4.8%"
+          "detail": "teeth 8.7%"
         },
         {
           "check": "WIDE shows the tongue",
           "pass": true,
-          "detail": "tongue 7.8%"
+          "detail": "tongue 8.4%"
         },
         {
           "check": "WIDE shows cavity behind them",
           "pass": true,
-          "detail": "cavity 28.3%"
+          "detail": "cavity 28.5%"
         },
         {
           "check": "OH and EE are different mouths",
           "pass": true,
-          "detail": "OH gap 0.0834 vs EE gap 0.0394"
+          "detail": "OH gap 0.0834 vs EE gap 0.0359"
         },
         {
           "check": "MM closes the mouth",
           "pass": true,
-          "detail": "cavity 0.0%"
+          "detail": "cavity 0.2%"
         }
       ],
       "engine": "BLENDER_EEVEE_NEXT",
-      "samples": 48
+      "samples": 64
     },
     "visual": {
-      "verdict": "FAIL",
-      "reviewer": "creator",
-      "notes": "Lower arch reads as a mouthguard, upper as a plate edge; cavity still shows flat side walls; tongue is a smooth blob. Structure correct, asset quality not.",
+      "verdict": "PENDING",
+      "reviewer": "",
+      "notes": "",
       "rule": "VISUAL_FAIL outranks a passing physical gate. PENDING is not PASS."
     },
-    "status": "VISUAL_FAIL"
+    "status": "FAIL"
   },
   "frames": [
     {
       "frame": "01_REST_front.png",
+      "publishedSha256": "36edb7110d4e7520b20b5149af34f632239eb43c2d28fcb8792e8bc46520a9ad",
       "repoPath": "docs/evidence/mouth/01_REST_front.png",
       "productionPath": "renders/_mouth_proof/01_REST_front.png",
-      "sha256": "860582576b68a18cdc1c665f6ceafb91bd242df78944d29308bbcb3ba78efebc",
-      "sourceSha8": "86058257",
-      "bytes": 887418,
+      "sha256": "5f011ed3996925607e4abb21649fba945aea695c35ae43914ea4a8445302680d",
+      "sourceSha8": "5f011ed3",
+      "bytes": 898715,
       "renderedPx": [
         900,
         900
@@ -93,15 +94,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/01_REST_front.png"
     },
     {
       "frame": "01_REST_mouth.png",
+      "publishedSha256": "73c223a4d955c4dae1aa8ec85ee1a1d616862e69ecfcd9b062f99666a029ff78",
       "repoPath": "docs/evidence/mouth/01_REST_mouth.png",
       "productionPath": "renders/_mouth_proof/01_REST_mouth.png",
-      "sha256": "4627a9b2f0e593bb7e7d3c424e54814d757f719d964c813b6fe1af3398ef4b5b",
-      "sourceSha8": "4627a9b2",
-      "bytes": 830476,
+      "sha256": "159c840452fb3150e3760109984fd9f93816e3726d98625d5c670974f2c0659f",
+      "sourceSha8": "159c8404",
+      "bytes": 846553,
       "renderedPx": [
         900,
         900
@@ -122,15 +125,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/01_REST_mouth.png"
     },
     {
       "frame": "01_REST_profile.png",
+      "publishedSha256": "2f011c97a9707052ea120bd3c9143c147e162da6a830c30e143b4f93671e5f9e",
       "repoPath": "docs/evidence/mouth/01_REST_profile.png",
       "productionPath": "renders/_mouth_proof/01_REST_profile.png",
-      "sha256": "ca7bb3c706dd44ac8171cf49d02fb5faa4c4a2dc0db9f8baf88d8e93128b5ab0",
-      "sourceSha8": "ca7bb3c7",
-      "bytes": 866601,
+      "sha256": "5aabc7b1f53a55aa5cbd8d64ee282797df1a3888a359db612ddf1dc14d10c391",
+      "sourceSha8": "5aabc7b1",
+      "bytes": 860451,
       "renderedPx": [
         900,
         900
@@ -151,15 +156,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/01_REST_profile.png"
     },
     {
       "frame": "02_OPEN_front.png",
+      "publishedSha256": "86bb7e998c1a1b9ebdc3331f9d22e2938fd4f4389d3af47acb4f32e1cbfc1e5c",
       "repoPath": "docs/evidence/mouth/02_OPEN_front.png",
       "productionPath": "renders/_mouth_proof/02_OPEN_front.png",
-      "sha256": "97bc5dc8cd66e2693d13148db7564b3c839cc3cec18d3da6cc68c3ae8d564e05",
-      "sourceSha8": "97bc5dc8",
-      "bytes": 893870,
+      "sha256": "28b2e1583a8033ecec66b039d4a59986dae5b23523e331397defc64e44ec1bc7",
+      "sourceSha8": "28b2e158",
+      "bytes": 910568,
       "renderedPx": [
         900,
         900
@@ -180,15 +187,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/02_OPEN_front.png"
     },
     {
       "frame": "02_OPEN_mouth.png",
+      "publishedSha256": "8fb16fb323024dd67bd18017dff13c74428818758df397fc21b80ad2ad1bb9eb",
       "repoPath": "docs/evidence/mouth/02_OPEN_mouth.png",
       "productionPath": "renders/_mouth_proof/02_OPEN_mouth.png",
-      "sha256": "2a9066b62df2648c9a85254ce075be833b7314139d674fa6d454f4a757806a59",
-      "sourceSha8": "2a9066b6",
-      "bytes": 859285,
+      "sha256": "891c86be460e088faeb608aef6f93ef85392460e705ff452b065e4454673f133",
+      "sourceSha8": "891c86be",
+      "bytes": 880403,
       "renderedPx": [
         900,
         900
@@ -209,15 +218,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/02_OPEN_mouth.png"
     },
     {
       "frame": "02_OPEN_profile.png",
+      "publishedSha256": "cdcca020b266986538310110710bfe88bbb286d807ad331104b8d9c50f92d9e3",
       "repoPath": "docs/evidence/mouth/02_OPEN_profile.png",
       "productionPath": "renders/_mouth_proof/02_OPEN_profile.png",
-      "sha256": "2b8aca66b021426440eb9473a142406d1be596728abca250449864a6d388acca",
-      "sourceSha8": "2b8aca66",
-      "bytes": 868704,
+      "sha256": "03c8ad8ba1147c6521d431a366e2974a886025b6c4bd53d1bacf069a790069b9",
+      "sourceSha8": "03c8ad8b",
+      "bytes": 861484,
       "renderedPx": [
         900,
         900
@@ -238,15 +249,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/02_OPEN_profile.png"
     },
     {
       "frame": "03_WIDE_front.png",
+      "publishedSha256": "42295f8c1f6e62da9612ac73936c9d02194138ab8c7e56977ad219057a45e826",
       "repoPath": "docs/evidence/mouth/03_WIDE_front.png",
       "productionPath": "renders/_mouth_proof/03_WIDE_front.png",
-      "sha256": "1ec6d55e8de9e3c7ad9081362dbb0aff6c5a1fd274ea3303f050508846dd9090",
-      "sourceSha8": "1ec6d55e",
-      "bytes": 903486,
+      "sha256": "dff02f3c05efd0b6774cf12b32667e57be3a06fbab1730c320972556a696ee54",
+      "sourceSha8": "dff02f3c",
+      "bytes": 915145,
       "renderedPx": [
         900,
         900
@@ -267,15 +280,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/03_WIDE_front.png"
     },
     {
       "frame": "03_WIDE_mouth.png",
+      "publishedSha256": "aa4dc99d14ebb72b3688fcd3c8a8cf089eccafb0a7bd24c8d16bcd3bdc31dba9",
       "repoPath": "docs/evidence/mouth/03_WIDE_mouth.png",
       "productionPath": "renders/_mouth_proof/03_WIDE_mouth.png",
-      "sha256": "2c005821895169113451553e55c04fca90588a1f500c236b048e165dc02e7199",
-      "sourceSha8": "2c005821",
-      "bytes": 874125,
+      "sha256": "4fbf9b8dcf4515a3db3f6d37be735148deab446e7447e1493b849b80bf750a2d",
+      "sourceSha8": "4fbf9b8d",
+      "bytes": 888062,
       "renderedPx": [
         900,
         900
@@ -296,15 +311,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/03_WIDE_mouth.png"
     },
     {
       "frame": "03_WIDE_profile.png",
+      "publishedSha256": "4c479a34e63155f7eec5378a039463d166c4af29c9ae80baf456138dbbe2e2d1",
       "repoPath": "docs/evidence/mouth/03_WIDE_profile.png",
       "productionPath": "renders/_mouth_proof/03_WIDE_profile.png",
-      "sha256": "37ba6a399e4d67b1c2a7e8df8ec08ebc45aa9aa1fd25f2e84964bb1fa9a5ce4c",
-      "sourceSha8": "37ba6a39",
-      "bytes": 876434,
+      "sha256": "90507bdb295e7a36e66dd74ce5f674f57cd2146e2926a57ab91b27ff0edc7dfb",
+      "sourceSha8": "90507bdb",
+      "bytes": 863086,
       "renderedPx": [
         900,
         900
@@ -325,15 +342,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/03_WIDE_profile.png"
     },
     {
       "frame": "04_AA_front.png",
+      "publishedSha256": "cdc378e884bb98730f8c253974f326177dc93ddb81aab8be89aa1bb67055e6fe",
       "repoPath": "docs/evidence/mouth/04_AA_front.png",
       "productionPath": "renders/_mouth_proof/04_AA_front.png",
-      "sha256": "3f72eedd742011761235f82ca69ff71b3cff22fc9ae0bbb7dcd0be860e105166",
-      "sourceSha8": "3f72eedd",
-      "bytes": 895453,
+      "sha256": "db6e1a92eb881766822871f989953e5514c11c2e730fee5f3c98bfd3aa702b0c",
+      "sourceSha8": "db6e1a92",
+      "bytes": 912199,
       "renderedPx": [
         900,
         900
@@ -354,15 +373,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/04_AA_front.png"
     },
     {
       "frame": "04_AA_mouth.png",
+      "publishedSha256": "af6992d5edf2d1c605386b77e41a87f4af22be69fe91fad06f4cc3d62d71e4f8",
       "repoPath": "docs/evidence/mouth/04_AA_mouth.png",
       "productionPath": "renders/_mouth_proof/04_AA_mouth.png",
-      "sha256": "8fc679ad4c32ce584bc6abbefb5fbc13b754623aaa996a6f88a2c8f3afeb3e9a",
-      "sourceSha8": "8fc679ad",
-      "bytes": 863563,
+      "sha256": "425ef6d9f4065313c9d496507371f493055873be65f9923212a773e78c3fbc5e",
+      "sourceSha8": "425ef6d9",
+      "bytes": 884763,
       "renderedPx": [
         900,
         900
@@ -383,15 +404,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/04_AA_mouth.png"
     },
     {
       "frame": "04_AA_profile.png",
+      "publishedSha256": "1e927b8793c719705780bd6c338d24b1822bd16485b6d69b49832adb6f6682c3",
       "repoPath": "docs/evidence/mouth/04_AA_profile.png",
       "productionPath": "renders/_mouth_proof/04_AA_profile.png",
-      "sha256": "dfdc5fe29da58c4b442d8b81f852fb58e2f9814e2ed3f66237dd70aea840d47c",
-      "sourceSha8": "dfdc5fe2",
-      "bytes": 869248,
+      "sha256": "a556b75b0f87311d6e78f7d73fd13264294b691f72f0a0ef81da003614882a8e",
+      "sourceSha8": "a556b75b",
+      "bytes": 862061,
       "renderedPx": [
         900,
         900
@@ -412,15 +435,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/04_AA_profile.png"
     },
     {
       "frame": "05_OH_front.png",
+      "publishedSha256": "6e3f10404641202342bcc612df83a9811d3094828f44344bcc7f0c07519a963e",
       "repoPath": "docs/evidence/mouth/05_OH_front.png",
       "productionPath": "renders/_mouth_proof/05_OH_front.png",
-      "sha256": "e1a2d9d9bb898e0b7e683a57adc3cbc436a4ac691327d84af93079fc1eb371c7",
-      "sourceSha8": "e1a2d9d9",
-      "bytes": 891636,
+      "sha256": "fd40167177eeb788c8508d7315d5b82b039198a30d2775013df05b59fe24a2d7",
+      "sourceSha8": "fd401671",
+      "bytes": 909745,
       "renderedPx": [
         900,
         900
@@ -441,15 +466,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/05_OH_front.png"
     },
     {
       "frame": "05_OH_mouth.png",
+      "publishedSha256": "c034827e9ac2501889e7b0e4e7f083a9db1fb84a02e00676d09712b613065e23",
       "repoPath": "docs/evidence/mouth/05_OH_mouth.png",
       "productionPath": "renders/_mouth_proof/05_OH_mouth.png",
-      "sha256": "913b3113744c47c0bd6b8fb5c0f38aeb410ef28e2a1b298d03e75891f64d2d6b",
-      "sourceSha8": "913b3113",
-      "bytes": 854530,
+      "sha256": "3077dc18dd61c1e206ec936694d29cf815a3e275ec6eb73d5c602187ae5f3d19",
+      "sourceSha8": "3077dc18",
+      "bytes": 880459,
       "renderedPx": [
         900,
         900
@@ -470,15 +497,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/05_OH_mouth.png"
     },
     {
       "frame": "05_OH_profile.png",
+      "publishedSha256": "32847acc342d54719e20fa1a5d8fafcd23b1fa759c6068d9f2f7b8ed5debfc08",
       "repoPath": "docs/evidence/mouth/05_OH_profile.png",
       "productionPath": "renders/_mouth_proof/05_OH_profile.png",
-      "sha256": "c158f9d887f434315b486a6a23152cac2fe20ad2037757a4b65bc587ea86a51a",
-      "sourceSha8": "c158f9d8",
-      "bytes": 870354,
+      "sha256": "94c2c068ad37c3a14b4a5999f1c5f9e32cd1898af3ad4233d8063e851638ab75",
+      "sourceSha8": "94c2c068",
+      "bytes": 863305,
       "renderedPx": [
         900,
         900
@@ -499,15 +528,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/05_OH_profile.png"
     },
     {
       "frame": "06_EE_front.png",
+      "publishedSha256": "b322060c6c9ef41aa77fcdc7a955f79ef0edda4adb54f3436c5fa39bb65df45c",
       "repoPath": "docs/evidence/mouth/06_EE_front.png",
       "productionPath": "renders/_mouth_proof/06_EE_front.png",
-      "sha256": "a25b901be2905a1f6e5bb23d06178bdaebc9f5a6afc846d2a8e0c32c84b843e3",
-      "sourceSha8": "a25b901b",
-      "bytes": 889136,
+      "sha256": "dfd0560d63b5c3011148166a0c2ca9b9de75bf03b8fc385370d3eddef5af385d",
+      "sourceSha8": "dfd0560d",
+      "bytes": 904719,
       "renderedPx": [
         900,
         900
@@ -528,15 +559,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/06_EE_front.png"
     },
     {
       "frame": "06_EE_mouth.png",
+      "publishedSha256": "0a2b5166bf00968ea7a7d4e2ebe6ec10293e5930ddb9cc8db1746c684c50c966",
       "repoPath": "docs/evidence/mouth/06_EE_mouth.png",
       "productionPath": "renders/_mouth_proof/06_EE_mouth.png",
-      "sha256": "aa19a949a22aefa3a072bb4c276b29ebd165ddceeb5ec02487684b13c1c2babf",
-      "sourceSha8": "aa19a949",
-      "bytes": 843538,
+      "sha256": "33dba6201d8ca75b2cd121acc982f5e63e48e8b1132dbd9fc9c82fe0eaf5a48b",
+      "sourceSha8": "33dba620",
+      "bytes": 865221,
       "renderedPx": [
         900,
         900
@@ -557,15 +590,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/06_EE_mouth.png"
     },
     {
       "frame": "06_EE_profile.png",
+      "publishedSha256": "848fb2f78359d83c008e036a9382e2a902379d85dbd70c5ba13cd6fcd6239536",
       "repoPath": "docs/evidence/mouth/06_EE_profile.png",
       "productionPath": "renders/_mouth_proof/06_EE_profile.png",
-      "sha256": "68f2df97252a22e3ee6d9b4b502f830d9e8078e457d1473de904972f533c8536",
-      "sourceSha8": "68f2df97",
-      "bytes": 866686,
+      "sha256": "6edc0fec5d7493919534bef30bc75e4963bac670c22b2b7e43ba38d75e35b98d",
+      "sourceSha8": "6edc0fec",
+      "bytes": 861523,
       "renderedPx": [
         900,
         900
@@ -586,15 +621,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/06_EE_profile.png"
     },
     {
       "frame": "07_MM_front.png",
+      "publishedSha256": "e534373b97c5ce0e51296a834b1a5d5fba254d6483a9f3e914e8d59c8bdf538b",
       "repoPath": "docs/evidence/mouth/07_MM_front.png",
       "productionPath": "renders/_mouth_proof/07_MM_front.png",
-      "sha256": "f6917b2860d33c6be083eb6d64d59d80022ce042c0c46acccb62347184d8acc4",
-      "sourceSha8": "f6917b28",
-      "bytes": 883836,
+      "sha256": "0a90e95645ef6bc20c3637eac690721b6a714631303cee0ad2e2a1e95b3286ed",
+      "sourceSha8": "0a90e956",
+      "bytes": 894333,
       "renderedPx": [
         900,
         900
@@ -615,15 +652,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/07_MM_front.png"
     },
     {
       "frame": "07_MM_mouth.png",
+      "publishedSha256": "578ccd9e70bf2031469e277c347e7531aae9485ac6e90213806b007003f09054",
       "repoPath": "docs/evidence/mouth/07_MM_mouth.png",
       "productionPath": "renders/_mouth_proof/07_MM_mouth.png",
-      "sha256": "2cbc4d6fcec189f7c69b14c1b398c903361aacbd6e9f3262a0bcff015e9137da",
-      "sourceSha8": "2cbc4d6f",
-      "bytes": 824613,
+      "sha256": "0711faf8c6ddab0f458fa71ae37784bc60b0e9a9188853c4027ce3d6f49d4185",
+      "sourceSha8": "0711faf8",
+      "bytes": 839677,
       "renderedPx": [
         900,
         900
@@ -644,15 +683,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/07_MM_mouth.png"
     },
     {
       "frame": "07_MM_profile.png",
+      "publishedSha256": "b9d281c2727530854a8f2736c6458cec07e7d9cff2fe49607af913d5ba240482",
       "repoPath": "docs/evidence/mouth/07_MM_profile.png",
       "productionPath": "renders/_mouth_proof/07_MM_profile.png",
-      "sha256": "40c00db0349ac1777fe1c905fd21a2a2f6262d7b824a2f0bc0de0191836955ff",
-      "sourceSha8": "40c00db0",
-      "bytes": 865923,
+      "sha256": "86486e3f0fef201bb3770835ab7f32ce24256e8fc93c95edc99044baf52fb4b3",
+      "sourceSha8": "86486e3f",
+      "bytes": 859980,
       "renderedPx": [
         900,
         900
@@ -673,15 +714,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/07_MM_profile.png"
     },
     {
       "frame": "08_FF_front.png",
+      "publishedSha256": "0c883c9978d1696cccb870d843ef300d949c4028e4fabab4b5e159eaa9113c1f",
       "repoPath": "docs/evidence/mouth/08_FF_front.png",
       "productionPath": "renders/_mouth_proof/08_FF_front.png",
-      "sha256": "4cceb69af1f196efd3d119e7d7cb28dd0003e233104a79a206f4206f6ee7728e",
-      "sourceSha8": "4cceb69a",
-      "bytes": 888489,
+      "sha256": "c1400728da90aa6b8172b4de0cde7563aac5d111624de0f71a76d4c6d724341f",
+      "sourceSha8": "c1400728",
+      "bytes": 902179,
       "renderedPx": [
         900,
         900
@@ -702,15 +745,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/08_FF_front.png"
     },
     {
       "frame": "08_FF_mouth.png",
+      "publishedSha256": "87fa9ba4d79fedc516c9e8f9116e6eeddbc17e2707e766a131ccd69704a0f885",
       "repoPath": "docs/evidence/mouth/08_FF_mouth.png",
       "productionPath": "renders/_mouth_proof/08_FF_mouth.png",
-      "sha256": "49f37a0e2e12d13891889245cf8c0061ef000c7fa52820976aa26d2d83d6e57e",
-      "sourceSha8": "49f37a0e",
-      "bytes": 840271,
+      "sha256": "304fbc7327573f0ca537c3d2525dbecbfdd2b76485d4fcd1a8ad7211f4955423",
+      "sourceSha8": "304fbc73",
+      "bytes": 860220,
       "renderedPx": [
         900,
         900
@@ -731,15 +776,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/08_FF_mouth.png"
     },
     {
       "frame": "08_FF_profile.png",
+      "publishedSha256": "cc65dddbd3436c4a91b905fe6ab76c2dd6c64a01f4a3b82d522c1605cff0a935",
       "repoPath": "docs/evidence/mouth/08_FF_profile.png",
       "productionPath": "renders/_mouth_proof/08_FF_profile.png",
-      "sha256": "2634bc5fd14503fc75bf0bc30c44cc311da38d044d3bd1f96ec3dedf6e924a89",
-      "sourceSha8": "2634bc5f",
-      "bytes": 866566,
+      "sha256": "5ec3e3ecbb01eb4c797ef4011b4385237e9dbbd6f8fc510e360bf6607927ef60",
+      "sourceSha8": "5ec3e3ec",
+      "bytes": 860558,
       "renderedPx": [
         900,
         900
@@ -760,15 +807,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/08_FF_profile.png"
     },
     {
       "frame": "09_BLINK_front.png",
+      "publishedSha256": "18ebd3524cf6cb7d786a299c22a3d0b396e1ccb26d863e7f1f6f4e50ff23d302",
       "repoPath": "docs/evidence/mouth/09_BLINK_front.png",
       "productionPath": "renders/_mouth_proof/09_BLINK_front.png",
-      "sha256": "baef920f9e87f2d40c018d7ddcf65ed259b08a45cff1afd60a8f52189b6189b3",
-      "sourceSha8": "baef920f",
-      "bytes": 887942,
+      "sha256": "e427db5a4683ad53d0cd6f244f083b553f40774d10592f2dfd482f66ec26ade4",
+      "sourceSha8": "e427db5a",
+      "bytes": 897884,
       "renderedPx": [
         900,
         900
@@ -789,15 +838,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/09_BLINK_front.png"
     },
     {
       "frame": "09_BLINK_mouth.png",
+      "publishedSha256": "93d76370d54bea36318f65594cf3e0307548a76728e2a75c19a62baa46d41746",
       "repoPath": "docs/evidence/mouth/09_BLINK_mouth.png",
       "productionPath": "renders/_mouth_proof/09_BLINK_mouth.png",
-      "sha256": "738407b15a55b7e395d48868eebc38277b2163a06ec53f556adfd5a8c5d0e7c3",
-      "sourceSha8": "738407b1",
-      "bytes": 829726,
+      "sha256": "2fee7a27dec7b87d5af010de493cdf5396988c53883895e9178e11d41e6551fd",
+      "sourceSha8": "2fee7a27",
+      "bytes": 845887,
       "renderedPx": [
         900,
         900
@@ -818,15 +869,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/09_BLINK_mouth.png"
     },
     {
       "frame": "09_BLINK_profile.png",
+      "publishedSha256": "0fca907f55c20f137cf3c9cf736e30cfb77b9e082df60c9592d18d87fbe072a8",
       "repoPath": "docs/evidence/mouth/09_BLINK_profile.png",
       "productionPath": "renders/_mouth_proof/09_BLINK_profile.png",
-      "sha256": "ce866fcace8dee831bce7b1b1dc67b81e56f500ee27e002825c0d408b2b9048f",
-      "sourceSha8": "ce866fca",
-      "bytes": 867020,
+      "sha256": "8c187c40e23236fd157cbe26fd1cf7e1e5b0bbfbaaeba6ac7e09acd8e0c570b6",
+      "sourceSha8": "8c187c40",
+      "bytes": 861603,
       "renderedPx": [
         900,
         900
@@ -847,15 +900,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/09_BLINK_profile.png"
     },
     {
       "frame": "10_SMILE_front.png",
+      "publishedSha256": "72cd6788c066a1f7c48a0c8c196464906f855f9cbc4de9e0f6a7d37014486f64",
       "repoPath": "docs/evidence/mouth/10_SMILE_front.png",
       "productionPath": "renders/_mouth_proof/10_SMILE_front.png",
-      "sha256": "eb0d91c78da508087381e4c89c293d16f7b6b88798b5e09f56f9a0ec4126f304",
-      "sourceSha8": "eb0d91c7",
-      "bytes": 887805,
+      "sha256": "0ed569efe2d193b8e304d3cc07c2850716fbe92f60be876a80484cd7ab406eef",
+      "sourceSha8": "0ed569ef",
+      "bytes": 901032,
       "renderedPx": [
         900,
         900
@@ -876,15 +931,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/10_SMILE_front.png"
     },
     {
       "frame": "10_SMILE_mouth.png",
+      "publishedSha256": "55fb85ea4e2d0994414cfa2d7d6cf002e266dfd23498a1eb9aecae25d95efc99",
       "repoPath": "docs/evidence/mouth/10_SMILE_mouth.png",
       "productionPath": "renders/_mouth_proof/10_SMILE_mouth.png",
-      "sha256": "fdb31562f7fe66a828ade37f59d9983b4ba5e177742ce98d725c9cc27d57f47a",
-      "sourceSha8": "fdb31562",
-      "bytes": 838229,
+      "sha256": "db2c772ac16fb197c58969670b7b7b44ffe1f4bc329c54cfe502e8760ba902a7",
+      "sourceSha8": "db2c772a",
+      "bytes": 857366,
       "renderedPx": [
         900,
         900
@@ -905,15 +962,17 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/10_SMILE_mouth.png"
     },
     {
       "frame": "10_SMILE_profile.png",
+      "publishedSha256": "d8500583b7a9cd63285f4d0a2f908f10e5af9f6572927d2f7b06f1f8efa5865b",
       "repoPath": "docs/evidence/mouth/10_SMILE_profile.png",
       "productionPath": "renders/_mouth_proof/10_SMILE_profile.png",
-      "sha256": "0709f966c1ed9a28e81976bf3c05b3281ba2cf7a581fbadd4cc5283732ccfd9c",
-      "sourceSha8": "0709f966",
-      "bytes": 866544,
+      "sha256": "c8ce9e95fd07ebcca3d47aa6bd040f4abdf3f2872cfe28084cf6903dcf5b11b9",
+      "sourceSha8": "c8ce9e95",
+      "bytes": 861007,
       "renderedPx": [
         900,
         900
@@ -934,7 +993,8 @@
         "character": "MARS",
         "sha256": "e317d06aba68c7cdf56a3e3a0b639770714a8a1f7287897f74672cb191d0fff1",
         "driveFileId": "1RKxHGkgoKe0hZf7a2kObqzKpgqKfkrhl"
-      }
+      },
+      "prev": "prev/10_SMILE_profile.png"
     }
   ],
   "measurements": [

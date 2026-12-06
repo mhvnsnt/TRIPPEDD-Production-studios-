@@ -1,0 +1,468 @@
+{
+  "engine": "BLENDER_EEVEE_NEXT",
+  "samples": 64,
+  "set": "mouth",
+  "gate": "MOUTH_ANATOMY_VERIFIED",
+  "poses": [
+    {
+      "pose": "01_REST",
+      "jawDeg": 0.0,
+      "shapes": {},
+      "tongueBones": {},
+      "lipGap": 0.0,
+      "lipGapPercentOfHeadHeight": 0.0,
+      "rays": {
+        "skin": 1162,
+        "cavity": 16,
+        "teeth": 10,
+        "gum": 0,
+        "tongue": 1,
+        "eye": 0,
+        "miss": 0,
+        "total": 1189
+      },
+      "visible": {
+        "skin": 97.7,
+        "cavity": 1.3,
+        "teeth": 0.8,
+        "gum": 0.0,
+        "tongue": 0.1,
+        "eye": 0.0
+      },
+      "movedRegion": null,
+      "frontPixelDeltaVsRest": 0.0,
+      "regionPixelDeltaVsRest": 0.0
+    },
+    {
+      "pose": "02_OPEN",
+      "jawDeg": 18.0,
+      "shapes": {
+        "lip_lower_depress": 0.35,
+        "lip_upper_raise": 0.15
+      },
+      "tongueBones": {},
+      "lipGap": 0.09034,
+      "lipGapPercentOfHeadHeight": 10.71,
+      "rays": {
+        "skin": 775,
+        "cavity": 228,
+        "teeth": 64,
+        "gum": 41,
+        "tongue": 81,
+        "eye": 0,
+        "miss": 0,
+        "total": 1189
+      },
+      "visible": {
+        "skin": 65.2,
+        "cavity": 19.2,
+        "teeth": 5.4,
+        "gum": 3.4,
+        "tongue": 6.8,
+        "eye": 0.0
+      },
+      "movedRegion": [
+        0.0857,
+        -0.1202,
+        0.9372,
+        0.6582
+      ],
+      "frontPixelDeltaVsRest": 0.03279,
+      "regionPixelDeltaVsRest": 0.05855
+    },
+    {
+      "pose": "03_WIDE",
+      "jawDeg": 31.0,
+      "shapes": {
+        "lip_lower_depress": 0.7,
+        "lip_upper_raise": 0.45,
+        "lip_corner_L_up": 0.2,
+        "lip_corner_R_up": 0.2
+      },
+      "tongueBones": {
+        "tongue_root": [
+          -14,
+          0,
+          0
+        ],
+        "tongue_mid": [
+          -8,
+          0,
+          0
+        ]
+      },
+      "lipGap": 0.11235,
+      "lipGapPercentOfHeadHeight": 13.32,
+      "rays": {
+        "skin": 575,
+        "cavity": 339,
+        "teeth": 103,
+        "gum": 72,
+        "tongue": 100,
+        "eye": 0,
+        "miss": 0,
+        "total": 1189
+      },
+      "visible": {
+        "skin": 48.4,
+        "cavity": 28.5,
+        "teeth": 8.7,
+        "gum": 6.1,
+        "tongue": 8.4,
+        "eye": 0.0
+      },
+      "movedRegion": [
+        0.0859,
+        -0.1393,
+        0.9387,
+        0.6732
+      ],
+      "frontPixelDeltaVsRest": 0.04012,
+      "regionPixelDeltaVsRest": 0.07
+    },
+    {
+      "pose": "04_AA",
+      "jawDeg": 23.0,
+      "shapes": {
+        "lip_lower_depress": 0.55,
+        "lip_upper_raise": 0.3
+      },
+      "tongueBones": {
+        "tongue_root": [
+          -8,
+          0,
+          0
+        ],
+        "tongue_mid": [
+          -5,
+          0,
+          0
+        ]
+      },
+      "lipGap": 0.10424,
+      "lipGapPercentOfHeadHeight": 12.36,
+      "rays": {
+        "skin": 687,
+        "cavity": 299,
+        "teeth": 77,
+        "gum": 51,
+        "tongue": 75,
+        "eye": 0,
+        "miss": 0,
+        "total": 1189
+      },
+      "visible": {
+        "skin": 57.8,
+        "cavity": 25.1,
+        "teeth": 6.5,
+        "gum": 4.3,
+        "tongue": 6.3,
+        "eye": 0.0
+      },
+      "movedRegion": [
+        0.0858,
+        -0.1305,
+        0.9382,
+        0.6581
+      ],
+      "frontPixelDeltaVsRest": 0.03651,
+      "regionPixelDeltaVsRest": 0.06509
+    },
+    {
+      "pose": "05_OH",
+      "jawDeg": 15.0,
+      "shapes": {
+        "mouth_funnel": 0.95,
+        "lip_protrude": 0.7,
+        "lip_corner_L_in": 0.85,
+        "lip_corner_R_in": 0.85,
+        "lip_lower_depress": 0.25
+      },
+      "tongueBones": {
+        "tongue_root": [
+          -6,
+          0,
+          0
+        ]
+      },
+      "lipGap": 0.08339,
+      "lipGapPercentOfHeadHeight": 9.89,
+      "rays": {
+        "skin": 868,
+        "cavity": 162,
+        "teeth": 56,
+        "gum": 26,
+        "tongue": 77,
+        "eye": 0,
+        "miss": 0,
+        "total": 1189
+      },
+      "visible": {
+        "skin": 73.0,
+        "cavity": 13.6,
+        "teeth": 4.7,
+        "gum": 2.2,
+        "tongue": 6.5,
+        "eye": 0.0
+      },
+      "movedRegion": [
+        0.0857,
+        -0.1118,
+        0.9372,
+        0.6573
+      ],
+      "frontPixelDeltaVsRest": 0.03231,
+      "regionPixelDeltaVsRest": 0.05778
+    },
+    {
+      "pose": "06_EE",
+      "jawDeg": 6.0,
+      "shapes": {
+        "lip_corner_L_wide": 1.0,
+        "lip_corner_R_wide": 1.0,
+        "lip_upper_raise": 0.35,
+        "lip_lower_depress": 0.18
+      },
+      "tongueBones": {
+        "tongue_mid": [
+          10,
+          0,
+          0
+        ],
+        "tongue_tip": [
+          8,
+          0,
+          0
+        ]
+      },
+      "lipGap": 0.0359,
+      "lipGapPercentOfHeadHeight": 4.26,
+      "rays": {
+        "skin": 1026,
+        "cavity": 102,
+        "teeth": 26,
+        "gum": 8,
+        "tongue": 27,
+        "eye": 0,
+        "miss": 0,
+        "total": 1189
+      },
+      "visible": {
+        "skin": 86.3,
+        "cavity": 8.6,
+        "teeth": 2.2,
+        "gum": 0.7,
+        "tongue": 2.3,
+        "eye": 0.0
+      },
+      "movedRegion": [
+        0.0879,
+        -0.0826,
+        0.9252,
+        0.636
+      ],
+      "frontPixelDeltaVsRest": 0.02211,
+      "regionPixelDeltaVsRest": 0.04155
+    },
+    {
+      "pose": "07_MM",
+      "jawDeg": 0.0,
+      "shapes": {
+        "lip_seal": 1.0,
+        "lip_compress": 0.65
+      },
+      "tongueBones": {},
+      "lipGap": 0.0,
+      "lipGapPercentOfHeadHeight": 0.0,
+      "rays": {
+        "skin": 1187,
+        "cavity": 2,
+        "teeth": 0,
+        "gum": 0,
+        "tongue": 0,
+        "eye": 0,
+        "miss": 0,
+        "total": 1189
+      },
+      "visible": {
+        "skin": 99.8,
+        "cavity": 0.2,
+        "teeth": 0.0,
+        "gum": 0.0,
+        "tongue": 0.0,
+        "eye": 0.0
+      },
+      "movedRegion": [
+        0.2448,
+        0.1201,
+        0.6298,
+        0.3442
+      ],
+      "frontPixelDeltaVsRest": 0.0051,
+      "regionPixelDeltaVsRest": 0.05917
+    },
+    {
+      "pose": "08_FF",
+      "jawDeg": 5.0,
+      "shapes": {
+        "lip_lower_curl": 0.95,
+        "lip_upper_raise": 0.25,
+        "lip_corner_L_wide": 0.3,
+        "lip_corner_R_wide": 0.3
+      },
+      "tongueBones": {},
+      "lipGap": 0.0278,
+      "lipGapPercentOfHeadHeight": 3.3,
+      "rays": {
+        "skin": 1059,
+        "cavity": 69,
+        "teeth": 34,
+        "gum": 3,
+        "tongue": 24,
+        "eye": 0,
+        "miss": 0,
+        "total": 1189
+      },
+      "visible": {
+        "skin": 89.1,
+        "cavity": 5.8,
+        "teeth": 2.9,
+        "gum": 0.3,
+        "tongue": 2.0,
+        "eye": 0.0
+      },
+      "movedRegion": [
+        0.0878,
+        -0.0786,
+        0.9252,
+        0.6254
+      ],
+      "frontPixelDeltaVsRest": 0.01955,
+      "regionPixelDeltaVsRest": 0.03739
+    },
+    {
+      "pose": "09_BLINK",
+      "jawDeg": 0.0,
+      "shapes": {
+        "blink_L": 1.0,
+        "blink_R": 1.0
+      },
+      "tongueBones": {},
+      "lipGap": 0.0,
+      "lipGapPercentOfHeadHeight": 0.0,
+      "rays": {
+        "skin": 1162,
+        "cavity": 16,
+        "teeth": 10,
+        "gum": 0,
+        "tongue": 1,
+        "eye": 0,
+        "miss": 0,
+        "total": 1189
+      },
+      "visible": {
+        "skin": 97.7,
+        "cavity": 1.3,
+        "teeth": 0.8,
+        "gum": 0.0,
+        "tongue": 0.1,
+        "eye": 0.0
+      },
+      "movedRegion": [
+        0.2097,
+        0.4137,
+        0.7021,
+        0.5892
+      ],
+      "frontPixelDeltaVsRest": 0.00808,
+      "regionPixelDeltaVsRest": 0.08554
+    },
+    {
+      "pose": "10_SMILE",
+      "jawDeg": 4.0,
+      "shapes": {
+        "lip_corner_L_up": 1.0,
+        "lip_corner_R_up": 1.0,
+        "lip_corner_L_wide": 0.65,
+        "lip_corner_R_wide": 0.65,
+        "cheek_puff_L": 0.25,
+        "cheek_puff_R": 0.25,
+        "squint_L": 0.35,
+        "squint_R": 0.35
+      },
+      "tongueBones": {},
+      "lipGap": 0.01969,
+      "lipGapPercentOfHeadHeight": 2.34,
+      "rays": {
+        "skin": 1086,
+        "cavity": 62,
+        "teeth": 19,
+        "gum": 0,
+        "tongue": 22,
+        "eye": 0,
+        "miss": 0,
+        "total": 1189
+      },
+      "visible": {
+        "skin": 91.3,
+        "cavity": 5.2,
+        "teeth": 1.6,
+        "gum": 0.0,
+        "tongue": 1.9,
+        "eye": 0.0
+      },
+      "movedRegion": [
+        0.0877,
+        -0.0743,
+        0.9252,
+        0.616
+      ],
+      "frontPixelDeltaVsRest": 0.01764,
+      "regionPixelDeltaVsRest": 0.03417
+    }
+  ],
+  "checks": [
+    {
+      "check": "REST reads as a closed mouth",
+      "pass": false,
+      "detail": "cavity 1.3% + tongue 0.1% of the mouth area"
+    },
+    {
+      "check": "REST shows at most a hint of upper teeth",
+      "pass": true,
+      "detail": "teeth 0.8%"
+    },
+    {
+      "check": "OPEN parts the lips",
+      "pass": true,
+      "detail": "gap 10.71% of head height vs 0.00% at rest"
+    },
+    {
+      "check": "WIDE shows real teeth",
+      "pass": true,
+      "detail": "teeth 8.7%"
+    },
+    {
+      "check": "WIDE shows the tongue",
+      "pass": true,
+      "detail": "tongue 8.4%"
+    },
+    {
+      "check": "WIDE shows cavity behind them",
+      "pass": true,
+      "detail": "cavity 28.5%"
+    },
+    {
+      "check": "OH and EE are different mouths",
+      "pass": true,
+      "detail": "OH gap 0.0834 vs EE gap 0.0359"
+    },
+    {
+      "check": "MM closes the mouth",
+      "pass": true,
+      "detail": "cavity 0.2%"
+    }
+  ],
+  "verified": false,
+  "method": "grid of rays fired at the mouth, classified by the MATERIAL each one lands on; renders from a full-head camera and a mouth camera per pose"
+}

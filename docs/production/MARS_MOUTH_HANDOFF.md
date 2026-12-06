@@ -245,9 +245,17 @@ through his cheek. Fixed by shearing each ring onto the contour's own depth
 
 ## 6. THE TARGET, AND THE ANCHOR TO BUILD ON
 
-**`docs/evidence/mouth/03_WIDE_mouth.png`** — 2026-09-12 01:01, **8 of 8 physical checks**. This is
+**`docs/evidence/mouth/TARGET_20260912_8of8_03_WIDE_mouth.png`** — 2026-09-12 01:01, **8 of 8 physical checks**. This is
 the frame the owner photographed and sent back. Clean lip opening, smooth maroon cavity, **no shards,
 no sheet, no torn rim.** Its only defect is peg-like teeth, which have since been fixed.
+
+**`03_WIDE_mouth.png` IS A ROTATING SLOT, NOT A NAME FOR THE TARGET.** Every
+`publish_evidence.py` run moves the current frames to `prev/` and writes the new ones into the plain
+names. That is correct — it is why nothing is ever lost — but it means a document citing
+`docs/evidence/mouth/03_WIDE_mouth.png` as "the target" silently starts citing the newest render.
+That happened on 2026-12-06. The target is pinned at
+`docs/evidence/mouth/TARGET_20260912_8of8_03_WIDE_mouth.png` (sha256 `d7d712dc…`); see
+`docs/evidence/mouth/TARGET_README.md`. **A known-good reference must be immutable.**
 
 **CRITICAL — do NOT revert to it.** Owner, verbatim:
 

@@ -101,3 +101,46 @@ docs/evidence/perform/_frames/
 # It is 4 KB of measured evidence (his lip/eye/jaw contours and the mouth frame).
 # OWNER LAW #6 #4: an ignore rule that hides production input is a production outage.
 !renders/_rig_measure/
+
+# MEASURED INPUTS THAT TOOLS READ. If a tool reads it, it is an INPUT and it
+# belongs in the repo -- not in a gitignored directory named for render output.
+# Generated from docs/evidence/toolchain/measured_inputs.json by
+# tools/restore_measured_inputs.py. Render PNGs are NOT here: those are
+# published to docs/evidence/ with a manifest and a sha256 (OWNER LAW #2/#9).
+!renders/_mouth_proof/mouth_proof.json
+!renders/_oral_contact/contact_matrix.json
+!renders/_oral_contact/oral_export.json
+!renders/_recarve/donor_new/_mars_verts.npy
+!renders/_rig_measure/canonical_fit.json
+!renders/_rig_measure/eye_sockets.json
+!renders/_rig_measure/eyelids.json
+!renders/_rig_measure/face_anatomy.json
+!renders/_rig_measure/hires_bind.json
+!renders/_rig_measure/lid_bones.json
+!renders/_rig_measure/lid_lines.json
+!renders/_rig_measure/linework.json
+!renders/_rig_measure/linework_3d.json
+!renders/_rig_measure/mouth_anatomy.json
+!renders/_rig_measure/nostril_flare.json
+!renders/_rig_measure/painted_eyes.json
+!renders/_rig_measure/sigil.json
+!renders/_rig_measure/white_px.json
+
+# ...and every PARENT directory, because git never descends into a directory
+# excluded by `renders/*`, which makes a file negation inside one a dead rule.
+!renders/_mouth_proof/
+!renders/_oral_contact/
+!renders/_recarve/
+!renders/_recarve/donor_new/
+
+# RENDER OUTPUT STAYS OUT, even inside an un-ignored directory. The PNGs under
+# renders/ are PUBLISHED to docs/evidence/<set>/ with a manifest and a sha256
+# (OWNER LAW #2/#9) -- that is where they belong and where every agent reads them.
+# Committing them here as well is 36 MB of duplicate bytes, not extra safety.
+# Later patterns win in gitignore, so this re-excludes them after the directory
+# negations above re-included the directories.
+renders/**/*.png
+renders/**/*.jpg
+renders/**/*.mp4
+renders/**/*.gif
+renders/**/*.blend

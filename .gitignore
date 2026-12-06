@@ -95,3 +95,10 @@ assets/rigs/MARS_FACE_HIRES_UNPROMOTED.blend1
 # OWNER LAW #2 is satisfied by the video and the contact sheet, which ARE committed.
 # Never add a rule here that hides a model, a rig or a final render (OWNER LAW #6).
 docs/evidence/perform/_frames/
+
+# MEASURED INPUTS ARE NOT RENDER OUTPUT. 70 tools read this file and it lived in a
+# gitignored directory, so a container reset took the whole mouth toolchain offline.
+# It is 4 KB of measured evidence (his lip/eye/jaw contours and the mouth frame).
+# OWNER LAW #6 #4: an ignore rule that hides production input is a production outage.
+!renders/_rig_measure/
+!renders/_rig_measure/**

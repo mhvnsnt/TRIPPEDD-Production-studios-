@@ -1,0 +1,320 @@
+{
+ "schema": "trippedd.measured-inputs/v1",
+ "fix": true,
+ "pathsRequested": 48,
+ "counts": {
+  "RESTORED": 19,
+  "NOT_RECOVERABLE": 28,
+  "PRESENT": 1
+ },
+ "notRecoverableByKind": {
+  "candidate": 10,
+  "measured": 12,
+  "render": 3,
+  "scratch": 3
+ },
+ "realMeasuredLosses": [
+  "renders/_lipsync/viseme_track.json",
+  "renders/_oral_contact/corner_faces.json",
+  "renders/_oral_contact/oral_open.npz",
+  "renders/_oral_contact/sock_front_faces.json",
+  "renders/_remesh/head_rest.json",
+  "renders/_rig_measure/ear_motion_map.json",
+  "renders/_rig_measure/hair.json",
+  "renders/_rig_measure/mouth_frame_bridge.json",
+  "renders/_tongue/lip_puzzle_pieces.json",
+  "renders/_tongue/membranes.json",
+  "renders/_tongue/skin_faces_in_the_hole.json",
+  "renders/_tongue/skin_in_the_mouth.json"
+ ],
+ "rows": [
+  {
+   "path": "renders/_blink/02_BLINK_front.png",
+   "status": "RESTORED",
+   "from": "docs/evidence/expression/02_BLINK_front.png",
+   "sha12": "2b3c3fdff13d"
+  },
+  {
+   "path": "renders/_lipsync/viseme_track.json",
+   "status": "NOT_RECOVERABLE",
+   "from": "measured",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_mouth_build/MARS_FACE_BUILD.blend",
+   "status": "NOT_RECOVERABLE",
+   "from": "candidate",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_mouth_proof/mouth_proof.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/mouth/mouth_proof.json",
+   "sha12": "23f817bb4a85"
+  },
+  {
+   "path": "renders/_oral_contact/contact_matrix.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/oral_contact/contact_matrix.json",
+   "sha12": "8248c8e09b0d"
+  },
+  {
+   "path": "renders/_oral_contact/corner_faces.json",
+   "status": "NOT_RECOVERABLE",
+   "from": "measured",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_oral_contact/oral_export.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/oral_contact/oral_export.json",
+   "sha12": "9f938e05566b"
+  },
+  {
+   "path": "renders/_oral_contact/oral_open.npz",
+   "status": "NOT_RECOVERABLE",
+   "from": "measured",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_oral_contact/sock_front_faces.json",
+   "status": "NOT_RECOVERABLE",
+   "from": "measured",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_recarve/MARS_FACE_CANDIDATE.blend",
+   "status": "NOT_RECOVERABLE",
+   "from": "candidate",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_recarve/MARS_ORAL_CONTOUR.blend",
+   "status": "NOT_RECOVERABLE",
+   "from": "candidate",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_recarve/donor_new/_mars_verts.npy",
+   "status": "RESTORED",
+   "from": "assets/donor/gnm_face/_mars_verts.npy",
+   "sha12": "65f8cd47c0c9"
+  },
+  {
+   "path": "renders/_remesh/MARS_FACE_COMMISSURE.blend",
+   "status": "NOT_RECOVERABLE",
+   "from": "candidate",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_remesh/MARS_FACE_FILLED.blend",
+   "status": "NOT_RECOVERABLE",
+   "from": "candidate",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_remesh/MARS_FACE_NORMALS_FILL.blend",
+   "status": "NOT_RECOVERABLE",
+   "from": "candidate",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_remesh/head_rest.json",
+   "status": "NOT_RECOVERABLE",
+   "from": "measured",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_rig_measure/canonical_fit.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/linework/canonical_fit.json",
+   "sha12": "fc695c7d0a39"
+  },
+  {
+   "path": "renders/_rig_measure/ear_motion_map.json",
+   "status": "NOT_RECOVERABLE",
+   "from": "measured",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_rig_measure/eye_sockets.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/linework/eye_sockets.json",
+   "sha12": "4adfc634bfe9"
+  },
+  {
+   "path": "renders/_rig_measure/eyelids.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/linework/eyelids.json",
+   "sha12": "3a775b90ebcb"
+  },
+  {
+   "path": "renders/_rig_measure/face_anatomy.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/linework/face_anatomy.json",
+   "sha12": "a5dc7f5967ab"
+  },
+  {
+   "path": "renders/_rig_measure/hair.json",
+   "status": "NOT_RECOVERABLE",
+   "from": "measured",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_rig_measure/hires_bind.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/quality/hires_bind.json",
+   "sha12": "10c25859848b"
+  },
+  {
+   "path": "renders/_rig_measure/lid_bones.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/linework/lid_bones.json",
+   "sha12": "1ad04af065f4"
+  },
+  {
+   "path": "renders/_rig_measure/lid_lines.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/linework/lid_lines.json",
+   "sha12": "e6bcc521efee"
+  },
+  {
+   "path": "renders/_rig_measure/linework.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/linework/linework.json",
+   "sha12": "5c7a42098352"
+  },
+  {
+   "path": "renders/_rig_measure/linework_3d.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/linework/linework_3d.json",
+   "sha12": "3497a1d834ad"
+  },
+  {
+   "path": "renders/_rig_measure/mouth_anatomy.json",
+   "status": "PRESENT",
+   "from": "",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_rig_measure/mouth_frame_bridge.json",
+   "status": "NOT_RECOVERABLE",
+   "from": "measured",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_rig_measure/nostril_flare.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/hires_nostril/nostril_flare.json",
+   "sha12": "239b6fb68c5c"
+  },
+  {
+   "path": "renders/_rig_measure/painted_eyes.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/linework/painted_eyes.json",
+   "sha12": "d42258b6b232"
+  },
+  {
+   "path": "renders/_rig_measure/sigil.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/linework/sigil.json",
+   "sha12": "2ba410a836b0"
+  },
+  {
+   "path": "renders/_rig_measure/sigil_uv_mask.png",
+   "status": "RESTORED",
+   "from": "docs/evidence/linework/sigil_uv_mask.png",
+   "sha12": "24bb90e50072"
+  },
+  {
+   "path": "renders/_rig_measure/white_px.json",
+   "status": "RESTORED",
+   "from": "docs/evidence/linework/white_px.json",
+   "sha12": "ab4c5f6839c5"
+  },
+  {
+   "path": "renders/_session/MARS_MESH_rest.npz",
+   "status": "NOT_RECOVERABLE",
+   "from": "scratch",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_session/params.json",
+   "status": "NOT_RECOVERABLE",
+   "from": "scratch",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_tongue/ID_WIDE.png",
+   "status": "NOT_RECOVERABLE",
+   "from": "render",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_tongue/LIP_SHARDS.png",
+   "status": "NOT_RECOVERABLE",
+   "from": "render",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_tongue/MARS_FACE_SHAVED2.blend",
+   "status": "NOT_RECOVERABLE",
+   "from": "candidate",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_tongue/MARS_FACE_SHAVED3.blend",
+   "status": "NOT_RECOVERABLE",
+   "from": "candidate",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_tongue/MARS_FACE_TONGUE.blend",
+   "status": "NOT_RECOVERABLE",
+   "from": "candidate",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_tongue/MARS_FACE_V4.blend",
+   "status": "NOT_RECOVERABLE",
+   "from": "candidate",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_tongue/lip_puzzle_pieces.json",
+   "status": "NOT_RECOVERABLE",
+   "from": "measured",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_tongue/membranes.json",
+   "status": "NOT_RECOVERABLE",
+   "from": "measured",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_tongue/skin_faces_in_the_hole.json",
+   "status": "NOT_RECOVERABLE",
+   "from": "measured",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_tongue/skin_in_the_mouth.json",
+   "status": "NOT_RECOVERABLE",
+   "from": "measured",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_x/frame.png",
+   "status": "NOT_RECOVERABLE",
+   "from": "render",
+   "sha12": ""
+  },
+  {
+   "path": "renders/_x/head.npz",
+   "status": "NOT_RECOVERABLE",
+   "from": "scratch",
+   "sha12": ""
+  }
+ ]
+}

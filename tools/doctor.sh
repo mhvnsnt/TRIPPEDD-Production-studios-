@@ -35,6 +35,17 @@ else
   fi
 fi
 
+if [ -x vendor/blender/blender ]; then
+  if [ -e /usr/lib/x86_64-linux-gnu/libEGL.so.1 ]; then
+    say "blender render (EEVEE)" "libEGL present"
+  else
+    # The binary runs and --version works; it ABORTS at the first render. That is
+    # a different failure from "blender is missing" and it reads like a bad build.
+    say "blender render (EEVEE)" "WILL ABORT -- no libEGL.so.1: apt-get update && apt-get install -y libegl1"
+    BAD=1
+  fi
+fi
+
 [ -x vendor/rhubarb/rhubarb ] && say "rhubarb" "present" || say "rhubarb" "MISSING (viseme timing only)"
 
 PY=./.trippedd_venv/bin/python
@@ -91,7 +102,14 @@ else
     ./.trippedd_venv/bin/pip -q install --upgrade pip >/dev/null 2>&1
     # pymeshlab's plugins need libOpenGL.so.0, which is NOT in the image and whose
     # apt package reads as "Unable to locate" until apt-get update has run.
-    (apt-get update -qq && apt-get install -y -qq libopengl0) >/dev/null 2>&1
+    # libopengl0  pymeshlab's Qt plugins (without it the remeshing filter is absent)
+    # libegl1/libgl1 Blender's EEVEE -- without libEGL.so.1 blender ABORTS with
+    #              "Couldn't open libEGL.so.1", which reads like a broken build
+    # None of these are in the image, and apt reports them as "Unable to locate
+    # package" until apt-get update has run -- which is why they looked absent
+    # rather than merely unfetched.
+    (apt-get update -qq && apt-get install -y -qq libopengl0 libegl1 libgl1 \
+        libglx-mesa0 libxi6 libxxf86vm1 libxfixes3 libxrender1 libsm6) >/dev/null 2>&1
     ./.trippedd_venv/bin/pip -q install --no-cache-dir numpy scipy trimesh pillow \
         libigl pycpd rtree pymeshlab mediapipe >/dev/null 2>&1
     [ -x "$PY" ] && say "venv" "restored: $("$PY" --version 2>&1)"
@@ -107,6 +125,14 @@ if [ ! -e renders/_rig_measure/mouth_anatomy.json ] \
   mkdir -p renders/_rig_measure
   cp docs/evidence/linework/mouth_anatomy.json renders/_rig_measure/mouth_anatomy.json
   say "mouth_anatomy.json" "restored from docs/evidence/linework/ (the durable copy)"
+fi
+
+# 48 PATHS UNDER renders/ ARE READ BY TOOLS AND renders/ IS GITIGNORED. 19 of them
+# are recoverable from published evidence; mouth_proof.py -- the gate that decides
+# whether his mouth is done -- cannot even START without face_anatomy.json.
+if [ -x "$PY" ]; then
+  MI="$("$PY" tools/restore_measured_inputs.py $([ "$FIX" = 1 ] && echo --fix) --quiet 2>&1 | tail -2)"
+  printf '  %s\n' "$MI"
 fi
 
 for p in vendor/ict/ict_facs.npz assets/donor/gnm_oral/mouth_sock.npz \

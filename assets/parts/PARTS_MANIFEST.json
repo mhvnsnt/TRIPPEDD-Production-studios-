@@ -1,0 +1,4301 @@
+{
+ "schema": "trippedd.parts/v1",
+ "generated": "2026-12-06T23:04:39Z",
+ "tool": "tools/character/preserve_failure_parts.py",
+ "why": "a clean redo from the base GLB is only safe if no part of any earlier attempt can be lost by doing it. Parts inside a .blend are hostage to Blender; these are not.",
+ "mmPerUnit": 0.00386,
+ "measuredMouthWidthMW": 0.193,
+ "retrieve": {
+  "python": "np.load('assets/parts/<sha12>.npz') -- verts, poly_sizes/poly_verts, uv, loop_normals, key::<name> deltas, vg_i::/vg_w::<group>",
+  "anything": "assets/parts/<sha12>.glb"
+ },
+ "textures": [
+  {
+   "name": "neon_blue_head_3d_model_basecolor",
+   "size": [
+    1024,
+    1024
+   ],
+   "path": "assets/parts/textures/neon_blue_head_3d_model_basecolor.png",
+   "bytes": 1944726,
+   "sha256": "16dfd7461131771ce2b22356413880d4d55b5a3bb42598dc42d3e6c70ada707f"
+  },
+  {
+   "name": "neon_blue_head_3d_model_normal",
+   "size": [
+    1024,
+    1024
+   ],
+   "path": "assets/parts/textures/neon_blue_head_3d_model_normal.png",
+   "bytes": 814758,
+   "sha256": "9daca08cbcfe6cc46dc39b01c7a57f29eb20dbc2fc482a2d87e3d847164570cc"
+  },
+  {
+   "name": "neon_blue_head_3d_model_rm",
+   "size": [
+    1024,
+    1024
+   ],
+   "path": "assets/parts/textures/neon_blue_head_3d_model_rm.png",
+   "bytes": 667474,
+   "sha256": "85adf0f3cc662610a15419aab56beedd72a2a0442e4395ea00cf5d1d510c217f"
+  }
+ ],
+ "glbNote": "the .glb carries geometry, UVs and materials but NOT shape keys -- glTF writes each key as a full vertex array (52 MB vs the npz's 8.6 MB of deltas). Read keys from the .npz.",
+ "parts": [
+  {
+   "part": "a924a26bbbd3",
+   "npz": "assets/parts/a924a26bbbd3.npz",
+   "npzBytes": 1115730,
+   "npzSha256": "90a27249fe8e0984b8abf842b8423b07d3b6d96fe84083f1f7e7afbcc8a1e216",
+   "verts": 47021,
+   "polygons": 46778,
+   "triangles": 46778,
+   "ngons": 0,
+   "maxPolySides": 3,
+   "materials": [
+    "tripo_mat_63779a1f-eb9a-4b4a-a12c-e90b88a426b1"
+   ],
+   "shapeKeys": [
+    {
+     "name": "viseme_AA",
+     "moves": true,
+     "maxTravelMM": 25.6088
+    },
+    {
+     "name": "viseme_EE",
+     "moves": true,
+     "maxTravelMM": 13.6827
+    },
+    {
+     "name": "viseme_OH",
+     "moves": true,
+     "maxTravelMM": 19.8213
+    },
+    {
+     "name": "viseme_MM",
+     "moves": true,
+     "maxTravelMM": 0.0688
+    },
+    {
+     "name": "viseme_FF",
+     "moves": true,
+     "maxTravelMM": 6.5675
+    },
+    {
+     "name": "blink_L",
+     "moves": true,
+     "maxTravelMM": 18.3505
+    },
+    {
+     "name": "blink_R",
+     "moves": true,
+     "maxTravelMM": 20.0807
+    },
+    {
+     "name": "brow_up",
+     "moves": true,
+     "maxTravelMM": 10.9077
+    },
+    {
+     "name": "smile",
+     "moves": true,
+     "maxTravelMM": 9.1499
+    }
+   ],
+   "vertexGroups": [
+    {
+     "name": "root",
+     "verts": 0
+    },
+    {
+     "name": "neck",
+     "verts": 0
+    },
+    {
+     "name": "head",
+     "verts": 47021
+    },
+    {
+     "name": "jaw",
+     "verts": 7017
+    },
+    {
+     "name": "eye_L",
+     "verts": 0
+    },
+    {
+     "name": "eye_R",
+     "verts": 0
+    }
+   ],
+   "smoothFaces": 46739,
+   "hasCustomNormals": true,
+   "hasUV": true,
+   "boundsMM": {
+    "min": [
+     -126.419,
+     -125.731,
+     0.008
+    ],
+    "max": [
+     125.249,
+     126.458,
+     218.446
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_rigged.blend",
+     "object": "MARS_MESH"
+    }
+   ],
+   "glb": "assets/parts/a924a26bbbd3.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 2188604,
+   "glbSha256": "2a740b25907988237b4716e952494ca7d58a3f9eacdc75779aed2fe0db3ba965"
+  },
+  {
+   "part": "d3b8ae116fd4",
+   "npz": "assets/parts/d3b8ae116fd4.npz",
+   "npzBytes": 8616253,
+   "npzSha256": "496041b6b902655d18f7f5502ae6af9dc268ddaab1f1d8b7af708447c460f83e",
+   "verts": 34147,
+   "polygons": 68316,
+   "triangles": 68316,
+   "ngons": 0,
+   "maxPolySides": 3,
+   "materials": [
+    "tripo_mat_63779a1f-eb9a-4b4a-a12c-e90b88a426b1",
+    "MARS_ORAL_MAT"
+   ],
+   "shapeKeys": [
+    {
+     "name": "lip_upper_raise",
+     "moves": true,
+     "maxTravelMM": 4.2397
+    },
+    {
+     "name": "lip_lower_depress",
+     "moves": true,
+     "maxTravelMM": 5.1087
+    },
+    {
+     "name": "lip_upper_curl",
+     "moves": true,
+     "maxTravelMM": 2.149
+    },
+    {
+     "name": "lip_lower_curl",
+     "moves": true,
+     "maxTravelMM": 3.0385
+    },
+    {
+     "name": "lip_protrude",
+     "moves": true,
+     "maxTravelMM": 4.4373
+    },
+    {
+     "name": "lip_compress",
+     "moves": true,
+     "maxTravelMM": 2.2076
+    },
+    {
+     "name": "lip_seal",
+     "moves": true,
+     "maxTravelMM": 3.6802
+    },
+    {
+     "name": "lip_corner_L_up",
+     "moves": true,
+     "maxTravelMM": 4.972
+    },
+    {
+     "name": "lip_corner_R_up",
+     "moves": true,
+     "maxTravelMM": 5.1643
+    },
+    {
+     "name": "lip_corner_L_wide",
+     "moves": true,
+     "maxTravelMM": 5.4837
+    },
+    {
+     "name": "lip_corner_R_wide",
+     "moves": true,
+     "maxTravelMM": 5.2804
+    },
+    {
+     "name": "lip_corner_L_in",
+     "moves": true,
+     "maxTravelMM": 4.25
+    },
+    {
+     "name": "lip_corner_R_in",
+     "moves": true,
+     "maxTravelMM": 4.0681
+    },
+    {
+     "name": "mouth_funnel",
+     "moves": true,
+     "maxTravelMM": 3.8019
+    },
+    {
+     "name": "cheek_puff_L",
+     "moves": true,
+     "maxTravelMM": 4.1269
+    },
+    {
+     "name": "cheek_puff_R",
+     "moves": true,
+     "maxTravelMM": 4.2251
+    },
+    {
+     "name": "cheek_suck_L",
+     "moves": true,
+     "maxTravelMM": 2.7034
+    },
+    {
+     "name": "cheek_suck_R",
+     "moves": true,
+     "maxTravelMM": 2.7788
+    },
+    {
+     "name": "blink_L",
+     "moves": true,
+     "maxTravelMM": 24.7215
+    },
+    {
+     "name": "blink_R",
+     "moves": true,
+     "maxTravelMM": 21.4147
+    },
+    {
+     "name": "squint_L",
+     "moves": true,
+     "maxTravelMM": 2.393
+    },
+    {
+     "name": "squint_R",
+     "moves": true,
+     "maxTravelMM": 2.4281
+    },
+    {
+     "name": "nostril_flare_L",
+     "moves": true,
+     "maxTravelMM": 5.3176
+    },
+    {
+     "name": "nostril_flare_R",
+     "moves": true,
+     "maxTravelMM": 4.9707
+    },
+    {
+     "name": "nose_wrinkle",
+     "moves": true,
+     "maxTravelMM": 4.0967
+    },
+    {
+     "name": "brow_up_L",
+     "moves": true,
+     "maxTravelMM": 10.3069
+    },
+    {
+     "name": "brow_up_R",
+     "moves": true,
+     "maxTravelMM": 10.7083
+    },
+    {
+     "name": "brow_down_L",
+     "moves": true,
+     "maxTravelMM": 6.4852
+    },
+    {
+     "name": "brow_down_R",
+     "moves": true,
+     "maxTravelMM": 6.7748
+    },
+    {
+     "name": "nose_sneer",
+     "moves": true,
+     "maxTravelMM": 3.8082
+    },
+    {
+     "name": "facs_browDown_R",
+     "moves": true,
+     "maxTravelMM": 4.1648
+    },
+    {
+     "name": "facs_browDown_L",
+     "moves": true,
+     "maxTravelMM": 4.5499
+    },
+    {
+     "name": "facs_browInnerUp_R",
+     "moves": true,
+     "maxTravelMM": 5.4083
+    },
+    {
+     "name": "facs_browInnerUp_L",
+     "moves": true,
+     "maxTravelMM": 5.5836
+    },
+    {
+     "name": "facs_browOuterUp_R",
+     "moves": true,
+     "maxTravelMM": 6.623
+    },
+    {
+     "name": "facs_browOuterUp_L",
+     "moves": true,
+     "maxTravelMM": 6.3037
+    },
+    {
+     "name": "facs_cheekPuff_R",
+     "moves": true,
+     "maxTravelMM": 12.5455
+    },
+    {
+     "name": "facs_cheekPuff_L",
+     "moves": true,
+     "maxTravelMM": 12.4713
+    },
+    {
+     "name": "facs_cheekRaiser_R",
+     "moves": true,
+     "maxTravelMM": 6.6637
+    },
+    {
+     "name": "facs_cheekRaiser_L",
+     "moves": true,
+     "maxTravelMM": 6.7178
+    },
+    {
+     "name": "facs_cheekSquint_R",
+     "moves": true,
+     "maxTravelMM": 6.0751
+    },
+    {
+     "name": "facs_cheekSquint_L",
+     "moves": true,
+     "maxTravelMM": 6.1221
+    },
+    {
+     "name": "facs_eyeBlink_R",
+     "moves": true,
+     "maxTravelMM": 6.2108
+    },
+    {
+     "name": "facs_eyeBlink_L",
+     "moves": true,
+     "maxTravelMM": 6.9351
+    },
+    {
+     "name": "facs_eyeLookDown_R",
+     "moves": true,
+     "maxTravelMM": 5.2839
+    },
+    {
+     "name": "facs_eyeLookDown_L",
+     "moves": true,
+     "maxTravelMM": 5.7766
+    },
+    {
+     "name": "facs_eyeLookIn_R",
+     "moves": true,
+     "maxTravelMM": 1.8401
+    },
+    {
+     "name": "facs_eyeLookIn_L",
+     "moves": true,
+     "maxTravelMM": 1.951
+    },
+    {
+     "name": "facs_eyeLookOut_R",
+     "moves": true,
+     "maxTravelMM": 2.0899
+    },
+    {
+     "name": "facs_eyeLookOut_L",
+     "moves": true,
+     "maxTravelMM": 1.9198
+    },
+    {
+     "name": "facs_eyeLookUp_R",
+     "moves": true,
+     "maxTravelMM": 2.1639
+    },
+    {
+     "name": "facs_eyeLookUp_L",
+     "moves": true,
+     "maxTravelMM": 2.324
+    },
+    {
+     "name": "facs_eyeSquint_R",
+     "moves": true,
+     "maxTravelMM": 2.8114
+    },
+    {
+     "name": "facs_eyeSquint_L",
+     "moves": true,
+     "maxTravelMM": 2.507
+    },
+    {
+     "name": "facs_eyeWide_R",
+     "moves": true,
+     "maxTravelMM": 2.0987
+    },
+    {
+     "name": "facs_eyeWide_L",
+     "moves": true,
+     "maxTravelMM": 2.2607
+    },
+    {
+     "name": "facs_jawForward",
+     "moves": true,
+     "maxTravelMM": 10.7398
+    },
+    {
+     "name": "facs_jawLeft",
+     "moves": true,
+     "maxTravelMM": 8.7865
+    },
+    {
+     "name": "facs_jawOpen",
+     "moves": true,
+     "maxTravelMM": 39.7527
+    },
+    {
+     "name": "facs_jawRight",
+     "moves": true,
+     "maxTravelMM": 8.8177
+    },
+    {
+     "name": "facs_mouthClose",
+     "moves": true,
+     "maxTravelMM": 40.7743
+    },
+    {
+     "name": "facs_mouthDimple_R",
+     "moves": true,
+     "maxTravelMM": 8.0531
+    },
+    {
+     "name": "facs_mouthDimple_L",
+     "moves": true,
+     "maxTravelMM": 7.6252
+    },
+    {
+     "name": "facs_mouthFrown_R",
+     "moves": true,
+     "maxTravelMM": 5.5304
+    },
+    {
+     "name": "facs_mouthFrown_L",
+     "moves": true,
+     "maxTravelMM": 5.7908
+    },
+    {
+     "name": "facs_mouthFunnel",
+     "moves": true,
+     "maxTravelMM": 10.0504
+    },
+    {
+     "name": "facs_mouthLeft",
+     "moves": true,
+     "maxTravelMM": 17.424
+    },
+    {
+     "name": "facs_mouthLowerDown_R",
+     "moves": true,
+     "maxTravelMM": 4.3588
+    },
+    {
+     "name": "facs_mouthLowerDown_L",
+     "moves": true,
+     "maxTravelMM": 4.435
+    },
+    {
+     "name": "facs_mouthPress_R",
+     "moves": true,
+     "maxTravelMM": 4.2329
+    },
+    {
+     "name": "facs_mouthPress_L",
+     "moves": true,
+     "maxTravelMM": 4.047
+    },
+    {
+     "name": "facs_mouthPucker",
+     "moves": true,
+     "maxTravelMM": 9.5331
+    },
+    {
+     "name": "facs_mouthRight",
+     "moves": true,
+     "maxTravelMM": 17.7064
+    },
+    {
+     "name": "facs_mouthRollLower",
+     "moves": true,
+     "maxTravelMM": 11.9957
+    },
+    {
+     "name": "facs_mouthRollUpper",
+     "moves": true,
+     "maxTravelMM": 10.6468
+    },
+    {
+     "name": "facs_mouthShrugLower",
+     "moves": true,
+     "maxTravelMM": 10.9765
+    },
+    {
+     "name": "facs_mouthShrugUpper",
+     "moves": true,
+     "maxTravelMM": 5.9599
+    },
+    {
+     "name": "facs_mouthSmile_R",
+     "moves": true,
+     "maxTravelMM": 11.8932
+    },
+    {
+     "name": "facs_mouthSmile_L",
+     "moves": true,
+     "maxTravelMM": 11.9225
+    },
+    {
+     "name": "facs_mouthStretch_R",
+     "moves": true,
+     "maxTravelMM": 6.9014
+    },
+    {
+     "name": "facs_mouthStretch_L",
+     "moves": true,
+     "maxTravelMM": 6.2419
+    },
+    {
+     "name": "facs_mouthUpperUp_R",
+     "moves": true,
+     "maxTravelMM": 7.5897
+    },
+    {
+     "name": "facs_mouthUpperUp_L",
+     "moves": true,
+     "maxTravelMM": 7.0208
+    },
+    {
+     "name": "facs_noseSneer_R",
+     "moves": true,
+     "maxTravelMM": 9.6985
+    },
+    {
+     "name": "facs_noseSneer_L",
+     "moves": true,
+     "maxTravelMM": 9.7247
+    },
+    {
+     "name": "nostril_flare",
+     "moves": true,
+     "maxTravelMM": 2.3099
+    },
+    {
+     "name": "blink_own_L",
+     "moves": true,
+     "maxTravelMM": 11.6657
+    },
+    {
+     "name": "blink_own_R",
+     "moves": true,
+     "maxTravelMM": 8.7359
+    }
+   ],
+   "vertexGroups": [
+    {
+     "name": "root",
+     "verts": 0
+    },
+    {
+     "name": "neck",
+     "verts": 0
+    },
+    {
+     "name": "head",
+     "verts": 30368
+    },
+    {
+     "name": "jaw",
+     "verts": 12385
+    },
+    {
+     "name": "tongue_root",
+     "verts": 0
+    },
+    {
+     "name": "tongue_mid",
+     "verts": 0
+    },
+    {
+     "name": "tongue_tip",
+     "verts": 0
+    },
+    {
+     "name": "eye_L",
+     "verts": 0
+    },
+    {
+     "name": "eye_R",
+     "verts": 0
+    },
+    {
+     "name": "HAIR_WEIGHT",
+     "verts": 18020
+    },
+    {
+     "name": "HAIR_PIN",
+     "verts": 34146
+    }
+   ],
+   "smoothFaces": 68316,
+   "hasCustomNormals": true,
+   "hasUV": true,
+   "boundsMM": {
+    "min": [
+     -126.419,
+     -125.731,
+     0.008
+    ],
+    "max": [
+     125.249,
+     126.458,
+     218.446
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_DISTORTED.blend",
+     "object": "MARS_MESH"
+    }
+   ],
+   "glb": "assets/parts/d3b8ae116fd4.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 3453080,
+   "glbSha256": "58845bdc1527608bfe6e2541b58c4570fba8a2bdae3c84359ceb95f65baee8e3"
+  },
+  {
+   "part": "1b5714042f49",
+   "npz": "assets/parts/1b5714042f49.npz",
+   "npzBytes": 8521131,
+   "npzSha256": "fe8df3b423eadd8a67ab91d751b344c70334069ec4f24fd7bca60c2862bfa539",
+   "verts": 34147,
+   "polygons": 68316,
+   "triangles": 68316,
+   "ngons": 0,
+   "maxPolySides": 3,
+   "materials": [
+    "tripo_mat_63779a1f-eb9a-4b4a-a12c-e90b88a426b1",
+    "MARS_ORAL_MAT"
+   ],
+   "shapeKeys": [
+    {
+     "name": "lip_upper_raise",
+     "moves": true,
+     "maxTravelMM": 4.2397
+    },
+    {
+     "name": "lip_lower_depress",
+     "moves": true,
+     "maxTravelMM": 5.1087
+    },
+    {
+     "name": "lip_upper_curl",
+     "moves": true,
+     "maxTravelMM": 2.149
+    },
+    {
+     "name": "lip_lower_curl",
+     "moves": true,
+     "maxTravelMM": 3.0385
+    },
+    {
+     "name": "lip_protrude",
+     "moves": true,
+     "maxTravelMM": 4.4373
+    },
+    {
+     "name": "lip_compress",
+     "moves": true,
+     "maxTravelMM": 2.2076
+    },
+    {
+     "name": "lip_seal",
+     "moves": true,
+     "maxTravelMM": 3.6802
+    },
+    {
+     "name": "lip_corner_L_up",
+     "moves": true,
+     "maxTravelMM": 4.972
+    },
+    {
+     "name": "lip_corner_R_up",
+     "moves": true,
+     "maxTravelMM": 5.1643
+    },
+    {
+     "name": "lip_corner_L_wide",
+     "moves": true,
+     "maxTravelMM": 5.4837
+    },
+    {
+     "name": "lip_corner_R_wide",
+     "moves": true,
+     "maxTravelMM": 5.2804
+    },
+    {
+     "name": "lip_corner_L_in",
+     "moves": true,
+     "maxTravelMM": 4.25
+    },
+    {
+     "name": "lip_corner_R_in",
+     "moves": true,
+     "maxTravelMM": 4.0681
+    },
+    {
+     "name": "mouth_funnel",
+     "moves": true,
+     "maxTravelMM": 3.8019
+    },
+    {
+     "name": "cheek_puff_L",
+     "moves": true,
+     "maxTravelMM": 4.1269
+    },
+    {
+     "name": "cheek_puff_R",
+     "moves": true,
+     "maxTravelMM": 4.2251
+    },
+    {
+     "name": "cheek_suck_L",
+     "moves": true,
+     "maxTravelMM": 2.7034
+    },
+    {
+     "name": "cheek_suck_R",
+     "moves": true,
+     "maxTravelMM": 2.7788
+    },
+    {
+     "name": "blink_L",
+     "moves": true,
+     "maxTravelMM": 24.7215
+    },
+    {
+     "name": "blink_R",
+     "moves": true,
+     "maxTravelMM": 21.4147
+    },
+    {
+     "name": "squint_L",
+     "moves": true,
+     "maxTravelMM": 2.393
+    },
+    {
+     "name": "squint_R",
+     "moves": true,
+     "maxTravelMM": 2.4281
+    },
+    {
+     "name": "nostril_flare_L",
+     "moves": true,
+     "maxTravelMM": 5.3176
+    },
+    {
+     "name": "nostril_flare_R",
+     "moves": true,
+     "maxTravelMM": 4.9707
+    },
+    {
+     "name": "nose_wrinkle",
+     "moves": true,
+     "maxTravelMM": 4.0967
+    },
+    {
+     "name": "brow_up_L",
+     "moves": true,
+     "maxTravelMM": 10.3069
+    },
+    {
+     "name": "brow_up_R",
+     "moves": true,
+     "maxTravelMM": 10.7083
+    },
+    {
+     "name": "brow_down_L",
+     "moves": true,
+     "maxTravelMM": 6.4852
+    },
+    {
+     "name": "brow_down_R",
+     "moves": true,
+     "maxTravelMM": 6.7748
+    },
+    {
+     "name": "nose_sneer",
+     "moves": true,
+     "maxTravelMM": 3.8082
+    },
+    {
+     "name": "facs_browDown_R",
+     "moves": true,
+     "maxTravelMM": 4.1648
+    },
+    {
+     "name": "facs_browDown_L",
+     "moves": true,
+     "maxTravelMM": 4.5499
+    },
+    {
+     "name": "facs_browInnerUp_R",
+     "moves": true,
+     "maxTravelMM": 5.4083
+    },
+    {
+     "name": "facs_browInnerUp_L",
+     "moves": true,
+     "maxTravelMM": 5.5836
+    },
+    {
+     "name": "facs_browOuterUp_R",
+     "moves": true,
+     "maxTravelMM": 6.623
+    },
+    {
+     "name": "facs_browOuterUp_L",
+     "moves": true,
+     "maxTravelMM": 6.3037
+    },
+    {
+     "name": "facs_cheekPuff_R",
+     "moves": true,
+     "maxTravelMM": 12.5455
+    },
+    {
+     "name": "facs_cheekPuff_L",
+     "moves": true,
+     "maxTravelMM": 12.4713
+    },
+    {
+     "name": "facs_cheekRaiser_R",
+     "moves": true,
+     "maxTravelMM": 6.6637
+    },
+    {
+     "name": "facs_cheekRaiser_L",
+     "moves": true,
+     "maxTravelMM": 6.7178
+    },
+    {
+     "name": "facs_cheekSquint_R",
+     "moves": true,
+     "maxTravelMM": 6.0751
+    },
+    {
+     "name": "facs_cheekSquint_L",
+     "moves": true,
+     "maxTravelMM": 6.1221
+    },
+    {
+     "name": "facs_eyeBlink_R",
+     "moves": true,
+     "maxTravelMM": 6.2108
+    },
+    {
+     "name": "facs_eyeBlink_L",
+     "moves": true,
+     "maxTravelMM": 6.9351
+    },
+    {
+     "name": "facs_eyeLookDown_R",
+     "moves": true,
+     "maxTravelMM": 5.2839
+    },
+    {
+     "name": "facs_eyeLookDown_L",
+     "moves": true,
+     "maxTravelMM": 5.7766
+    },
+    {
+     "name": "facs_eyeLookIn_R",
+     "moves": true,
+     "maxTravelMM": 1.8401
+    },
+    {
+     "name": "facs_eyeLookIn_L",
+     "moves": true,
+     "maxTravelMM": 1.951
+    },
+    {
+     "name": "facs_eyeLookOut_R",
+     "moves": true,
+     "maxTravelMM": 2.0899
+    },
+    {
+     "name": "facs_eyeLookOut_L",
+     "moves": true,
+     "maxTravelMM": 1.9198
+    },
+    {
+     "name": "facs_eyeLookUp_R",
+     "moves": true,
+     "maxTravelMM": 2.1639
+    },
+    {
+     "name": "facs_eyeLookUp_L",
+     "moves": true,
+     "maxTravelMM": 2.324
+    },
+    {
+     "name": "facs_eyeSquint_R",
+     "moves": true,
+     "maxTravelMM": 2.8114
+    },
+    {
+     "name": "facs_eyeSquint_L",
+     "moves": true,
+     "maxTravelMM": 2.507
+    },
+    {
+     "name": "facs_eyeWide_R",
+     "moves": true,
+     "maxTravelMM": 2.0987
+    },
+    {
+     "name": "facs_eyeWide_L",
+     "moves": true,
+     "maxTravelMM": 2.2607
+    },
+    {
+     "name": "facs_jawForward",
+     "moves": true,
+     "maxTravelMM": 10.7398
+    },
+    {
+     "name": "facs_jawLeft",
+     "moves": true,
+     "maxTravelMM": 8.7865
+    },
+    {
+     "name": "facs_jawOpen",
+     "moves": true,
+     "maxTravelMM": 39.7527
+    },
+    {
+     "name": "facs_jawRight",
+     "moves": true,
+     "maxTravelMM": 8.8177
+    },
+    {
+     "name": "facs_mouthClose",
+     "moves": true,
+     "maxTravelMM": 40.7743
+    },
+    {
+     "name": "facs_mouthDimple_R",
+     "moves": true,
+     "maxTravelMM": 8.0531
+    },
+    {
+     "name": "facs_mouthDimple_L",
+     "moves": true,
+     "maxTravelMM": 7.6252
+    },
+    {
+     "name": "facs_mouthFrown_R",
+     "moves": true,
+     "maxTravelMM": 5.5304
+    },
+    {
+     "name": "facs_mouthFrown_L",
+     "moves": true,
+     "maxTravelMM": 5.7908
+    },
+    {
+     "name": "facs_mouthFunnel",
+     "moves": true,
+     "maxTravelMM": 10.0504
+    },
+    {
+     "name": "facs_mouthLeft",
+     "moves": true,
+     "maxTravelMM": 17.424
+    },
+    {
+     "name": "facs_mouthLowerDown_R",
+     "moves": true,
+     "maxTravelMM": 4.3588
+    },
+    {
+     "name": "facs_mouthLowerDown_L",
+     "moves": true,
+     "maxTravelMM": 4.435
+    },
+    {
+     "name": "facs_mouthPress_R",
+     "moves": true,
+     "maxTravelMM": 4.2329
+    },
+    {
+     "name": "facs_mouthPress_L",
+     "moves": true,
+     "maxTravelMM": 4.047
+    },
+    {
+     "name": "facs_mouthPucker",
+     "moves": true,
+     "maxTravelMM": 9.5331
+    },
+    {
+     "name": "facs_mouthRight",
+     "moves": true,
+     "maxTravelMM": 17.7064
+    },
+    {
+     "name": "facs_mouthRollLower",
+     "moves": true,
+     "maxTravelMM": 11.9957
+    },
+    {
+     "name": "facs_mouthRollUpper",
+     "moves": true,
+     "maxTravelMM": 10.6468
+    },
+    {
+     "name": "facs_mouthShrugLower",
+     "moves": true,
+     "maxTravelMM": 10.9765
+    },
+    {
+     "name": "facs_mouthShrugUpper",
+     "moves": true,
+     "maxTravelMM": 5.9599
+    },
+    {
+     "name": "facs_mouthSmile_R",
+     "moves": true,
+     "maxTravelMM": 11.8932
+    },
+    {
+     "name": "facs_mouthSmile_L",
+     "moves": true,
+     "maxTravelMM": 11.9225
+    },
+    {
+     "name": "facs_mouthStretch_R",
+     "moves": true,
+     "maxTravelMM": 6.9014
+    },
+    {
+     "name": "facs_mouthStretch_L",
+     "moves": true,
+     "maxTravelMM": 6.2419
+    },
+    {
+     "name": "facs_mouthUpperUp_R",
+     "moves": true,
+     "maxTravelMM": 7.5897
+    },
+    {
+     "name": "facs_mouthUpperUp_L",
+     "moves": true,
+     "maxTravelMM": 7.0208
+    },
+    {
+     "name": "facs_noseSneer_R",
+     "moves": true,
+     "maxTravelMM": 9.6985
+    },
+    {
+     "name": "facs_noseSneer_L",
+     "moves": true,
+     "maxTravelMM": 9.7247
+    },
+    {
+     "name": "nostril_flare",
+     "moves": true,
+     "maxTravelMM": 2.3099
+    },
+    {
+     "name": "blink_own_L",
+     "moves": true,
+     "maxTravelMM": 11.6657
+    },
+    {
+     "name": "blink_own_R",
+     "moves": true,
+     "maxTravelMM": 8.7359
+    }
+   ],
+   "vertexGroups": [
+    {
+     "name": "root",
+     "verts": 0
+    },
+    {
+     "name": "neck",
+     "verts": 0
+    },
+    {
+     "name": "head",
+     "verts": 32325
+    },
+    {
+     "name": "jaw",
+     "verts": 13653
+    },
+    {
+     "name": "tongue_root",
+     "verts": 0
+    },
+    {
+     "name": "tongue_mid",
+     "verts": 0
+    },
+    {
+     "name": "tongue_tip",
+     "verts": 0
+    },
+    {
+     "name": "eye_L",
+     "verts": 0
+    },
+    {
+     "name": "eye_R",
+     "verts": 0
+    },
+    {
+     "name": "HAIR_WEIGHT",
+     "verts": 18114
+    },
+    {
+     "name": "HAIR_PIN",
+     "verts": 34147
+    }
+   ],
+   "smoothFaces": 68277,
+   "hasCustomNormals": true,
+   "hasUV": true,
+   "boundsMM": {
+    "min": [
+     -126.419,
+     -125.731,
+     0.008
+    ],
+    "max": [
+     125.249,
+     126.458,
+     218.446
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_D_DISTORTED.blend",
+     "object": "MARS_MESH"
+    }
+   ],
+   "glb": "assets/parts/1b5714042f49.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 4080500,
+   "glbSha256": "7526a375143909c67a37c3f777a7ae2e854dcd7b62f7350898ce9dc8fbbd769a"
+  },
+  {
+   "part": "2fd22a600bb3",
+   "npz": "assets/parts/2fd22a600bb3.npz",
+   "npzBytes": 5227665,
+   "npzSha256": "862917b7cbe628e33732742b513dd48dc23ef2ba6404e346da930f64a05747af",
+   "verts": 27865,
+   "polygons": 54720,
+   "triangles": 55591,
+   "ngons": 482,
+   "maxPolySides": 15,
+   "materials": [
+    "tripo_mat_63779a1f-eb9a-4b4a-a12c-e90b88a426b1",
+    "MARS_ORAL_MAT"
+   ],
+   "shapeKeys": [
+    {
+     "name": "lip_upper_raise",
+     "moves": true,
+     "maxTravelMM": 4.2397
+    },
+    {
+     "name": "lip_lower_depress",
+     "moves": true,
+     "maxTravelMM": 5.1087
+    },
+    {
+     "name": "lip_upper_curl",
+     "moves": true,
+     "maxTravelMM": 2.149
+    },
+    {
+     "name": "lip_lower_curl",
+     "moves": true,
+     "maxTravelMM": 3.0385
+    },
+    {
+     "name": "lip_protrude",
+     "moves": true,
+     "maxTravelMM": 4.4373
+    },
+    {
+     "name": "lip_compress",
+     "moves": true,
+     "maxTravelMM": 2.2076
+    },
+    {
+     "name": "lip_seal",
+     "moves": true,
+     "maxTravelMM": 3.6802
+    },
+    {
+     "name": "lip_corner_L_up",
+     "moves": true,
+     "maxTravelMM": 4.972
+    },
+    {
+     "name": "lip_corner_R_up",
+     "moves": true,
+     "maxTravelMM": 5.1643
+    },
+    {
+     "name": "lip_corner_L_wide",
+     "moves": true,
+     "maxTravelMM": 5.4837
+    },
+    {
+     "name": "lip_corner_R_wide",
+     "moves": true,
+     "maxTravelMM": 5.2804
+    },
+    {
+     "name": "lip_corner_L_in",
+     "moves": true,
+     "maxTravelMM": 4.25
+    },
+    {
+     "name": "lip_corner_R_in",
+     "moves": true,
+     "maxTravelMM": 4.0681
+    },
+    {
+     "name": "mouth_funnel",
+     "moves": true,
+     "maxTravelMM": 3.8019
+    },
+    {
+     "name": "cheek_puff_L",
+     "moves": true,
+     "maxTravelMM": 4.1269
+    },
+    {
+     "name": "cheek_puff_R",
+     "moves": true,
+     "maxTravelMM": 4.2251
+    },
+    {
+     "name": "cheek_suck_L",
+     "moves": true,
+     "maxTravelMM": 2.7034
+    },
+    {
+     "name": "cheek_suck_R",
+     "moves": true,
+     "maxTravelMM": 2.7788
+    },
+    {
+     "name": "blink_L",
+     "moves": true,
+     "maxTravelMM": 24.7215
+    },
+    {
+     "name": "blink_R",
+     "moves": true,
+     "maxTravelMM": 21.4147
+    },
+    {
+     "name": "squint_L",
+     "moves": true,
+     "maxTravelMM": 2.393
+    },
+    {
+     "name": "squint_R",
+     "moves": true,
+     "maxTravelMM": 2.4281
+    },
+    {
+     "name": "nostril_flare_L",
+     "moves": true,
+     "maxTravelMM": 5.3176
+    },
+    {
+     "name": "nostril_flare_R",
+     "moves": true,
+     "maxTravelMM": 4.9707
+    },
+    {
+     "name": "nose_wrinkle",
+     "moves": true,
+     "maxTravelMM": 4.0967
+    },
+    {
+     "name": "brow_up_L",
+     "moves": true,
+     "maxTravelMM": 10.3069
+    },
+    {
+     "name": "brow_up_R",
+     "moves": true,
+     "maxTravelMM": 10.7083
+    },
+    {
+     "name": "brow_down_L",
+     "moves": true,
+     "maxTravelMM": 6.4852
+    },
+    {
+     "name": "brow_down_R",
+     "moves": true,
+     "maxTravelMM": 6.7748
+    },
+    {
+     "name": "nose_sneer",
+     "moves": true,
+     "maxTravelMM": 3.8082
+    },
+    {
+     "name": "facs_browDown_R",
+     "moves": true,
+     "maxTravelMM": 4.1648
+    },
+    {
+     "name": "facs_browDown_L",
+     "moves": true,
+     "maxTravelMM": 4.5499
+    },
+    {
+     "name": "facs_browInnerUp_R",
+     "moves": true,
+     "maxTravelMM": 5.4083
+    },
+    {
+     "name": "facs_browInnerUp_L",
+     "moves": true,
+     "maxTravelMM": 5.5836
+    },
+    {
+     "name": "facs_browOuterUp_R",
+     "moves": true,
+     "maxTravelMM": 6.623
+    },
+    {
+     "name": "facs_browOuterUp_L",
+     "moves": true,
+     "maxTravelMM": 6.3037
+    },
+    {
+     "name": "facs_cheekPuff_R",
+     "moves": true,
+     "maxTravelMM": 12.5455
+    },
+    {
+     "name": "facs_cheekPuff_L",
+     "moves": true,
+     "maxTravelMM": 12.5
+    },
+    {
+     "name": "facs_cheekRaiser_R",
+     "moves": true,
+     "maxTravelMM": 6.6637
+    },
+    {
+     "name": "facs_cheekRaiser_L",
+     "moves": true,
+     "maxTravelMM": 6.7178
+    },
+    {
+     "name": "facs_cheekSquint_R",
+     "moves": true,
+     "maxTravelMM": 6.0751
+    },
+    {
+     "name": "facs_cheekSquint_L",
+     "moves": true,
+     "maxTravelMM": 6.1221
+    },
+    {
+     "name": "facs_eyeBlink_R",
+     "moves": true,
+     "maxTravelMM": 6.2108
+    },
+    {
+     "name": "facs_eyeBlink_L",
+     "moves": true,
+     "maxTravelMM": 6.9351
+    },
+    {
+     "name": "facs_eyeLookDown_R",
+     "moves": true,
+     "maxTravelMM": 5.2839
+    },
+    {
+     "name": "facs_eyeLookDown_L",
+     "moves": true,
+     "maxTravelMM": 5.7766
+    },
+    {
+     "name": "facs_eyeLookIn_R",
+     "moves": true,
+     "maxTravelMM": 1.8401
+    },
+    {
+     "name": "facs_eyeLookIn_L",
+     "moves": true,
+     "maxTravelMM": 1.951
+    },
+    {
+     "name": "facs_eyeLookOut_R",
+     "moves": true,
+     "maxTravelMM": 2.0899
+    },
+    {
+     "name": "facs_eyeLookOut_L",
+     "moves": true,
+     "maxTravelMM": 1.9198
+    },
+    {
+     "name": "facs_eyeLookUp_R",
+     "moves": true,
+     "maxTravelMM": 2.1639
+    },
+    {
+     "name": "facs_eyeLookUp_L",
+     "moves": true,
+     "maxTravelMM": 2.324
+    },
+    {
+     "name": "facs_eyeSquint_R",
+     "moves": true,
+     "maxTravelMM": 2.8114
+    },
+    {
+     "name": "facs_eyeSquint_L",
+     "moves": true,
+     "maxTravelMM": 2.507
+    },
+    {
+     "name": "facs_eyeWide_R",
+     "moves": true,
+     "maxTravelMM": 2.0987
+    },
+    {
+     "name": "facs_eyeWide_L",
+     "moves": true,
+     "maxTravelMM": 2.2607
+    },
+    {
+     "name": "facs_jawForward",
+     "moves": true,
+     "maxTravelMM": 10.7398
+    },
+    {
+     "name": "facs_jawLeft",
+     "moves": true,
+     "maxTravelMM": 8.7865
+    },
+    {
+     "name": "facs_jawOpen",
+     "moves": true,
+     "maxTravelMM": 39.7527
+    },
+    {
+     "name": "facs_jawRight",
+     "moves": true,
+     "maxTravelMM": 8.8177
+    },
+    {
+     "name": "facs_mouthClose",
+     "moves": true,
+     "maxTravelMM": 40.9257
+    },
+    {
+     "name": "facs_mouthDimple_R",
+     "moves": true,
+     "maxTravelMM": 8.0531
+    },
+    {
+     "name": "facs_mouthDimple_L",
+     "moves": true,
+     "maxTravelMM": 7.6252
+    },
+    {
+     "name": "facs_mouthFrown_R",
+     "moves": true,
+     "maxTravelMM": 5.5304
+    },
+    {
+     "name": "facs_mouthFrown_L",
+     "moves": true,
+     "maxTravelMM": 5.7908
+    },
+    {
+     "name": "facs_mouthFunnel",
+     "moves": true,
+     "maxTravelMM": 10.0504
+    },
+    {
+     "name": "facs_mouthLeft",
+     "moves": true,
+     "maxTravelMM": 17.4293
+    },
+    {
+     "name": "facs_mouthLowerDown_R",
+     "moves": true,
+     "maxTravelMM": 4.3597
+    },
+    {
+     "name": "facs_mouthLowerDown_L",
+     "moves": true,
+     "maxTravelMM": 4.435
+    },
+    {
+     "name": "facs_mouthPress_R",
+     "moves": true,
+     "maxTravelMM": 4.2329
+    },
+    {
+     "name": "facs_mouthPress_L",
+     "moves": true,
+     "maxTravelMM": 4.047
+    },
+    {
+     "name": "facs_mouthPucker",
+     "moves": true,
+     "maxTravelMM": 9.5331
+    },
+    {
+     "name": "facs_mouthRight",
+     "moves": true,
+     "maxTravelMM": 17.7364
+    },
+    {
+     "name": "facs_mouthRollLower",
+     "moves": true,
+     "maxTravelMM": 12.223
+    },
+    {
+     "name": "facs_mouthRollUpper",
+     "moves": true,
+     "maxTravelMM": 10.6488
+    },
+    {
+     "name": "facs_mouthShrugLower",
+     "moves": true,
+     "maxTravelMM": 10.9765
+    },
+    {
+     "name": "facs_mouthShrugUpper",
+     "moves": true,
+     "maxTravelMM": 5.9725
+    },
+    {
+     "name": "facs_mouthSmile_R",
+     "moves": true,
+     "maxTravelMM": 11.8932
+    },
+    {
+     "name": "facs_mouthSmile_L",
+     "moves": true,
+     "maxTravelMM": 11.9225
+    },
+    {
+     "name": "facs_mouthStretch_R",
+     "moves": true,
+     "maxTravelMM": 6.9014
+    },
+    {
+     "name": "facs_mouthStretch_L",
+     "moves": true,
+     "maxTravelMM": 6.2608
+    },
+    {
+     "name": "facs_mouthUpperUp_R",
+     "moves": true,
+     "maxTravelMM": 7.5995
+    },
+    {
+     "name": "facs_mouthUpperUp_L",
+     "moves": true,
+     "maxTravelMM": 7.0208
+    },
+    {
+     "name": "facs_noseSneer_R",
+     "moves": true,
+     "maxTravelMM": 9.6985
+    },
+    {
+     "name": "facs_noseSneer_L",
+     "moves": true,
+     "maxTravelMM": 9.7247
+    },
+    {
+     "name": "nostril_flare",
+     "moves": true,
+     "maxTravelMM": 2.3099
+    },
+    {
+     "name": "blink_own_L",
+     "moves": true,
+     "maxTravelMM": 11.6657
+    },
+    {
+     "name": "blink_own_R",
+     "moves": true,
+     "maxTravelMM": 8.7359
+    }
+   ],
+   "vertexGroups": [
+    {
+     "name": "root",
+     "verts": 0
+    },
+    {
+     "name": "neck",
+     "verts": 0
+    },
+    {
+     "name": "head",
+     "verts": 26966
+    },
+    {
+     "name": "jaw",
+     "verts": 7841
+    },
+    {
+     "name": "tongue_root",
+     "verts": 0
+    },
+    {
+     "name": "tongue_mid",
+     "verts": 0
+    },
+    {
+     "name": "tongue_tip",
+     "verts": 0
+    },
+    {
+     "name": "eye_L",
+     "verts": 0
+    },
+    {
+     "name": "eye_R",
+     "verts": 0
+    },
+    {
+     "name": "HAIR_WEIGHT",
+     "verts": 17819
+    },
+    {
+     "name": "HAIR_PIN",
+     "verts": 27865
+    }
+   ],
+   "smoothFaces": 54681,
+   "hasCustomNormals": true,
+   "hasUV": true,
+   "boundsMM": {
+    "min": [
+     -126.419,
+     -125.731,
+     0.008
+    ],
+    "max": [
+     125.249,
+     126.458,
+     218.446
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_FACE.blend",
+     "object": "MARS_MESH"
+    }
+   ],
+   "glb": "assets/parts/2fd22a600bb3.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 3813388,
+   "glbSha256": "b4ddc5ef5e9794093bbf100e485b56a462bf0048489408513ffc32b3f784dbeb"
+  },
+  {
+   "part": "eadf29dcc351",
+   "npz": "assets/parts/eadf29dcc351.npz",
+   "npzBytes": 5227778,
+   "npzSha256": "3ebfe4970e164c2531a9db210f97399c82b645a44af802f434cbab04a9244457",
+   "verts": 27865,
+   "polygons": 54704,
+   "triangles": 55537,
+   "ngons": 466,
+   "maxPolySides": 15,
+   "materials": [
+    "tripo_mat_63779a1f-eb9a-4b4a-a12c-e90b88a426b1",
+    "MARS_ORAL_MAT"
+   ],
+   "shapeKeys": [
+    {
+     "name": "lip_upper_raise",
+     "moves": true,
+     "maxTravelMM": 4.2397
+    },
+    {
+     "name": "lip_lower_depress",
+     "moves": true,
+     "maxTravelMM": 5.1087
+    },
+    {
+     "name": "lip_upper_curl",
+     "moves": true,
+     "maxTravelMM": 2.149
+    },
+    {
+     "name": "lip_lower_curl",
+     "moves": true,
+     "maxTravelMM": 3.0385
+    },
+    {
+     "name": "lip_protrude",
+     "moves": true,
+     "maxTravelMM": 4.4373
+    },
+    {
+     "name": "lip_compress",
+     "moves": true,
+     "maxTravelMM": 2.2076
+    },
+    {
+     "name": "lip_seal",
+     "moves": true,
+     "maxTravelMM": 3.6802
+    },
+    {
+     "name": "lip_corner_L_up",
+     "moves": true,
+     "maxTravelMM": 4.972
+    },
+    {
+     "name": "lip_corner_R_up",
+     "moves": true,
+     "maxTravelMM": 5.1643
+    },
+    {
+     "name": "lip_corner_L_wide",
+     "moves": true,
+     "maxTravelMM": 5.4837
+    },
+    {
+     "name": "lip_corner_R_wide",
+     "moves": true,
+     "maxTravelMM": 5.2804
+    },
+    {
+     "name": "lip_corner_L_in",
+     "moves": true,
+     "maxTravelMM": 4.25
+    },
+    {
+     "name": "lip_corner_R_in",
+     "moves": true,
+     "maxTravelMM": 4.0681
+    },
+    {
+     "name": "mouth_funnel",
+     "moves": true,
+     "maxTravelMM": 3.8019
+    },
+    {
+     "name": "cheek_puff_L",
+     "moves": true,
+     "maxTravelMM": 4.1269
+    },
+    {
+     "name": "cheek_puff_R",
+     "moves": true,
+     "maxTravelMM": 4.2251
+    },
+    {
+     "name": "cheek_suck_L",
+     "moves": true,
+     "maxTravelMM": 2.7034
+    },
+    {
+     "name": "cheek_suck_R",
+     "moves": true,
+     "maxTravelMM": 2.7788
+    },
+    {
+     "name": "blink_L",
+     "moves": true,
+     "maxTravelMM": 24.7215
+    },
+    {
+     "name": "blink_R",
+     "moves": true,
+     "maxTravelMM": 21.4147
+    },
+    {
+     "name": "squint_L",
+     "moves": true,
+     "maxTravelMM": 2.393
+    },
+    {
+     "name": "squint_R",
+     "moves": true,
+     "maxTravelMM": 2.4281
+    },
+    {
+     "name": "nostril_flare_L",
+     "moves": true,
+     "maxTravelMM": 5.3176
+    },
+    {
+     "name": "nostril_flare_R",
+     "moves": true,
+     "maxTravelMM": 4.9707
+    },
+    {
+     "name": "nose_wrinkle",
+     "moves": true,
+     "maxTravelMM": 4.0967
+    },
+    {
+     "name": "brow_up_L",
+     "moves": true,
+     "maxTravelMM": 10.3069
+    },
+    {
+     "name": "brow_up_R",
+     "moves": true,
+     "maxTravelMM": 10.7083
+    },
+    {
+     "name": "brow_down_L",
+     "moves": true,
+     "maxTravelMM": 6.4852
+    },
+    {
+     "name": "brow_down_R",
+     "moves": true,
+     "maxTravelMM": 6.7748
+    },
+    {
+     "name": "nose_sneer",
+     "moves": true,
+     "maxTravelMM": 3.8082
+    },
+    {
+     "name": "facs_browDown_R",
+     "moves": true,
+     "maxTravelMM": 4.1648
+    },
+    {
+     "name": "facs_browDown_L",
+     "moves": true,
+     "maxTravelMM": 4.5499
+    },
+    {
+     "name": "facs_browInnerUp_R",
+     "moves": true,
+     "maxTravelMM": 5.4083
+    },
+    {
+     "name": "facs_browInnerUp_L",
+     "moves": true,
+     "maxTravelMM": 5.5836
+    },
+    {
+     "name": "facs_browOuterUp_R",
+     "moves": true,
+     "maxTravelMM": 6.623
+    },
+    {
+     "name": "facs_browOuterUp_L",
+     "moves": true,
+     "maxTravelMM": 6.3037
+    },
+    {
+     "name": "facs_cheekPuff_R",
+     "moves": true,
+     "maxTravelMM": 12.5455
+    },
+    {
+     "name": "facs_cheekPuff_L",
+     "moves": true,
+     "maxTravelMM": 12.5
+    },
+    {
+     "name": "facs_cheekRaiser_R",
+     "moves": true,
+     "maxTravelMM": 6.6637
+    },
+    {
+     "name": "facs_cheekRaiser_L",
+     "moves": true,
+     "maxTravelMM": 6.7178
+    },
+    {
+     "name": "facs_cheekSquint_R",
+     "moves": true,
+     "maxTravelMM": 6.0751
+    },
+    {
+     "name": "facs_cheekSquint_L",
+     "moves": true,
+     "maxTravelMM": 6.1221
+    },
+    {
+     "name": "facs_eyeBlink_R",
+     "moves": true,
+     "maxTravelMM": 6.2108
+    },
+    {
+     "name": "facs_eyeBlink_L",
+     "moves": true,
+     "maxTravelMM": 6.9351
+    },
+    {
+     "name": "facs_eyeLookDown_R",
+     "moves": true,
+     "maxTravelMM": 5.2839
+    },
+    {
+     "name": "facs_eyeLookDown_L",
+     "moves": true,
+     "maxTravelMM": 5.7766
+    },
+    {
+     "name": "facs_eyeLookIn_R",
+     "moves": true,
+     "maxTravelMM": 1.8401
+    },
+    {
+     "name": "facs_eyeLookIn_L",
+     "moves": true,
+     "maxTravelMM": 1.951
+    },
+    {
+     "name": "facs_eyeLookOut_R",
+     "moves": true,
+     "maxTravelMM": 2.0899
+    },
+    {
+     "name": "facs_eyeLookOut_L",
+     "moves": true,
+     "maxTravelMM": 1.9198
+    },
+    {
+     "name": "facs_eyeLookUp_R",
+     "moves": true,
+     "maxTravelMM": 2.1639
+    },
+    {
+     "name": "facs_eyeLookUp_L",
+     "moves": true,
+     "maxTravelMM": 2.324
+    },
+    {
+     "name": "facs_eyeSquint_R",
+     "moves": true,
+     "maxTravelMM": 2.8114
+    },
+    {
+     "name": "facs_eyeSquint_L",
+     "moves": true,
+     "maxTravelMM": 2.507
+    },
+    {
+     "name": "facs_eyeWide_R",
+     "moves": true,
+     "maxTravelMM": 2.0987
+    },
+    {
+     "name": "facs_eyeWide_L",
+     "moves": true,
+     "maxTravelMM": 2.2607
+    },
+    {
+     "name": "facs_jawForward",
+     "moves": true,
+     "maxTravelMM": 10.7398
+    },
+    {
+     "name": "facs_jawLeft",
+     "moves": true,
+     "maxTravelMM": 8.7865
+    },
+    {
+     "name": "facs_jawOpen",
+     "moves": true,
+     "maxTravelMM": 39.7527
+    },
+    {
+     "name": "facs_jawRight",
+     "moves": true,
+     "maxTravelMM": 8.8177
+    },
+    {
+     "name": "facs_mouthClose",
+     "moves": true,
+     "maxTravelMM": 40.9257
+    },
+    {
+     "name": "facs_mouthDimple_R",
+     "moves": true,
+     "maxTravelMM": 8.0531
+    },
+    {
+     "name": "facs_mouthDimple_L",
+     "moves": true,
+     "maxTravelMM": 7.6252
+    },
+    {
+     "name": "facs_mouthFrown_R",
+     "moves": true,
+     "maxTravelMM": 5.5304
+    },
+    {
+     "name": "facs_mouthFrown_L",
+     "moves": true,
+     "maxTravelMM": 5.7908
+    },
+    {
+     "name": "facs_mouthFunnel",
+     "moves": true,
+     "maxTravelMM": 10.0504
+    },
+    {
+     "name": "facs_mouthLeft",
+     "moves": true,
+     "maxTravelMM": 17.4293
+    },
+    {
+     "name": "facs_mouthLowerDown_R",
+     "moves": true,
+     "maxTravelMM": 4.3597
+    },
+    {
+     "name": "facs_mouthLowerDown_L",
+     "moves": true,
+     "maxTravelMM": 4.435
+    },
+    {
+     "name": "facs_mouthPress_R",
+     "moves": true,
+     "maxTravelMM": 4.2329
+    },
+    {
+     "name": "facs_mouthPress_L",
+     "moves": true,
+     "maxTravelMM": 4.047
+    },
+    {
+     "name": "facs_mouthPucker",
+     "moves": true,
+     "maxTravelMM": 9.5331
+    },
+    {
+     "name": "facs_mouthRight",
+     "moves": true,
+     "maxTravelMM": 17.7364
+    },
+    {
+     "name": "facs_mouthRollLower",
+     "moves": true,
+     "maxTravelMM": 12.223
+    },
+    {
+     "name": "facs_mouthRollUpper",
+     "moves": true,
+     "maxTravelMM": 10.6488
+    },
+    {
+     "name": "facs_mouthShrugLower",
+     "moves": true,
+     "maxTravelMM": 10.9765
+    },
+    {
+     "name": "facs_mouthShrugUpper",
+     "moves": true,
+     "maxTravelMM": 5.9725
+    },
+    {
+     "name": "facs_mouthSmile_R",
+     "moves": true,
+     "maxTravelMM": 11.8932
+    },
+    {
+     "name": "facs_mouthSmile_L",
+     "moves": true,
+     "maxTravelMM": 11.9225
+    },
+    {
+     "name": "facs_mouthStretch_R",
+     "moves": true,
+     "maxTravelMM": 6.9014
+    },
+    {
+     "name": "facs_mouthStretch_L",
+     "moves": true,
+     "maxTravelMM": 6.2608
+    },
+    {
+     "name": "facs_mouthUpperUp_R",
+     "moves": true,
+     "maxTravelMM": 7.5995
+    },
+    {
+     "name": "facs_mouthUpperUp_L",
+     "moves": true,
+     "maxTravelMM": 7.0208
+    },
+    {
+     "name": "facs_noseSneer_R",
+     "moves": true,
+     "maxTravelMM": 9.6985
+    },
+    {
+     "name": "facs_noseSneer_L",
+     "moves": true,
+     "maxTravelMM": 9.7247
+    },
+    {
+     "name": "nostril_flare",
+     "moves": true,
+     "maxTravelMM": 2.3099
+    },
+    {
+     "name": "blink_own_L",
+     "moves": true,
+     "maxTravelMM": 11.6657
+    },
+    {
+     "name": "blink_own_R",
+     "moves": true,
+     "maxTravelMM": 8.7359
+    }
+   ],
+   "vertexGroups": [
+    {
+     "name": "root",
+     "verts": 0
+    },
+    {
+     "name": "neck",
+     "verts": 0
+    },
+    {
+     "name": "head",
+     "verts": 26966
+    },
+    {
+     "name": "jaw",
+     "verts": 7841
+    },
+    {
+     "name": "tongue_root",
+     "verts": 0
+    },
+    {
+     "name": "tongue_mid",
+     "verts": 0
+    },
+    {
+     "name": "tongue_tip",
+     "verts": 0
+    },
+    {
+     "name": "eye_L",
+     "verts": 0
+    },
+    {
+     "name": "eye_R",
+     "verts": 0
+    },
+    {
+     "name": "HAIR_WEIGHT",
+     "verts": 17819
+    },
+    {
+     "name": "HAIR_PIN",
+     "verts": 27865
+    }
+   ],
+   "smoothFaces": 54665,
+   "hasCustomNormals": true,
+   "hasUV": true,
+   "boundsMM": {
+    "min": [
+     -126.419,
+     -125.731,
+     0.008
+    ],
+    "max": [
+     125.249,
+     126.458,
+     218.446
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/variants/MARS_FACE_socktrim_WRONG_TARGET.blend",
+     "object": "MARS_MESH"
+    }
+   ],
+   "glb": "assets/parts/eadf29dcc351.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 3811864,
+   "glbSha256": "846a1219b7f2133a8c32042ef0a4204a41deb03f0184abff9e2e492c0ad6cccb"
+  },
+  {
+   "part": "44c105d4b96c",
+   "npz": "assets/parts/44c105d4b96c.npz",
+   "npzBytes": 3513396,
+   "npzSha256": "914c1840fac53759fda9db34da6af768078c3d3919236a1145cb92a4412a3471",
+   "verts": 23996,
+   "polygons": 47226,
+   "triangles": 47832,
+   "ngons": 405,
+   "maxPolySides": 13,
+   "materials": [
+    "tripo_mat_63779a1f-eb9a-4b4a-a12c-e90b88a426b1",
+    "MARS_ORAL_MAT"
+   ],
+   "shapeKeys": [
+    {
+     "name": "lip_upper_raise",
+     "moves": true,
+     "maxTravelMM": 4.2397
+    },
+    {
+     "name": "lip_lower_depress",
+     "moves": true,
+     "maxTravelMM": 5.1051
+    },
+    {
+     "name": "lip_upper_curl",
+     "moves": true,
+     "maxTravelMM": 2.149
+    },
+    {
+     "name": "lip_lower_curl",
+     "moves": true,
+     "maxTravelMM": 3.0345
+    },
+    {
+     "name": "lip_protrude",
+     "moves": true,
+     "maxTravelMM": 4.4373
+    },
+    {
+     "name": "lip_compress",
+     "moves": true,
+     "maxTravelMM": 2.2076
+    },
+    {
+     "name": "lip_seal",
+     "moves": true,
+     "maxTravelMM": 3.6802
+    },
+    {
+     "name": "lip_corner_L_up",
+     "moves": true,
+     "maxTravelMM": 4.835
+    },
+    {
+     "name": "lip_corner_R_up",
+     "moves": true,
+     "maxTravelMM": 5.095
+    },
+    {
+     "name": "lip_corner_L_wide",
+     "moves": true,
+     "maxTravelMM": 5.3327
+    },
+    {
+     "name": "lip_corner_R_wide",
+     "moves": true,
+     "maxTravelMM": 5.2096
+    },
+    {
+     "name": "lip_corner_L_in",
+     "moves": true,
+     "maxTravelMM": 4.133
+    },
+    {
+     "name": "lip_corner_R_in",
+     "moves": true,
+     "maxTravelMM": 4.0136
+    },
+    {
+     "name": "mouth_funnel",
+     "moves": true,
+     "maxTravelMM": 3.7741
+    },
+    {
+     "name": "cheek_puff_L",
+     "moves": true,
+     "maxTravelMM": 4.1269
+    },
+    {
+     "name": "cheek_puff_R",
+     "moves": true,
+     "maxTravelMM": 4.2251
+    },
+    {
+     "name": "cheek_suck_L",
+     "moves": true,
+     "maxTravelMM": 2.7034
+    },
+    {
+     "name": "cheek_suck_R",
+     "moves": true,
+     "maxTravelMM": 2.7788
+    },
+    {
+     "name": "blink_L",
+     "moves": true,
+     "maxTravelMM": 3.2449
+    },
+    {
+     "name": "blink_R",
+     "moves": true,
+     "maxTravelMM": 3.6906
+    },
+    {
+     "name": "squint_L",
+     "moves": true,
+     "maxTravelMM": 2.7971
+    },
+    {
+     "name": "squint_R",
+     "moves": true,
+     "maxTravelMM": 2.7795
+    },
+    {
+     "name": "nostril_flare_L",
+     "moves": true,
+     "maxTravelMM": 5.3176
+    },
+    {
+     "name": "nostril_flare_R",
+     "moves": true,
+     "maxTravelMM": 4.9707
+    },
+    {
+     "name": "nose_wrinkle",
+     "moves": true,
+     "maxTravelMM": 4.0967
+    },
+    {
+     "name": "brow_up_L",
+     "moves": true,
+     "maxTravelMM": 10.3069
+    },
+    {
+     "name": "brow_up_R",
+     "moves": true,
+     "maxTravelMM": 10.7083
+    },
+    {
+     "name": "brow_down_L",
+     "moves": true,
+     "maxTravelMM": 6.4852
+    },
+    {
+     "name": "brow_down_R",
+     "moves": true,
+     "maxTravelMM": 6.7748
+    },
+    {
+     "name": "nose_sneer",
+     "moves": true,
+     "maxTravelMM": 3.8082
+    },
+    {
+     "name": "facs_browDown_R",
+     "moves": true,
+     "maxTravelMM": 4.1648
+    },
+    {
+     "name": "facs_browDown_L",
+     "moves": true,
+     "maxTravelMM": 4.5499
+    },
+    {
+     "name": "facs_browInnerUp_R",
+     "moves": true,
+     "maxTravelMM": 5.4083
+    },
+    {
+     "name": "facs_browInnerUp_L",
+     "moves": true,
+     "maxTravelMM": 5.5836
+    },
+    {
+     "name": "facs_browOuterUp_R",
+     "moves": true,
+     "maxTravelMM": 6.623
+    },
+    {
+     "name": "facs_browOuterUp_L",
+     "moves": true,
+     "maxTravelMM": 6.3037
+    },
+    {
+     "name": "facs_cheekPuff_R",
+     "moves": true,
+     "maxTravelMM": 12.5444
+    },
+    {
+     "name": "facs_cheekPuff_L",
+     "moves": true,
+     "maxTravelMM": 12.4724
+    },
+    {
+     "name": "facs_cheekRaiser_R",
+     "moves": true,
+     "maxTravelMM": 6.6637
+    },
+    {
+     "name": "facs_cheekRaiser_L",
+     "moves": true,
+     "maxTravelMM": 6.7178
+    },
+    {
+     "name": "facs_cheekSquint_R",
+     "moves": true,
+     "maxTravelMM": 6.0751
+    },
+    {
+     "name": "facs_cheekSquint_L",
+     "moves": true,
+     "maxTravelMM": 6.1221
+    },
+    {
+     "name": "facs_eyeBlink_R",
+     "moves": true,
+     "maxTravelMM": 6.2108
+    },
+    {
+     "name": "facs_eyeBlink_L",
+     "moves": true,
+     "maxTravelMM": 6.9351
+    },
+    {
+     "name": "facs_eyeLookDown_R",
+     "moves": true,
+     "maxTravelMM": 5.2839
+    },
+    {
+     "name": "facs_eyeLookDown_L",
+     "moves": true,
+     "maxTravelMM": 5.7766
+    },
+    {
+     "name": "facs_eyeLookIn_R",
+     "moves": true,
+     "maxTravelMM": 1.8401
+    },
+    {
+     "name": "facs_eyeLookIn_L",
+     "moves": true,
+     "maxTravelMM": 1.951
+    },
+    {
+     "name": "facs_eyeLookOut_R",
+     "moves": true,
+     "maxTravelMM": 2.0899
+    },
+    {
+     "name": "facs_eyeLookOut_L",
+     "moves": true,
+     "maxTravelMM": 1.9198
+    },
+    {
+     "name": "facs_eyeLookUp_R",
+     "moves": true,
+     "maxTravelMM": 2.1639
+    },
+    {
+     "name": "facs_eyeLookUp_L",
+     "moves": true,
+     "maxTravelMM": 2.324
+    },
+    {
+     "name": "facs_eyeSquint_R",
+     "moves": true,
+     "maxTravelMM": 2.8114
+    },
+    {
+     "name": "facs_eyeSquint_L",
+     "moves": true,
+     "maxTravelMM": 2.507
+    },
+    {
+     "name": "facs_eyeWide_R",
+     "moves": true,
+     "maxTravelMM": 2.0987
+    },
+    {
+     "name": "facs_eyeWide_L",
+     "moves": true,
+     "maxTravelMM": 2.2607
+    },
+    {
+     "name": "facs_jawForward",
+     "moves": true,
+     "maxTravelMM": 10.7398
+    },
+    {
+     "name": "facs_jawLeft",
+     "moves": true,
+     "maxTravelMM": 8.7865
+    },
+    {
+     "name": "facs_jawOpen",
+     "moves": true,
+     "maxTravelMM": 39.7527
+    },
+    {
+     "name": "facs_jawRight",
+     "moves": true,
+     "maxTravelMM": 8.8177
+    },
+    {
+     "name": "facs_mouthClose",
+     "moves": true,
+     "maxTravelMM": 40.9257
+    },
+    {
+     "name": "facs_mouthDimple_R",
+     "moves": true,
+     "maxTravelMM": 8.0509
+    },
+    {
+     "name": "facs_mouthDimple_L",
+     "moves": true,
+     "maxTravelMM": 7.5787
+    },
+    {
+     "name": "facs_mouthFrown_R",
+     "moves": true,
+     "maxTravelMM": 5.4456
+    },
+    {
+     "name": "facs_mouthFrown_L",
+     "moves": true,
+     "maxTravelMM": 5.7316
+    },
+    {
+     "name": "facs_mouthFunnel",
+     "moves": true,
+     "maxTravelMM": 10.0504
+    },
+    {
+     "name": "facs_mouthLeft",
+     "moves": true,
+     "maxTravelMM": 17.4293
+    },
+    {
+     "name": "facs_mouthLowerDown_R",
+     "moves": true,
+     "maxTravelMM": 4.3597
+    },
+    {
+     "name": "facs_mouthLowerDown_L",
+     "moves": true,
+     "maxTravelMM": 4.435
+    },
+    {
+     "name": "facs_mouthPress_R",
+     "moves": true,
+     "maxTravelMM": 4.2329
+    },
+    {
+     "name": "facs_mouthPress_L",
+     "moves": true,
+     "maxTravelMM": 4.047
+    },
+    {
+     "name": "facs_mouthPucker",
+     "moves": true,
+     "maxTravelMM": 9.5331
+    },
+    {
+     "name": "facs_mouthRight",
+     "moves": true,
+     "maxTravelMM": 17.7364
+    },
+    {
+     "name": "facs_mouthRollLower",
+     "moves": true,
+     "maxTravelMM": 12.223
+    },
+    {
+     "name": "facs_mouthRollUpper",
+     "moves": true,
+     "maxTravelMM": 10.665
+    },
+    {
+     "name": "facs_mouthShrugLower",
+     "moves": true,
+     "maxTravelMM": 10.9765
+    },
+    {
+     "name": "facs_mouthShrugUpper",
+     "moves": true,
+     "maxTravelMM": 5.9725
+    },
+    {
+     "name": "facs_mouthSmile_R",
+     "moves": true,
+     "maxTravelMM": 11.4995
+    },
+    {
+     "name": "facs_mouthSmile_L",
+     "moves": true,
+     "maxTravelMM": 11.9647
+    },
+    {
+     "name": "facs_mouthStretch_R",
+     "moves": true,
+     "maxTravelMM": 6.4627
+    },
+    {
+     "name": "facs_mouthStretch_L",
+     "moves": true,
+     "maxTravelMM": 6.2334
+    },
+    {
+     "name": "facs_mouthUpperUp_R",
+     "moves": true,
+     "maxTravelMM": 7.5995
+    },
+    {
+     "name": "facs_mouthUpperUp_L",
+     "moves": true,
+     "maxTravelMM": 7.1098
+    },
+    {
+     "name": "facs_noseSneer_R",
+     "moves": true,
+     "maxTravelMM": 9.6985
+    },
+    {
+     "name": "facs_noseSneer_L",
+     "moves": true,
+     "maxTravelMM": 9.7247
+    }
+   ],
+   "vertexGroups": [
+    {
+     "name": "root",
+     "verts": 0
+    },
+    {
+     "name": "neck",
+     "verts": 0
+    },
+    {
+     "name": "head",
+     "verts": 23106
+    },
+    {
+     "name": "jaw",
+     "verts": 5889
+    },
+    {
+     "name": "tongue_root",
+     "verts": 0
+    },
+    {
+     "name": "tongue_mid",
+     "verts": 0
+    },
+    {
+     "name": "tongue_tip",
+     "verts": 0
+    },
+    {
+     "name": "eye_L",
+     "verts": 0
+    },
+    {
+     "name": "eye_R",
+     "verts": 0
+    }
+   ],
+   "smoothFaces": 47187,
+   "hasCustomNormals": true,
+   "hasUV": true,
+   "boundsMM": {
+    "min": [
+     -126.419,
+     -125.731,
+     0.008
+    ],
+    "max": [
+     125.249,
+     126.458,
+     218.446
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/variants/MARS_FACE_CONTOUR_DEPTH_CANDIDATE.blend",
+     "object": "MARS_MESH"
+    }
+   ],
+   "glb": "assets/parts/44c105d4b96c.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 1483648,
+   "glbSha256": "3d7a67949801092c29862b3146e060b05330c5e9741f0e0c3fdad055ab9bb80a"
+  },
+  {
+   "part": "1ad450c3f61d",
+   "npz": "assets/parts/1ad450c3f61d.npz",
+   "npzBytes": 656365,
+   "npzSha256": "a3fb67b5e7079779de675ccdd2e84bef9c001b30207fbfe210ff1797024276c0",
+   "verts": 23830,
+   "polygons": 47174,
+   "triangles": 47688,
+   "ngons": 364,
+   "maxPolySides": 15,
+   "materials": [
+    "tripo_mat_63779a1f-eb9a-4b4a-a12c-e90b88a426b1",
+    "MARS_ORAL_MAT"
+   ],
+   "shapeKeys": [],
+   "vertexGroups": [],
+   "smoothFaces": 47135,
+   "hasCustomNormals": true,
+   "hasUV": true,
+   "boundsMM": {
+    "min": [
+     -126.419,
+     -125.731,
+     0.008
+    ],
+    "max": [
+     125.249,
+     126.458,
+     218.446
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_ORAL.blend",
+     "object": "MARS_MESH"
+    }
+   ],
+   "glb": "assets/parts/1ad450c3f61d.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 1477732,
+   "glbSha256": "a729453be8d508677245c16cc57cc19ca79a53b32689a0f822fc7c95af24752e"
+  },
+  {
+   "part": "c47f3c44d3e1",
+   "npz": "assets/parts/c47f3c44d3e1.npz",
+   "npzBytes": 40438,
+   "npzSha256": "614c647f200c027a2d8073c13d439504beeb63c0cbbd5f75d85048ca19f5abcc",
+   "verts": 1926,
+   "polygons": 3714,
+   "triangles": 3714,
+   "ngons": 0,
+   "maxPolySides": 3,
+   "materials": [],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "head",
+     "verts": 1926
+    }
+   ],
+   "smoothFaces": 0,
+   "hasCustomNormals": false,
+   "hasUV": false,
+   "boundsMM": {
+    "min": [
+     26.345,
+     -42.492,
+     120.412
+    ],
+    "max": [
+     50.345,
+     -24.631,
+     141.817
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_FACE.blend",
+     "object": "MARS_EYE_L"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_DISTORTED.blend",
+     "object": "MARS_EYE_L"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_D_DISTORTED.blend",
+     "object": "MARS_EYE_L"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_socktrim_WRONG_TARGET.blend",
+     "object": "MARS_EYE_L"
+    }
+   ],
+   "glb": "assets/parts/c47f3c44d3e1.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 290440,
+   "glbSha256": "c93951b902546743d777f32cce90c467fafef7ae60b649150438b02a70cfc5e1"
+  },
+  {
+   "part": "a93e50e9a4ab",
+   "npz": "assets/parts/a93e50e9a4ab.npz",
+   "npzBytes": 39400,
+   "npzSha256": "7cc24499d44b92cb540f716514a5d682374178a8412df87f8c4c433f613a77ad",
+   "verts": 1926,
+   "polygons": 3714,
+   "triangles": 3714,
+   "ngons": 0,
+   "maxPolySides": 3,
+   "materials": [],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "head",
+     "verts": 1926
+    }
+   ],
+   "smoothFaces": 0,
+   "hasCustomNormals": false,
+   "hasUV": false,
+   "boundsMM": {
+    "min": [
+     -60.408,
+     -50.531,
+     123.808
+    ],
+    "max": [
+     -36.408,
+     -37.687,
+     144.883
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_FACE.blend",
+     "object": "MARS_EYE_R"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_DISTORTED.blend",
+     "object": "MARS_EYE_R"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_D_DISTORTED.blend",
+     "object": "MARS_EYE_R"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_socktrim_WRONG_TARGET.blend",
+     "object": "MARS_EYE_R"
+    }
+   ],
+   "glb": "assets/parts/a93e50e9a4ab.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 290488,
+   "glbSha256": "855a0bf037be80271dcb55adab6a98b23af53b9b96b9f6cdfdab9320c9df23d4"
+  },
+  {
+   "part": "a2ed63395404",
+   "npz": "assets/parts/a2ed63395404.npz",
+   "npzBytes": 35890,
+   "npzSha256": "170213517a80d9d724a1fb8672541e019024dcca98e7111d1def5ba069ffcbb6",
+   "verts": 1440,
+   "polygons": 2828,
+   "triangles": 2828,
+   "ngons": 0,
+   "maxPolySides": 3,
+   "materials": [
+    "MARS_TEETH_MAT",
+    "MARS_GUM_MAT"
+   ],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "jaw",
+     "verts": 1440
+    }
+   ],
+   "smoothFaces": 2828,
+   "hasCustomNormals": false,
+   "hasUV": false,
+   "boundsMM": {
+    "min": [
+     -40.382,
+     -107.754,
+     40.323
+    ],
+    "max": [
+     28.079,
+     -60.779,
+     60.302
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_FACE.blend",
+     "object": "MARS_TEETH_LOWER"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_CONTOUR_DEPTH_CANDIDATE.blend",
+     "object": "MARS_TEETH_LOWER"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_DISTORTED.blend",
+     "object": "MARS_TEETH_LOWER"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_D_DISTORTED.blend",
+     "object": "MARS_TEETH_LOWER"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_socktrim_WRONG_TARGET.blend",
+     "object": "MARS_TEETH_LOWER"
+    }
+   ],
+   "glb": "assets/parts/a2ed63395404.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 61048,
+   "glbSha256": "10240405c6484d7bcf03e8f09728ff17254fd8e977844b223c116d5cdb5e2e93"
+  },
+  {
+   "part": "525775573db7",
+   "npz": "assets/parts/525775573db7.npz",
+   "npzBytes": 33335,
+   "npzSha256": "a3cd487989d4b93edef58f12d3e51269a5f94f437ee2614c813b70e02dee5261",
+   "verts": 1440,
+   "polygons": 2828,
+   "triangles": 2828,
+   "ngons": 0,
+   "maxPolySides": 3,
+   "materials": [
+    "MARS_TEETH_MAT",
+    "MARS_GUM_MAT"
+   ],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "head",
+     "verts": 1440
+    }
+   ],
+   "smoothFaces": 2828,
+   "hasCustomNormals": false,
+   "hasUV": false,
+   "boundsMM": {
+    "min": [
+     -35.451,
+     -108.514,
+     53.06
+    ],
+    "max": [
+     19.939,
+     -53.494,
+     75.169
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_FACE.blend",
+     "object": "MARS_TEETH_UPPER"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_CONTOUR_DEPTH_CANDIDATE.blend",
+     "object": "MARS_TEETH_UPPER"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_DISTORTED.blend",
+     "object": "MARS_TEETH_UPPER"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_D_DISTORTED.blend",
+     "object": "MARS_TEETH_UPPER"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_socktrim_WRONG_TARGET.blend",
+     "object": "MARS_TEETH_UPPER"
+    }
+   ],
+   "glb": "assets/parts/525775573db7.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 60616,
+   "glbSha256": "f09171778b2a2fe5a87eeced8adc604fe1482f6e06360f443712ae4554bc81b1"
+  },
+  {
+   "part": "8e2eaaa242a0",
+   "npz": "assets/parts/8e2eaaa242a0.npz",
+   "npzBytes": 306639,
+   "npzSha256": "5ab9ef899e80421fe157297b0a9dd61945d786792bc6dd5e2647eb79b2352e4c",
+   "verts": 933,
+   "polygons": 1824,
+   "triangles": 1824,
+   "ngons": 0,
+   "maxPolySides": 3,
+   "materials": [
+    "MARS_TONGUE_MAT"
+   ],
+   "shapeKeys": [
+    {
+     "name": "tongue_000",
+     "moves": true,
+     "maxTravelMM": 9.5866
+    },
+    {
+     "name": "tongue_001",
+     "moves": true,
+     "maxTravelMM": 3.2053
+    },
+    {
+     "name": "tongue_002",
+     "moves": true,
+     "maxTravelMM": 3.2878
+    },
+    {
+     "name": "tongue_003",
+     "moves": true,
+     "maxTravelMM": 2.131
+    },
+    {
+     "name": "tongue_004",
+     "moves": true,
+     "maxTravelMM": 1.2951
+    },
+    {
+     "name": "tongue_005",
+     "moves": true,
+     "maxTravelMM": 0.8944
+    },
+    {
+     "name": "tongue_006",
+     "moves": true,
+     "maxTravelMM": 0.9006
+    },
+    {
+     "name": "tongue_007",
+     "moves": true,
+     "maxTravelMM": 0.6232
+    },
+    {
+     "name": "tongue_008",
+     "moves": true,
+     "maxTravelMM": 0.7034
+    },
+    {
+     "name": "tongue_009",
+     "moves": true,
+     "maxTravelMM": 0.682
+    },
+    {
+     "name": "tongue_010",
+     "moves": true,
+     "maxTravelMM": 0.4454
+    },
+    {
+     "name": "tongue_011",
+     "moves": true,
+     "maxTravelMM": 0.5697
+    },
+    {
+     "name": "tongue_012",
+     "moves": true,
+     "maxTravelMM": 0.339
+    },
+    {
+     "name": "tongue_013",
+     "moves": true,
+     "maxTravelMM": 0.2909
+    },
+    {
+     "name": "tongue_014",
+     "moves": true,
+     "maxTravelMM": 0.2994
+    },
+    {
+     "name": "tongue_015",
+     "moves": true,
+     "maxTravelMM": 0.256
+    },
+    {
+     "name": "tongue_016",
+     "moves": true,
+     "maxTravelMM": 0.2557
+    },
+    {
+     "name": "tongue_017",
+     "moves": true,
+     "maxTravelMM": 0.2973
+    },
+    {
+     "name": "tongue_018",
+     "moves": true,
+     "maxTravelMM": 0.2955
+    },
+    {
+     "name": "tongue_019",
+     "moves": true,
+     "maxTravelMM": 0.3068
+    },
+    {
+     "name": "tongue_020",
+     "moves": true,
+     "maxTravelMM": 0.1668
+    },
+    {
+     "name": "tongue_021",
+     "moves": true,
+     "maxTravelMM": 0.2521
+    },
+    {
+     "name": "tongue_022",
+     "moves": true,
+     "maxTravelMM": 0.153
+    },
+    {
+     "name": "tongue_023",
+     "moves": true,
+     "maxTravelMM": 0.1631
+    },
+    {
+     "name": "tongue_024",
+     "moves": true,
+     "maxTravelMM": 0.2536
+    },
+    {
+     "name": "tongue_025",
+     "moves": true,
+     "maxTravelMM": 0.2051
+    },
+    {
+     "name": "tongue_026",
+     "moves": true,
+     "maxTravelMM": 0.2233
+    },
+    {
+     "name": "tongue_027",
+     "moves": true,
+     "maxTravelMM": 0.2338
+    },
+    {
+     "name": "tongue_028",
+     "moves": true,
+     "maxTravelMM": 0.1778
+    },
+    {
+     "name": "tongue_029",
+     "moves": true,
+     "maxTravelMM": 0.1489
+    },
+    {
+     "name": "tongue_030",
+     "moves": true,
+     "maxTravelMM": 0.1479
+    }
+   ],
+   "vertexGroups": [
+    {
+     "name": "tongue_root",
+     "verts": 933
+    },
+    {
+     "name": "tongue_mid",
+     "verts": 933
+    },
+    {
+     "name": "tongue_tip",
+     "verts": 933
+    }
+   ],
+   "smoothFaces": 1824,
+   "hasCustomNormals": false,
+   "hasUV": false,
+   "boundsMM": {
+    "min": [
+     -24.121,
+     -103.867,
+     41.344
+    ],
+    "max": [
+     13.261,
+     -47.65,
+     61.948
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_FACE.blend",
+     "object": "MARS_TONGUE"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_CONTOUR_DEPTH_CANDIDATE.blend",
+     "object": "MARS_TONGUE"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_DISTORTED.blend",
+     "object": "MARS_TONGUE"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_D_DISTORTED.blend",
+     "object": "MARS_TONGUE"
+    }
+   ],
+   "glb": "assets/parts/8e2eaaa242a0.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 34584,
+   "glbSha256": "8d9cdc7aab47eafb3f4b2907c41741fb9ef1da7eb0555cf7a7344f07ef905ca2"
+  },
+  {
+   "part": "8f3a65087d88",
+   "npz": "assets/parts/8f3a65087d88.npz",
+   "npzBytes": 306010,
+   "npzSha256": "dcfe27b2cbdaa830673325c88dd96bd4eb9790d7d9d374a52653d5538e138b37",
+   "verts": 933,
+   "polygons": 1824,
+   "triangles": 1824,
+   "ngons": 0,
+   "maxPolySides": 3,
+   "materials": [
+    "MARS_TONGUE_MAT"
+   ],
+   "shapeKeys": [
+    {
+     "name": "tongue_000",
+     "moves": true,
+     "maxTravelMM": 9.5866
+    },
+    {
+     "name": "tongue_001",
+     "moves": true,
+     "maxTravelMM": 3.2053
+    },
+    {
+     "name": "tongue_002",
+     "moves": true,
+     "maxTravelMM": 3.2878
+    },
+    {
+     "name": "tongue_003",
+     "moves": true,
+     "maxTravelMM": 2.131
+    },
+    {
+     "name": "tongue_004",
+     "moves": true,
+     "maxTravelMM": 1.2951
+    },
+    {
+     "name": "tongue_005",
+     "moves": true,
+     "maxTravelMM": 0.8944
+    },
+    {
+     "name": "tongue_006",
+     "moves": true,
+     "maxTravelMM": 0.9006
+    },
+    {
+     "name": "tongue_007",
+     "moves": true,
+     "maxTravelMM": 0.6232
+    },
+    {
+     "name": "tongue_008",
+     "moves": true,
+     "maxTravelMM": 0.7034
+    },
+    {
+     "name": "tongue_009",
+     "moves": true,
+     "maxTravelMM": 0.682
+    },
+    {
+     "name": "tongue_010",
+     "moves": true,
+     "maxTravelMM": 0.4454
+    },
+    {
+     "name": "tongue_011",
+     "moves": true,
+     "maxTravelMM": 0.5697
+    },
+    {
+     "name": "tongue_012",
+     "moves": true,
+     "maxTravelMM": 0.339
+    },
+    {
+     "name": "tongue_013",
+     "moves": true,
+     "maxTravelMM": 0.2909
+    },
+    {
+     "name": "tongue_014",
+     "moves": true,
+     "maxTravelMM": 0.2994
+    },
+    {
+     "name": "tongue_015",
+     "moves": true,
+     "maxTravelMM": 0.256
+    },
+    {
+     "name": "tongue_016",
+     "moves": true,
+     "maxTravelMM": 0.2557
+    },
+    {
+     "name": "tongue_017",
+     "moves": true,
+     "maxTravelMM": 0.2973
+    },
+    {
+     "name": "tongue_018",
+     "moves": true,
+     "maxTravelMM": 0.2955
+    },
+    {
+     "name": "tongue_019",
+     "moves": true,
+     "maxTravelMM": 0.3068
+    },
+    {
+     "name": "tongue_020",
+     "moves": true,
+     "maxTravelMM": 0.1668
+    },
+    {
+     "name": "tongue_021",
+     "moves": true,
+     "maxTravelMM": 0.2521
+    },
+    {
+     "name": "tongue_022",
+     "moves": true,
+     "maxTravelMM": 0.153
+    },
+    {
+     "name": "tongue_023",
+     "moves": true,
+     "maxTravelMM": 0.1631
+    },
+    {
+     "name": "tongue_024",
+     "moves": true,
+     "maxTravelMM": 0.2536
+    },
+    {
+     "name": "tongue_025",
+     "moves": true,
+     "maxTravelMM": 0.2051
+    },
+    {
+     "name": "tongue_026",
+     "moves": true,
+     "maxTravelMM": 0.2233
+    },
+    {
+     "name": "tongue_027",
+     "moves": true,
+     "maxTravelMM": 0.2338
+    },
+    {
+     "name": "tongue_028",
+     "moves": true,
+     "maxTravelMM": 0.1778
+    },
+    {
+     "name": "tongue_029",
+     "moves": true,
+     "maxTravelMM": 0.1489
+    },
+    {
+     "name": "tongue_030",
+     "moves": true,
+     "maxTravelMM": 0.1479
+    }
+   ],
+   "vertexGroups": [
+    {
+     "name": "tongue_root",
+     "verts": 933
+    },
+    {
+     "name": "tongue_mid",
+     "verts": 933
+    },
+    {
+     "name": "tongue_tip",
+     "verts": 933
+    }
+   ],
+   "smoothFaces": 1824,
+   "hasCustomNormals": false,
+   "hasUV": false,
+   "boundsMM": {
+    "min": [
+     -23.132,
+     -105.417,
+     31.861
+    ],
+    "max": [
+     14.25,
+     -49.2,
+     52.465
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/variants/MARS_FACE_socktrim_WRONG_TARGET.blend",
+     "object": "MARS_TONGUE"
+    }
+   ],
+   "glb": "assets/parts/8f3a65087d88.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 34584,
+   "glbSha256": "fcfb4bb1429fa4f4d424f542923cf54cb86d0656914673ba2eb60daeda581ae9"
+  },
+  {
+   "part": "0c2663971a1a",
+   "npz": "assets/parts/0c2663971a1a.npz",
+   "npzBytes": 8285,
+   "npzSha256": "bbfa3892b4f8a5d2dd58244a5c22fd04a4e5ea171677d9c32ce00ccef9eaeba3",
+   "verts": 406,
+   "polygons": 396,
+   "triangles": 396,
+   "ngons": 0,
+   "maxPolySides": 3,
+   "materials": [
+    "MARS_SOCK_MAT"
+   ],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "head",
+     "verts": 406
+    }
+   ],
+   "smoothFaces": 396,
+   "hasCustomNormals": false,
+   "hasUV": false,
+   "boundsMM": {
+    "min": [
+     -40.924,
+     -107.992,
+     41.222
+    ],
+    "max": [
+     26.042,
+     -49.062,
+     73.33
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_FACE.blend",
+     "object": "MARS_MOUTH_SOCK"
+    }
+   ],
+   "glb": "assets/parts/0c2663971a1a.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 10164,
+   "glbSha256": "831c044f9e49a644c9f5b4ec89cc60025727d154a9d10b02bfe686d4a03186e8"
+  },
+  {
+   "part": "3df168be1d5c",
+   "npz": "assets/parts/3df168be1d5c.npz",
+   "npzBytes": 9431,
+   "npzSha256": "aa64f99303a4ebe98f417393f0595b6efad6d044e20cabf951699cf0a1e07538",
+   "verts": 406,
+   "polygons": 669,
+   "triangles": 669,
+   "ngons": 0,
+   "maxPolySides": 3,
+   "materials": [
+    "MARS_SOCK_MAT"
+   ],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "head",
+     "verts": 406
+    }
+   ],
+   "smoothFaces": 669,
+   "hasCustomNormals": false,
+   "hasUV": false,
+   "boundsMM": {
+    "min": [
+     -40.924,
+     -107.992,
+     41.222
+    ],
+    "max": [
+     26.042,
+     -49.062,
+     73.33
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/variants/MARS_FACE_CONTOUR_DEPTH_CANDIDATE.blend",
+     "object": "MARS_MOUTH_SOCK"
+    }
+   ],
+   "glb": "assets/parts/3df168be1d5c.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 14228,
+   "glbSha256": "7391410700f8c9c0b142e0e2819440f50abe282af501fb0443a442b2b8f18491"
+  },
+  {
+   "part": "9fcf7146d646",
+   "npz": "assets/parts/9fcf7146d646.npz",
+   "npzBytes": 9452,
+   "npzSha256": "cb325beb547cf1338087aeb18ee75bd1ffc73ee0abe6f1fc0c0a017940daeeff",
+   "verts": 406,
+   "polygons": 667,
+   "triangles": 667,
+   "ngons": 0,
+   "maxPolySides": 3,
+   "materials": [
+    "MARS_SOCK_MAT"
+   ],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "head",
+     "verts": 406
+    }
+   ],
+   "smoothFaces": 667,
+   "hasCustomNormals": false,
+   "hasUV": false,
+   "boundsMM": {
+    "min": [
+     -40.924,
+     -107.992,
+     41.222
+    ],
+    "max": [
+     26.042,
+     -49.062,
+     73.33
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_DISTORTED.blend",
+     "object": "MARS_MOUTH_SOCK"
+    },
+    {
+     "blend": "assets/variants/MARS_FACE_REMESHED_D_DISTORTED.blend",
+     "object": "MARS_MOUTH_SOCK"
+    }
+   ],
+   "glb": "assets/parts/9fcf7146d646.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 14480,
+   "glbSha256": "49f2a953630fb63a2239f75e17d3b16b84d32d624e041622f31e130e791c99c9"
+  },
+  {
+   "part": "af80460a6fc9",
+   "npz": "assets/parts/af80460a6fc9.npz",
+   "npzBytes": 7517,
+   "npzSha256": "5f20e17f5c1012d25bd34973a33d01188baa9378fe6b246424a9fad0633ef9a9",
+   "verts": 383,
+   "polygons": 281,
+   "triangles": 281,
+   "ngons": 0,
+   "maxPolySides": 3,
+   "materials": [
+    "MARS_SOCK_MAT"
+   ],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "head",
+     "verts": 383
+    }
+   ],
+   "smoothFaces": 281,
+   "hasCustomNormals": false,
+   "hasUV": false,
+   "boundsMM": {
+    "min": [
+     -40.924,
+     -107.992,
+     41.27
+    ],
+    "max": [
+     26.042,
+     -49.062,
+     73.33
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/variants/MARS_FACE_socktrim_WRONG_TARGET.blend",
+     "object": "MARS_MOUTH_SOCK"
+    }
+   ],
+   "glb": "assets/parts/af80460a6fc9.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 8300,
+   "glbSha256": "74e6dee3fede324f703b040834b8e4c07a6fea4f01cfa8bf8c02ea3dcf2b612e"
+  },
+  {
+   "part": "b5d8b6d6aacc",
+   "npz": "assets/parts/b5d8b6d6aacc.npz",
+   "npzBytes": 6247,
+   "npzSha256": "14ac2fcb58746228d353fad39c5addc62112c811f14699935b629c4076aa8210",
+   "verts": 222,
+   "polygons": 240,
+   "triangles": 440,
+   "ngons": 200,
+   "maxPolySides": 4,
+   "materials": [],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "jaw",
+     "verts": 222
+    }
+   ],
+   "smoothFaces": 0,
+   "hasCustomNormals": false,
+   "hasUV": true,
+   "boundsMM": {
+    "min": [
+     -28.217,
+     -121.215,
+     61.168
+    ],
+    "max": [
+     16.095,
+     -74.688,
+     62.497
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_rigged.blend",
+     "object": "MARS_APERTURE_CUTTER"
+    }
+   ],
+   "glb": "assets/parts/b5d8b6d6aacc.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 33208,
+   "glbSha256": "2a26cd718a5a202aeb967376cc9754754fc3c43fe8c58b071245938e019b82cf"
+  },
+  {
+   "part": "a9807c6ad5ff",
+   "npz": "assets/parts/a9807c6ad5ff.npz",
+   "npzBytes": 6246,
+   "npzSha256": "434da61874f6993ef97244db4e54d1fbbce003f29f48ac198222af5c456f7fba",
+   "verts": 222,
+   "polygons": 240,
+   "triangles": 440,
+   "ngons": 200,
+   "maxPolySides": 4,
+   "materials": [
+    "MARS_CAVITY_MAT.002"
+   ],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "head",
+     "verts": 222
+    }
+   ],
+   "smoothFaces": 0,
+   "hasCustomNormals": false,
+   "hasUV": true,
+   "boundsMM": {
+    "min": [
+     -33.756,
+     -119.0,
+     41.449
+    ],
+    "max": [
+     21.634,
+     -72.472,
+     79.114
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_rigged.blend",
+     "object": "MARS_CAVITY"
+    }
+   ],
+   "glb": "assets/parts/a9807c6ad5ff.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 33424,
+   "glbSha256": "6bcf855a2559e7d006eba0b2534364e412e98b99eabca5564b1f272d797ec1e7"
+  },
+  {
+   "part": "f0b182e0bc3b",
+   "npz": "assets/parts/f0b182e0bc3b.npz",
+   "npzBytes": 4809,
+   "npzSha256": "2d8c4dceb345b8d17e6eeb336e0397407bd50beef735b128b51dd9883c352290",
+   "verts": 192,
+   "polygons": 192,
+   "triangles": 384,
+   "ngons": 192,
+   "maxPolySides": 4,
+   "materials": [
+    "MARS_GUM_MAT.002"
+   ],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "jaw",
+     "verts": 192
+    }
+   ],
+   "smoothFaces": 0,
+   "hasCustomNormals": false,
+   "hasUV": true,
+   "boundsMM": {
+    "min": [
+     -36.146,
+     -117.256,
+     56.545
+    ],
+    "max": [
+     24.024,
+     -83.522,
+     57.593
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_rigged.blend",
+     "object": "MARS_TEETH_LOWER_GUM"
+    }
+   ],
+   "glb": "assets/parts/f0b182e0bc3b.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 28292,
+   "glbSha256": "994231c24460e897b25d9d1f0de5293ba2f8d9ab7fe072211828c294eb1ab155"
+  },
+  {
+   "part": "3464e2cfab7e",
+   "npz": "assets/parts/3464e2cfab7e.npz",
+   "npzBytes": 4813,
+   "npzSha256": "c08bdf7cf4d0ad32d99172f2090ecaa2575457fdf245f10f94355675494d579f",
+   "verts": 192,
+   "polygons": 192,
+   "triangles": 384,
+   "ngons": 192,
+   "maxPolySides": 4,
+   "materials": [
+    "MARS_GUM_MAT.002"
+   ],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "head",
+     "verts": 192
+    }
+   ],
+   "smoothFaces": 0,
+   "hasCustomNormals": false,
+   "hasUV": true,
+   "boundsMM": {
+    "min": [
+     -36.146,
+     -117.978,
+     67.01
+    ],
+    "max": [
+     24.024,
+     -82.135,
+     68.149
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_rigged.blend",
+     "object": "MARS_TEETH_UPPER_GUM"
+    }
+   ],
+   "glb": "assets/parts/3464e2cfab7e.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 28292,
+   "glbSha256": "72d88aff4e1a6d0937b5cc64069fae28d75ed1fa2f82d2da9a5f2615e6d80af5"
+  },
+  {
+   "part": "54b9ce10f9c9",
+   "npz": "assets/parts/54b9ce10f9c9.npz",
+   "npzBytes": 6184,
+   "npzSha256": "ed6f8571b34c925b000105a0fccf8f9b85eb4e6edac0d6e6305cc33c04d5cbc8",
+   "verts": 146,
+   "polygons": 160,
+   "triangles": 288,
+   "ngons": 128,
+   "maxPolySides": 4,
+   "materials": [
+    "MARS_TONGUE_MAT.002"
+   ],
+   "shapeKeys": [
+    {
+     "name": "tongue_up",
+     "moves": true,
+     "maxTravelMM": 3.0465
+    },
+    {
+     "name": "tongue_out",
+     "moves": true,
+     "maxTravelMM": 8.8624
+    }
+   ],
+   "vertexGroups": [
+    {
+     "name": "jaw",
+     "verts": 146
+    }
+   ],
+   "smoothFaces": 0,
+   "hasCustomNormals": false,
+   "hasUV": true,
+   "boundsMM": {
+    "min": [
+     -22.678,
+     -113.461,
+     51.419
+    ],
+    "max": [
+     10.556,
+     -75.796,
+     62.497
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_rigged.blend",
+     "object": "MARS_TONGUE"
+    }
+   ],
+   "glb": "assets/parts/54b9ce10f9c9.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 22588,
+   "glbSha256": "c57d91e9115ac2ea232be4775a38ee6ffb0e7d9e8cc287dd99547e9b1b2d4545"
+  },
+  {
+   "part": "d5fdb743342d",
+   "npz": "assets/parts/d5fdb743342d.npz",
+   "npzBytes": 2259,
+   "npzSha256": "c6b9dd0393ee61ba8032f069fd476ca90037d39ccfc9c3e5c1e91366d016ec35",
+   "verts": 80,
+   "polygons": 60,
+   "triangles": 120,
+   "ngons": 60,
+   "maxPolySides": 4,
+   "materials": [
+    "MARS_TEETH_MAT.002"
+   ],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "jaw",
+     "verts": 80
+    }
+   ],
+   "smoothFaces": 0,
+   "hasCustomNormals": false,
+   "hasUV": false,
+   "boundsMM": {
+    "min": [
+     -31.684,
+     -105.685,
+     59.451
+    ],
+    "max": [
+     19.562,
+     -94.319,
+     64.408
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_rigged.blend",
+     "object": "MARS_TEETH_LOWER"
+    }
+   ],
+   "glb": "assets/parts/d5fdb743342d.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 7684,
+   "glbSha256": "49fc3ee54ae702d0ee9443ee70dbc515c13bdb58c0250785c6fcf6b8b6e08ee5"
+  },
+  {
+   "part": "2b3cbf3c111d",
+   "npz": "assets/parts/2b3cbf3c111d.npz",
+   "npzBytes": 2257,
+   "npzSha256": "e0c04d09b72c10a299581bddd354aa89a6037a3f7b41db214cd921b3e8196fe8",
+   "verts": 80,
+   "polygons": 60,
+   "triangles": 120,
+   "ngons": 60,
+   "maxPolySides": 4,
+   "materials": [
+    "MARS_TEETH_MAT.002"
+   ],
+   "shapeKeys": [],
+   "vertexGroups": [
+    {
+     "name": "head",
+     "verts": 80
+    }
+   ],
+   "smoothFaces": 0,
+   "hasCustomNormals": false,
+   "hasUV": false,
+   "boundsMM": {
+    "min": [
+     -31.839,
+     -105.674,
+     59.602
+    ],
+    "max": [
+     19.717,
+     -93.614,
+     64.99
+    ]
+   },
+   "appearsIn": [
+    {
+     "blend": "assets/rigs/MARS_rigged.blend",
+     "object": "MARS_TEETH_UPPER"
+    }
+   ],
+   "glb": "assets/parts/2b3cbf3c111d.glb",
+   "glbCarriesShapeKeys": false,
+   "glbBytes": 7684,
+   "glbSha256": "eb59a2bbc72396d5b8ef1e80c6edcf556c4b4c22d7b5eac8b117f6fe5065b07f"
+  }
+ ],
+ "sources": [
+  {
+   "blend": "assets/rigs/MARS_FACE.blend",
+   "sha256": "b8038dfe23ca0b3affeb5a3638022dfb45882d123ff788cfe745ed0f3f7ecfda",
+   "bytes": 14386157,
+   "whatItIs": "CANONICAL face rig. 89 FACS shape keys, the carved oral cavity, the split lip seam, the recessed sock, the gum line. The mouth gate scores 7 of 8 on this.",
+   "meshObjects": 7,
+   "armatures": [
+    "MARS_RIG"
+   ],
+   "parts": [
+    {
+     "object": "MARS_EYE_L",
+     "part": "c47f3c44d3e1",
+     "deduped": false
+    },
+    {
+     "object": "MARS_EYE_R",
+     "part": "a93e50e9a4ab",
+     "deduped": false
+    },
+    {
+     "object": "MARS_MESH",
+     "part": "2fd22a600bb3",
+     "deduped": false
+    },
+    {
+     "object": "MARS_MOUTH_SOCK",
+     "part": "0c2663971a1a",
+     "deduped": false
+    },
+    {
+     "object": "MARS_TEETH_LOWER",
+     "part": "a2ed63395404",
+     "deduped": false
+    },
+    {
+     "object": "MARS_TEETH_UPPER",
+     "part": "525775573db7",
+     "deduped": false
+    },
+    {
+     "object": "MARS_TONGUE",
+     "part": "8e2eaaa242a0",
+     "deduped": false
+    }
+   ]
+  },
+  {
+   "blend": "assets/rigs/MARS_ORAL.blend",
+   "sha256": "41036605d2ed595ef4868d6b1f7620ca1457f3b92017a00a4708e84f1fe445df",
+   "bytes": 5032009,
+   "whatItIs": "The known-good ORAL DONOR. docs/evidence/MARS_ORAL_KNOWN_GOOD_RECOVERY.json forbids recreating this from memory: teeth, gums, tongue, cavity, dental registration, collision and working motion all live here.",
+   "meshObjects": 1,
+   "armatures": [],
+   "parts": [
+    {
+     "object": "MARS_MESH",
+     "part": "1ad450c3f61d",
+     "deduped": false
+    }
+   ]
+  },
+  {
+   "blend": "assets/rigs/MARS_rigged.blend",
+   "sha256": "9fa2f7e2029814402e1c75c7f632020d70f47438f42ce4109437f5404a69c628",
+   "bytes": 13951949,
+   "whatItIs": "The earlier whole-head rig, before the face-specific work was split out.",
+   "meshObjects": 8,
+   "armatures": [
+    "MARS_RIG"
+   ],
+   "parts": [
+    {
+     "object": "MARS_APERTURE_CUTTER",
+     "part": "b5d8b6d6aacc",
+     "deduped": false
+    },
+    {
+     "object": "MARS_CAVITY",
+     "part": "a9807c6ad5ff",
+     "deduped": false
+    },
+    {
+     "object": "MARS_MESH",
+     "part": "a924a26bbbd3",
+     "deduped": false
+    },
+    {
+     "object": "MARS_TEETH_LOWER",
+     "part": "d5fdb743342d",
+     "deduped": false
+    },
+    {
+     "object": "MARS_TEETH_LOWER_GUM",
+     "part": "f0b182e0bc3b",
+     "deduped": false
+    },
+    {
+     "object": "MARS_TEETH_UPPER",
+     "part": "2b3cbf3c111d",
+     "deduped": false
+    },
+    {
+     "object": "MARS_TEETH_UPPER_GUM",
+     "part": "3464e2cfab7e",
+     "deduped": false
+    },
+    {
+     "object": "MARS_TONGUE",
+     "part": "54b9ce10f9c9",
+     "deduped": false
+    }
+   ]
+  },
+  {
+   "blend": "assets/variants/MARS_FACE_CONTOUR_DEPTH_CANDIDATE.blend",
+   "sha256": "b1cb89363c3f3e85e9819cb7a2ae21e360af9b58936786b83ed1603f24a3a284",
+   "bytes": 32230701,
+   "whatItIs": "The SHEARED-CARVE candidate: each cutter ring carries his inner-lip contour's own 11.5 mm depth sweep instead of a constant y. Corner skin loss 44 of 483 cells -> 4 of 483, and the 4 that remain are at the CENTRE where he says the opening belongs.",
+   "meshObjects": 5,
+   "armatures": [
+    "MARS_RIG"
+   ],
+   "parts": [
+    {
+     "object": "MARS_MESH",
+     "part": "44c105d4b96c",
+     "deduped": false
+    },
+    {
+     "object": "MARS_MOUTH_SOCK",
+     "part": "3df168be1d5c",
+     "deduped": false
+    },
+    {
+     "object": "MARS_TEETH_LOWER",
+     "part": "a2ed63395404",
+     "deduped": true
+    },
+    {
+     "object": "MARS_TEETH_UPPER",
+     "part": "525775573db7",
+     "deduped": true
+    },
+    {
+     "object": "MARS_TONGUE",
+     "part": "8e2eaaa242a0",
+     "deduped": true
+    }
+   ]
+  },
+  {
+   "blend": "assets/variants/MARS_FACE_REMESHED_DISTORTED.blend",
+   "sha256": "802b23321e5df2e349dcc5b652a48e0ec29e22b296326bc857541dfdc6ffd4f2",
+   "bytes": 20045334,
+   "whatItIs": "FAILED REPAIR, KEPT AS A LOOK: hard crystalline shatter. Physical gates were all green (0.000000 mm drift, 89 of 89 keys) and the pixels were destroyed, because shading was never carried. Full FACS rig, deforms normally.",
+   "meshObjects": 7,
+   "armatures": [
+    "MARS_RIG"
+   ],
+   "parts": [
+    {
+     "object": "MARS_EYE_L",
+     "part": "c47f3c44d3e1",
+     "deduped": true
+    },
+    {
+     "object": "MARS_EYE_R",
+     "part": "a93e50e9a4ab",
+     "deduped": true
+    },
+    {
+     "object": "MARS_MESH",
+     "part": "d3b8ae116fd4",
+     "deduped": false
+    },
+    {
+     "object": "MARS_MOUTH_SOCK",
+     "part": "9fcf7146d646",
+     "deduped": false
+    },
+    {
+     "object": "MARS_TEETH_LOWER",
+     "part": "a2ed63395404",
+     "deduped": true
+    },
+    {
+     "object": "MARS_TEETH_UPPER",
+     "part": "525775573db7",
+     "deduped": true
+    },
+    {
+     "object": "MARS_TONGUE",
+     "part": "8e2eaaa242a0",
+     "deduped": true
+    }
+   ]
+  },
+  {
+   "blend": "assets/variants/MARS_FACE_REMESHED_D_DISTORTED.blend",
+   "sha256": "8466499f9881063c5fb3479598934cdb5b193064465f36024d4098067b6619cf",
+   "bytes": 19992286,
+   "whatItIs": "FAILED REPAIR, KEPT AS A LOOK: scorched dense triangulation -- the owner read it as third-degree burns. Full FACS rig, deforms normally.",
+   "meshObjects": 7,
+   "armatures": [
+    "MARS_RIG"
+   ],
+   "parts": [
+    {
+     "object": "MARS_EYE_L",
+     "part": "c47f3c44d3e1",
+     "deduped": true
+    },
+    {
+     "object": "MARS_EYE_R",
+     "part": "a93e50e9a4ab",
+     "deduped": true
+    },
+    {
+     "object": "MARS_MESH",
+     "part": "1b5714042f49",
+     "deduped": false
+    },
+    {
+     "object": "MARS_MOUTH_SOCK",
+     "part": "9fcf7146d646",
+     "deduped": true
+    },
+    {
+     "object": "MARS_TEETH_LOWER",
+     "part": "a2ed63395404",
+     "deduped": true
+    },
+    {
+     "object": "MARS_TEETH_UPPER",
+     "part": "525775573db7",
+     "deduped": true
+    },
+    {
+     "object": "MARS_TONGUE",
+     "part": "8e2eaaa242a0",
+     "deduped": true
+    }
+   ]
+  },
+  {
+   "blend": "assets/variants/MARS_FACE_socktrim_WRONG_TARGET.blend",
+   "sha256": "6d8dcc1b5a3a115888e9e86fcec57f30340a612a789cd869e9a94e9f01bfb3d2",
+   "bytes": 14381546,
+   "whatItIs": "The sock trim that targeted the wrong thing. Owner: it was not the sock, it was skin vertices stretched by their weights. Kept as the receipt.",
+   "meshObjects": 7,
+   "armatures": [
+    "MARS_RIG"
+   ],
+   "parts": [
+    {
+     "object": "MARS_EYE_L",
+     "part": "c47f3c44d3e1",
+     "deduped": true
+    },
+    {
+     "object": "MARS_EYE_R",
+     "part": "a93e50e9a4ab",
+     "deduped": true
+    },
+    {
+     "object": "MARS_MESH",
+     "part": "eadf29dcc351",
+     "deduped": false
+    },
+    {
+     "object": "MARS_MOUTH_SOCK",
+     "part": "af80460a6fc9",
+     "deduped": false
+    },
+    {
+     "object": "MARS_TEETH_LOWER",
+     "part": "a2ed63395404",
+     "deduped": true
+    },
+    {
+     "object": "MARS_TEETH_UPPER",
+     "part": "525775573db7",
+     "deduped": true
+    },
+    {
+     "object": "MARS_TONGUE",
+     "part": "8f3a65087d88",
+     "deduped": false
+    }
+   ]
+  }
+ ]
+}

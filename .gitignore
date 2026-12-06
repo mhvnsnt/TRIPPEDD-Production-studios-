@@ -37,7 +37,7 @@ public/contact/
 !assets/source_models/*.obj
 public/model_views/
 
-renders/
+renders/*
 vendor/blender
 !assets/rigs/*.blend
 !assets/rigs/*.glb
@@ -101,4 +101,3 @@ docs/evidence/perform/_frames/
 # It is 4 KB of measured evidence (his lip/eye/jaw contours and the mouth frame).
 # OWNER LAW #6 #4: an ignore rule that hides production input is a production outage.
 !renders/_rig_measure/
-!renders/_rig_measure/**

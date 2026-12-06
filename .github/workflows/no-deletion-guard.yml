@@ -7,7 +7,12 @@ permissions:
   pull-requests: read
 jobs:
   guard:
-    runs-on: ubuntu-latest
+    # CI cascade (Dec 5, 2026): runs on the Oracle self-hosted runner.
+    # The runner is NOT registered yet — register it first with
+    # lanes/active-a/runner-trippedd.sh (needs a registration token minted at
+    # https://github.com/mhvnsnt/TRIPPEDD-Production-studios-/settings/actions/runners).
+    # Until then this job queues; the flip is ready the moment it registers.
+    runs-on: [self-hosted, trippedd]
     steps:
       - uses: actions/checkout@v4
         with:

@@ -26,6 +26,31 @@ for f in range(N):
     i=int((f/FPS-v['start_s'])*sr);seg=x[max(0,i):max(0,i)+spf] if i>=0 else np.zeros(1)
     env.append(np.sqrt((seg**2).mean()) if len(seg) else 0)
 env=np.array(env);env=env/(env.max() or 1)
+def mouth_frame(M,f):
+    """Jaw flap from the voice envelope: closed = the painted mouth; louder = kit ooh/open/yell on the inpainted jaw.
+    The cigarette rides the lower lip so it never vanishes between syllables."""
+    e=max(env[max(0,f-1)],env[f])          # hold a shape for at least 2 frames (cutout timing)
+    shape=None
+    for th,name in M['levels']:
+        if e>=th: shape=name
+    if shape is None: return L(M['closed'])
+    im=L(M['base']).copy();mo=L(f"{M['dir']}/mouth_{shape}.png");cx,cy=M['centre']
+    im.alpha_composite(mo,(int(cx-mo.width/2),int(cy-mo.height/2+mo.height*0.25)))
+    cg=L(M['cig']);drop=int(mo.height*0.45);im.alpha_composite(cg,(M['cig_at'][0]+mo.width//4,M['cig_at'][1]+drop))
+    return im
+def smear(im):
+    """Preston Blair smear: one frame stretched along the swing and dragged (multiple offset ghosts)."""
+    st=im.resize((int(im.width*1.35),im.height),Image.BICUBIC);out=Image.new('RGBA',(st.width+40,st.height))
+    a=np.array(st).astype(float);acc=np.zeros((st.height,st.width+40,4))
+    for k,o in enumerate(range(0,40,5)): acc[:,o:o+st.width]+=a*(0.35 if k else 1.0)
+    acc=np.clip(acc/ (1+0.35*7)*1.6,0,255);acc[...,3]=np.clip(acc[...,3]*1.2,0,255)
+    return Image.fromarray(acc.astype(np.uint8))
+def lerp_path(P,f):
+    f=f-(f-P[0][0])%2                       # on twos
+    for a,b in zip(P,P[1:]):
+        if a[0]<=f<=b[0]:
+            u=(f-a[0])/max(1,b[0]-a[0]);return [a[i]+(b[i]-a[i])*u for i in (1,2,3)]
+    return P[-1][1:]
 def place(c,im,x,y,scale=1,rot=0,pivot=None):
     if scale!=1: im=im.resize((max(1,int(im.width*scale)),max(1,int(im.height*scale))),Image.LANCZOS)
     if rot:
@@ -47,6 +72,8 @@ def frame(f):
         if t.get('flip'): im=im.transpose(Image.FLIP_LEFT_RIGHT)
         if 'stretch' in t: im=im.resize(tuple(t['stretch']))
         if t.get('fit')=='cover': im=im.resize((W,H))
+        if 'mouth' in t: im=mouth_frame(t['mouth'],f)
+        if f in t.get('smear_frames',[]): im=smear(im)
         if 'head_patch_from' in t:
             im=im.copy();hp=L(t['head_patch_from']).crop(t['head_patch_box']);im.alpha_composite(hp,tuple(t['head_patch_box'][:2]))
         x,y,s,r=t.get('x',0),t.get('y',0),t.get('scale',1),0
@@ -56,6 +83,8 @@ def frame(f):
             r=t['wobble_deg']*env[f]*(1 if (f//3)%2 else -1); y-=int(10*env[f])
         if 'rot_keys' in t: r=key(t['rot_keys'],f); x+=key(t['lunge_dx'],f)
         if 'hit_at' in t and f>=t['hit_at']: x+=t['knockback_dx'];r=t['knockback_rot']
+        if 'path' in t and f>=t['path'][0][0]:
+            dx,dy,dr=lerp_path(t['path'],f);x+=dx;y+=dy;r+=dr
         if s!=1 and 'push_in' in t: x-= (im.width*s-im.width*t['scale'])/2
         place(c,im,x-(im.width*s/2 if t['id']=='dangly_head' else 0),y-(im.height*s/2 if t['id']=='dangly_head' else 0),s,r,t.get('pivot'))
     return c.convert('RGB')

@@ -4,11 +4,11 @@
  "width": 1280,
  "height": 720,
  "duration_frames": 360,
- "edit_rules": "Edit THIS file in place. Every layer is a separate mask-cut PNG; change x/y/scale/rot/frames here and re-run render.py. Never re-generate the pieces.",
+ "edit_rules": "Edit THIS file in place. Every layer is a separate mask-cut PNG; change x/y/scale/rot/frames here and re-run render.py. Never re-generate the pieces. Derived pieces (jaw split, cigarette, kit mouths, dino head/torso) come from build_pieces.py; edit that, never redraw by hand. Run gate.py before claiming done.",
  "frame_types": {
   "FACE": "Dangly close-up telling the story. Head wobbles on voice (SP Canadian nod). Frames 0-215.",
   "BEER_HOLD": "Amos Jr. rest pose: body_full (folded arm holding the BEER can in front of the torso). No punch arm. Frames 216-247 and 281-311.",
-  "PUNCH": "Amos Jr. punch: torso_no_arm + head patch from body_full + arm_punch (fist + can) at the viewer-left shoulder, aimed at the dino head. Frames 248-280.",
+  "PUNCH": "Amos Jr. punch: torso_no_arm + head patch from body_full + arm_punch (fist + can) at the viewer-left shoulder, aimed at the dino head. Frames 248-280. Anticipation 248-249 (arm wound back), smear 250, contact 251-252; second wind-up 262-264, smear 265, contact 266 pops the dino head (arc 266-300).",
   "END": "End card. Frames 312-359."
  },
  "tracks": {
@@ -31,15 +31,43 @@
      0,
      215
     ],
-    "x": 700,
-    "y": 300,
+    "x": 860,
+    "y": 470,
     "scale": 2.2,
     "wobble_on": "voice_dangly",
-    "wobble_deg": 6,
+    "wobble_deg": 4,
     "push_in": [
      1.0,
      1.12
-    ]
+    ],
+    "mouth": {
+     "closed": "layers/dangly/oldhead_head.png",
+     "base": "layers/dangly/oldhead_mouthless.png",
+     "dir": "layers/dangly",
+     "cig": "layers/dangly/cigarette.png",
+     "cig_at": [
+      98,
+      137
+     ],
+     "centre": [
+      95,
+      141
+     ],
+     "levels": [
+      [
+       0.2,
+       "ooh"
+      ],
+      [
+       0.42,
+       "open"
+      ],
+      [
+       0.78,
+       "yell"
+      ]
+     ]
+    }
    },
    {
     "id": "bg_sky",
@@ -100,18 +128,70 @@
     ]
    },
    {
-    "id": "dino_body",
-    "src": "layers/dino/dino_full.png",
+    "id": "dino_torso",
+    "src": "layers/dino/dino_body.png",
     "frames": [
      216,
      311
     ],
-    "x": 330,
+    "x": 260,
     "y": 380,
     "scale": 1.4,
     "hit_at": 252,
     "knockback_dx": -60,
     "knockback_rot": 25
+   },
+   {
+    "id": "dino_head",
+    "src": "layers/dino/dino_head.png",
+    "frames": [
+     216,
+     311
+    ],
+    "x": 260,
+    "y": 380,
+    "scale": 1.4,
+    "hit_at": 252,
+    "knockback_dx": -60,
+    "knockback_rot": 25,
+    "path": [
+     [
+      266,
+      0,
+      0,
+      0
+     ],
+     [
+      270,
+      -60,
+      -150,
+      90
+     ],
+     [
+      276,
+      -170,
+      -250,
+      250
+     ],
+     [
+      284,
+      -300,
+      -230,
+      430
+     ],
+     [
+      292,
+      -420,
+      -60,
+      610
+     ],
+     [
+      300,
+      -520,
+      400,
+      760
+     ]
+    ]
    },
    {
     "id": "amos_legs",
@@ -173,19 +253,30 @@
     "y": 345,
     "scale": 1.0,
     "rot_keys": {
-     "248": 25,
-     "252": 12,
-     "262": 12,
+     "248": 42,
+     "250": 24,
+     "251": 12,
+     "262": 34,
+     "264": 42,
+     "265": 20,
      "266": 4,
      "280": 20
     },
     "lunge_dx": {
-     "248": 0,
-     "252": -40,
+     "248": 28,
+     "250": -10,
+     "251": -40,
+     "262": 12,
+     "264": 24,
+     "265": -20,
      "266": -40,
      "280": 0
     },
-    "flip": true
+    "flip": true,
+    "smear_frames": [
+     250,
+     265
+    ]
    },
    {
     "id": "end_card",

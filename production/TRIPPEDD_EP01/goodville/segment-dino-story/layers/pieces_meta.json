@@ -1,0 +1,28 @@
+{
+ "cigarette_at": [
+  98,
+  137
+ ],
+ "mouth_centre": [
+  95,
+  141
+ ],
+ "mouths": {
+  "ooh": [
+   16,
+   13
+  ],
+  "open": [
+   41,
+   29
+  ],
+  "yell": [
+   35,
+   19
+  ]
+ },
+ "dino": {
+  "neck_y": 118,
+  "pad_left": 50
+ }
+}

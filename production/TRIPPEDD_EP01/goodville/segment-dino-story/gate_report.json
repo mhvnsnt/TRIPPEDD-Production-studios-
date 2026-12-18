@@ -1,0 +1,120 @@
+{
+ "pass": true,
+ "checks": [
+  {
+   "check": "no placeholder voice",
+   "status": "PASS",
+   "detail": "voice: audio/dangly_A_drunk_s16.wav"
+  },
+  {
+   "check": "voice not silent (voice_dangly)",
+   "status": "PASS",
+   "detail": "peak 32767, 6.88s"
+  },
+  {
+   "check": "cutout alpha (dangly_head)",
+   "status": "PASS",
+   "detail": "opaque fill 0.69, opaque bbox edge 0.12"
+  },
+  {
+   "check": "cutout alpha (dino_torso)",
+   "status": "PASS",
+   "detail": "opaque fill 0.36, opaque bbox edge 0.17"
+  },
+  {
+   "check": "cutout alpha (dino_head)",
+   "status": "PASS",
+   "detail": "opaque fill 0.75, opaque bbox edge 0.21"
+  },
+  {
+   "check": "cutout alpha (amos_legs)",
+   "status": "PASS",
+   "detail": "opaque fill 0.68, opaque bbox edge 0.15"
+  },
+  {
+   "check": "cutout alpha (amos_rest)",
+   "status": "PASS",
+   "detail": "opaque fill 0.70, opaque bbox edge 0.03"
+  },
+  {
+   "check": "cutout alpha (amos_punch_torso)",
+   "status": "PASS",
+   "detail": "opaque fill 0.70, opaque bbox edge 0.07"
+  },
+  {
+   "check": "cutout alpha (amos_punch_arm)",
+   "status": "PASS",
+   "detail": "opaque fill 0.64, opaque bbox edge 0.05"
+  },
+  {
+   "check": "one arm state per frame",
+   "status": "PASS",
+   "detail": "0 doubled frames"
+  },
+  {
+   "check": "every frame covered",
+   "status": "PASS",
+   "detail": "0 empty frames"
+  },
+  {
+   "check": "lip flap wired",
+   "status": "PASS",
+   "detail": [
+    [
+     0.2,
+     "ooh"
+    ],
+    [
+     0.42,
+     "open"
+    ],
+    [
+     0.78,
+     "yell"
+    ]
+   ]
+  },
+  {
+   "check": "punch anticipation",
+   "status": "PASS",
+   "detail": "wind-up 42 deg -> contact 12 deg"
+  },
+  {
+   "check": "punch smear",
+   "status": "PASS",
+   "detail": [
+    250,
+    265
+   ]
+  },
+  {
+   "check": "dino head detaches",
+   "status": "PASS",
+   "detail": "dino_head path keys"
+  },
+  {
+   "check": "render length",
+   "status": "PASS",
+   "detail": "15.000s"
+  },
+  {
+   "check": "render has audio",
+   "status": "PASS",
+   "detail": [
+    "video",
+    "audio"
+   ]
+  },
+  {
+   "check": "render newer than timeline",
+   "status": "PASS",
+   "detail": "ok"
+  },
+  {
+   "check": "proof sheet current",
+   "status": "PASS",
+   "detail": "proof_contact_sheet.png"
+  }
+ ],
+ "render_sha256": "e4390e3fb87447d42616fec639e865681f5f0e5ddbbc2caa5eaf614fb4b8d5c9"
+}

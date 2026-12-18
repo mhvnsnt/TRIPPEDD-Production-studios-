@@ -1,0 +1,126 @@
+{
+ "pass": true,
+ "episode_integrated_lufs_unmastered": -18.6,
+ "checks": [
+  {
+   "check": "opens on a network ID",
+   "pass": true,
+   "detail": "ID"
+  },
+  {
+   "check": "ends on terminal tag then network outro",
+   "pass": true,
+   "detail": "['TAG', 'ID']"
+  },
+  {
+   "check": "at least 3 break pods",
+   "pass": true,
+   "detail": "[1, 2, 3]"
+  },
+  {
+   "check": "pod 1: out-bump, 1+ promos, return bump",
+   "pass": true,
+   "detail": "['BUMP_OUT', 'PROMO', 'PROMO', 'BUMP_IN']"
+  },
+  {
+   "check": "pod 1: 30-75 s",
+   "pass": true,
+   "detail": "46.10s"
+  },
+  {
+   "check": "pod 2: out-bump, 1+ promos, return bump",
+   "pass": true,
+   "detail": "['BUMP_OUT', 'PROMO', 'PROMO', 'BUMP_IN']"
+  },
+  {
+   "check": "pod 2: 30-75 s",
+   "pass": true,
+   "detail": "43.80s"
+  },
+  {
+   "check": "pod 3: out-bump, 1+ promos, return bump",
+   "pass": true,
+   "detail": "['BUMP_OUT', 'PROMO', 'PROMO', 'PROMO', 'BUMP_IN']"
+  },
+  {
+   "check": "pod 3: 30-75 s",
+   "pass": true,
+   "detail": "61.00s"
+  },
+  {
+   "check": "no promo airs twice",
+   "pass": true,
+   "detail": "['cape-jones-immortal-qombat', 'wizard-gang', 'damn-shits-wild', 'god-molecule', 'goodville', 'in-the-bushes', 'smoke-and-mirrors', 'the-bastard']"
+  },
+  {
+   "check": "every unit source exists",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "every unit source is in the repo",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "every promo passed its own gate",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "no forbidden name in the clock",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "acts + removed old pod cover the whole episode, no gaps/overlaps",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "every act at least 120 s",
+   "pass": true,
+   "detail": "[205.5, 504.9, 240.0, 293.8]"
+  },
+  {
+   "check": "render exists",
+   "pass": true,
+   "detail": "/home/user/trippedd-production-studios-/production/TRIPPEDD_EP01/broadcast/out/EP01-THE-WALK-broadcast-854x480.mp4"
+  },
+  {
+   "check": "render length = sum of units",
+   "pass": true,
+   "detail": "1421.86 vs 1421.84"
+  },
+  {
+   "check": "no episode content lost",
+   "pass": true,
+   "detail": "1244.34 vs 1244.34"
+  },
+  {
+   "check": "A/V in sync (< 0.1 s)",
+   "pass": true,
+   "detail": "v 1421.836 a 1421.857"
+  },
+  {
+   "check": "no black gap over 1.5 s",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "check": "render is the one the report describes (sha256)",
+   "pass": true,
+   "detail": "out/EP01-THE-WALK-broadcast-854x480.mp4"
+  },
+  {
+   "check": "render built from this clock and builder (sha256)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "every unit built from its current source file (sha256)",
+   "pass": true,
+   "detail": "[]"
+  }
+ ]
+}

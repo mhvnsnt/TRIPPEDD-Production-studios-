@@ -1,0 +1,7 @@
+{
+ "spec": "production/TRIPPEDD_EP01/breaks/promos/in-the-bushes.json",
+ "spec_sha256": "61c806021704a043f3a193df79b482b85197326324c35674de2bfbdf9d66f615",
+ "builder_sha256": "1a6c01340e134e4ff9ab2466ef201f68002cfb13c7b79b0e41c1767197065f9c",
+ "render_sha256": "0a5fff86721856c1f767f45be1291ef1e25dc584a9303bdf675d660d8719b9b1",
+ "sheet_sha256": "b1297766302725bb1220ae7e5894af0d4ad54561fdbf62864f90a745c81868b8"
+}

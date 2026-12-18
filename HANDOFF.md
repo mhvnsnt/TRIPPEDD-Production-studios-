@@ -84,3 +84,22 @@ Tools/accounts registry: docs/higgsfield-anime-pipeline/TOOLS_AND_ACCOUNTS.md in
 Seven promos (Wizard Gang, Damn Shit's Wild, Cape Jones / Immortal Qombat in the Concrete Dragon slot, God Molecule,
 Smoke & Mirrors, In the Bushes, The Bastard). Read `PROMO-STANDARD.md` for the laws and honest state of each.
 Next: place them into the EP01 break clock with out-bump/return cards; Cape+Pantera in one shot once Cape's fight rig exists.
+
+## 2026-12-18 (evening): break clock + In the Bushes found
+**Owner's standing rule, 17:10 UTC:** document everything every turn (his words and ours verbatim, every
+step, tool and % progress) and merge cleanly to main so any agent can resume. Verbatim log:
+`docs/production-conversations/2026/2026-12/2026-12-14-finish-the-walk.md`.
+
+- **Broadcast version of EP01:** `production/TRIPPEDD_EP01/broadcast/` (read its README). `python3 build_broadcast.py`
+  then `python3 gate_broadcast.py` (must say GATE PASS). 23:38 with network ID, 4 acts, 3 pods, Bastard tag, ID.
+- **In the Bushes:** Tynesha's (author `teezzyyp`, *inferred* to be her) opening pipeline lived only on branch
+  `in-bushes-opening-assets`; it is now on main under `show/in-the-bushes/`. One indent fix let it render:
+  `production/IN_THE_BUSHES/EP01/segments/in-the-bushes-ep01-origin-opening-v2.mp4` (37 s, no audio).
+  Her own validators still fail (v4 sequence id mismatch; pose interpolation test) — fix them, don't weaken them.
+  Her CI workflow is parked as `show/in-the-bushes/tools/in-the-bushes-render.workflow.yml.txt` until they pass.
+- **Gates use sha256, not mtimes.** Every promo has `out/<id>-promo.build.json`; rebuild a promo after touching its
+  spec or `build_promo.py`, then rebuild the broadcast (its report hashes every unit source).
+- **Next, in order:** Cape 2D (world) → flies into TV → 3D vs Pantera, with a full-skeleton cloth-cape fight rig;
+  Smoke & Mirrors and God Molecule real-time atmosphere footage (no HUD); fresh Bastard cuts from repo art; trip
+  effects; Cape inserts in transitions; Joe motion; network ID + Block Burner/font ads; colour/sound/master tooling
+  wired but not run. Smoke & Mirrors *game* work lives in the owner's smoke-and-mirrors channel, not here.

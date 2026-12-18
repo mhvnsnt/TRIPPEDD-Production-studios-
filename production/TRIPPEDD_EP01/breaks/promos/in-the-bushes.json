@@ -4,20 +4,52 @@
  "title": "IN THE BUSHES",
  "tag": "SOMETHING IS IN THERE. IT'S BUSCH.",
  "card_s": 3,
- "law": "keep it handmade: the owner's own drawings, held on twos, no polish",
+ "law": "lead with the rendered origin opening (Tynesha's pipeline, owner's characters), then the owner's own drawings, held on twos",
  "shots": [
   {
-   "img": "docs/series/in-the-bushes/character-art/busch concept.png",
+   "src": "production/IN_THE_BUSHES/EP01/segments/in-the-bushes-ep01-origin-opening-v2.mp4",
+   "t": 0.4,
    "d": 2.2,
-   "zoom": [
+   "push": [
     1.0,
-    1.35
-   ],
-   "focus": [
-    0.5,
-    0.62
-   ],
-   "bg": "white"
+    1.08
+   ]
+  },
+  {
+   "src": "production/IN_THE_BUSHES/EP01/segments/in-the-bushes-ep01-origin-opening-v2.mp4",
+   "t": 12.7,
+   "d": 1.8,
+   "push": [
+    1.0,
+    1.06
+   ]
+  },
+  {
+   "src": "production/IN_THE_BUSHES/EP01/segments/in-the-bushes-ep01-origin-opening-v2.mp4",
+   "t": 22.6,
+   "d": 2.6,
+   "push": [
+    1.0,
+    1.15
+   ]
+  },
+  {
+   "src": "production/IN_THE_BUSHES/EP01/segments/in-the-bushes-ep01-origin-opening-v2.mp4",
+   "t": 26.8,
+   "d": 2.4,
+   "push": [
+    1.05,
+    1.2
+   ]
+  },
+  {
+   "src": "production/IN_THE_BUSHES/EP01/segments/in-the-bushes-ep01-origin-opening-v2.mp4",
+   "t": 31.9,
+   "d": 1.6,
+   "push": [
+    1.0,
+    1.14
+   ]
   },
   {
    "flip": [
@@ -28,31 +60,9 @@
     "docs/series/in-the-bushes/character-art/Screenshot_20260912-112349.png",
     "docs/series/in-the-bushes/character-art/Screenshot_20260912-112438.png"
    ],
-   "d": 2.6,
+   "d": 1.8,
    "hold": 4,
    "bg": "black"
-  },
-  {
-   "img": "docs/series/in-the-bushes/character-art/Mr tree concept.png",
-   "d": 2.0,
-   "zoom": [
-    1.0,
-    1.15
-   ],
-   "bg": "white"
-  },
-  {
-   "img": "docs/series/in-the-bushes/character-art/wanna be cool dad, Dad of deadpan kid.png",
-   "d": 2.2,
-   "zoom": [
-    1.0,
-    1.2
-   ],
-   "focus": [
-    0.5,
-    0.2
-   ],
-   "bg": "white"
   },
   {
    "img": "docs/series/in-the-bushes/character-art/busch concept.png",

@@ -1,0 +1,7 @@
+{
+ "spec": "production/TRIPPEDD_EP01/breaks/promos/the-bastard.json",
+ "spec_sha256": "a6046e1bc808fe311bb8b2b531a636243c43153ea128db329a6c5e85ce094e6b",
+ "builder_sha256": "1a6c01340e134e4ff9ab2466ef201f68002cfb13c7b79b0e41c1767197065f9c",
+ "render_sha256": "e8420fdc0d7e69fa62f07d0f34553bcd181eff50c5cd63b4abbc527479b52492",
+ "sheet_sha256": "d62b9f921d2f1f13e11bf50d927744d5fe9d1ce71d9ad7e2033531e80917b1e6"
+}

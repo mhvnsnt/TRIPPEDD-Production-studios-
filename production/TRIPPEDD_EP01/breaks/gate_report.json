@@ -40,7 +40,7 @@
    {
     "check": "length 12-20 s",
     "pass": true,
-    "detail": "18.80"
+    "detail": "19.30"
    },
    {
     "check": "1280x720 at 30 fps",
@@ -360,7 +360,7 @@
    {
     "check": "length 12-20 s",
     "pass": true,
-    "detail": "17.00"
+    "detail": "16.00"
    },
    {
     "check": "1280x720 at 30 fps",
@@ -375,12 +375,12 @@
    {
     "check": "loudness -24 LUFS +/-2 (ATSC A/85)",
     "pass": true,
-    "detail": "-24.0"
+    "detail": "-24.1"
    },
    {
     "check": "true peak <= -1 dBTP",
     "pass": true,
-    "detail": "-10.2"
+    "detail": "-11.9"
    },
    {
     "check": "nothing frozen over 1 s before the end card",

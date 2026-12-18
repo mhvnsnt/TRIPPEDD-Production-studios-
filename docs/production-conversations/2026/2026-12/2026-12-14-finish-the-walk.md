@@ -45,3 +45,15 @@
   - Concrete Dragon promo is replaced by Cape Jones going into Western Heart vs Pantera.
   - Clothed and Confused keeps its generated audio and is not re-voiced.
   - Color/sound/master tooling is wired now and run later.
+
+## Round 2026-12-18 (afternoon): the promos
+
+Owner, verbatim (16:25 UTC, relayed): "Yeah, promos. Goodville, the Goodville one. I need to see the Goodville one. We can make the Wizard Gang cut. It'd be awesome. The Damn Shit's Wild. I'd love to start getting on. The God Molecule one. That side in the conversation, it might be having stuff ready. In the bushes, we might have a cut ready for that in that repo and in that stuff. Smoke and Mirrors, easy cut to make. Easy ass cut to make. The Bastard, would love to get that shit started on and done some nice cuts of that. Get all this in the repo. Concrete Dragon, we could do that. But really, I want to put a Cape Jones and a Western Heart in place of Concrete Dragon. The mix of the Cape Jones going into the not Concrete Dragon, Cape Jones going into the Western Heart world and having his cut, you know, his episode against Pantera. If we can finish that up and make that the cut instead of Concrete Dragon for a promo."
+
+What was built (`production/TRIPPEDD_EP01/breaks/`):
+- `build_promo.py` (spec-driven cutter), `gate_promos.py` (15 checks, proven both ways), `PROMO-STANDARD.md`, `sources/SOURCES.md`, `CREDITS.md`.
+- Seven promos, all `GATE PASS`, 13.6 to 18.8 s, -24 LUFS: Wizard Gang, Damn Shit's Wild, Cape Jones / Immortal Qombat (the Concrete Dragon slot), God Molecule, Smoke & Mirrors, In the Bushes, The Bastard.
+- Searched for an existing In the Bushes cut: no repo named for it exists (repo list searched for "bush"); the main repo has art and a screenplay only. Built from his drawings.
+- The Bastard: the-bastard repo is docs only; Bannon-game videos are wrestling-ring proofs. No Bastard footage exists yet; the promo is a teaser built from the existing terminal-tag art.
+- Cape Jones: Pantera footage is real Western Heart game capture; Cape and Pantera never share a shot yet (Cape's 3D fight rig + moveset is still open in the cape-jones repo).
+- Mistakes caught by measuring: a Western Heart "fight cut" was frozen for 80 of 90 s (freezedetect); swapped for moving Pantera clips. Two In the Bushes drawings are JPEGs named .png; the builder now decodes stills by content.

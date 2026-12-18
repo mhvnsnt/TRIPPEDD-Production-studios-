@@ -1,0 +1,79 @@
+{
+ "id": "the-bastard",
+ "show": "The Bastard",
+ "title": "THE BASTARD",
+ "tag": "HE DOESN'T TALK. HE KEEPS MOVING.",
+ "card_s": 3,
+ "law": "if Bannon can say it without talking, he should: no dialogue, storm and silence",
+ "shots": [
+  {
+   "card": "",
+   "sub": "",
+   "d": 0.6
+  },
+  {
+   "img": "production/TRIPPEDD_EP01/breaks/sources/the-bastard/bannon-the-bastard-terminal.png",
+   "d": 1.8,
+   "zoom": [
+    2.6,
+    2.4
+   ],
+   "focus": [
+    0.78,
+    0.1
+   ],
+   "flash": true
+  },
+  {
+   "img": "production/TRIPPEDD_EP01/breaks/sources/the-bastard/bannon-the-bastard-terminal.png",
+   "d": 2.0,
+   "zoom": [
+    3.0,
+    2.6
+   ],
+   "focus": [
+    0.5,
+    0.25
+   ]
+  },
+  {
+   "img": "production/TRIPPEDD_EP01/breaks/sources/the-bastard/bannon-the-bastard-terminal.png",
+   "d": 1.6,
+   "zoom": [
+    2.6,
+    2.3
+   ],
+   "focus": [
+    0.3,
+    0.6
+   ],
+   "flash": true
+  },
+  {
+   "img": "production/TRIPPEDD_EP01/breaks/sources/the-bastard/bannon-the-bastard-terminal.png",
+   "d": 1.6,
+   "zoom": [
+    2.6,
+    2.3
+   ],
+   "focus": [
+    0.72,
+    0.62
+   ]
+  },
+  {
+   "img": "production/TRIPPEDD_EP01/breaks/sources/the-bastard/bannon-the-bastard-terminal.png",
+   "d": 3.0,
+   "zoom": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "flash": true
+  }
+ ],
+ "bed": "storm"
+}

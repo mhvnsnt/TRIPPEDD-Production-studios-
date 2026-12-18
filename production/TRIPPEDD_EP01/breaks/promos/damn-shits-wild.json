@@ -1,0 +1,89 @@
+{
+ "id": "damn-shits-wild",
+ "show": "Damn Shit's Wild",
+ "title": "DAMN SHIT'S WILD",
+ "tag": "HE SAID SIX WORDS. NOW HE'S A LEGEND.",
+ "card_s": 3,
+ "source_note": "storyboard animatic visuals only; its TEMP VO is never used",
+ "shots": [
+  {
+   "src": "production/DAMN_SHITS_WILD/EP01/animatic-temp.mp4",
+   "t": 0.5,
+   "d": 1.8,
+   "push": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "src": "production/DAMN_SHITS_WILD/EP01/animatic-temp.mp4",
+   "t": 8.5,
+   "d": 1.8,
+   "push": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "src": "production/DAMN_SHITS_WILD/EP01/animatic-temp.mp4",
+   "t": 20.5,
+   "d": 1.8,
+   "push": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "src": "production/DAMN_SHITS_WILD/EP01/animatic-temp.mp4",
+   "t": 34.0,
+   "d": 2.0,
+   "flash": true,
+   "push": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "src": "production/DAMN_SHITS_WILD/EP01/animatic-temp.mp4",
+   "t": 37.0,
+   "d": 1.6,
+   "push": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "src": "production/DAMN_SHITS_WILD/EP01/animatic-temp.mp4",
+   "t": 58.0,
+   "d": 2.0,
+   "push": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "src": "production/DAMN_SHITS_WILD/EP01/animatic-temp.mp4",
+   "t": 85.0,
+   "d": 1.6,
+   "push": [
+    1.0,
+    1.08
+   ]
+  },
+  {
+   "src": "production/DAMN_SHITS_WILD/EP01/animatic-temp.mp4",
+   "t": 89.0,
+   "d": 2.2,
+   "push": [
+    1.08,
+    1.0
+   ]
+  }
+ ],
+ "music": {
+  "src": "tools/music/ross-bugden/ross-bugden-black-heat.wav",
+  "t": 0,
+  "vol": 0.7
+ },
+ "credit": "Music: \"Black Heat\" by Ross Bugden, CC-BY 4.0 (tools/music/ross-bugden/MANIFEST.md)"
+}

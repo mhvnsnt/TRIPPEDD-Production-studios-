@@ -1,0 +1,53 @@
+{
+ "id": "god-molecule",
+ "show": "God Molecule",
+ "title": "GOD MOLECULE",
+ "tag": "THE ROOM IS WATCHING BACK.",
+ "card_s": 3,
+ "shots": [
+  {
+   "card": "",
+   "sub": "",
+   "d": 0.8
+  },
+  {
+   "src": "docs/evidence/perform/MARS_perform_FRONT.mp4",
+   "t": 0.0,
+   "d": 2.4,
+   "fit": "pad",
+   "bg": "0x4a4a55"
+  },
+  {
+   "src": "docs/evidence/perform/MARS_perform_THREEQ.mp4",
+   "t": 2.5,
+   "d": 1.8,
+   "flash": true,
+   "fit": "pad",
+   "bg": "0x4a4a55"
+  },
+  {
+   "src": "docs/evidence/perform/MARS_perform_SIDE.mp4",
+   "t": 4.0,
+   "d": 1.6,
+   "fit": "pad",
+   "bg": "0x4a4a55"
+  },
+  {
+   "src": "docs/evidence/perform/MARS_perform_FRONT.mp4",
+   "t": 4.5,
+   "d": 2.6,
+   "speed": 0.6,
+   "fit": "pad",
+   "bg": "0x4a4a55"
+  },
+  {
+   "src": "docs/evidence/perform/MARS_perform_FRONT.mp4",
+   "t": 1.0,
+   "d": 1.8,
+   "fit": "pad",
+   "bg": "0x4a4a55",
+   "flash": true
+  }
+ ],
+ "bed": "drone"
+}

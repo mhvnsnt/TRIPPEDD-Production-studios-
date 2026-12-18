@@ -78,3 +78,9 @@ TRIPPEDD EP01 finished and shipping, and the studio pipeline feeding Wizard Gang
 
 Tools/accounts registry: docs/higgsfield-anime-pipeline/TOOLS_AND_ACCOUNTS.md in show repos (Flow Pro primary incl. Marquise Whitaker Gmail Pro pool, Higgsfield free 10cr held). Anti-slop: locked model sheets, storyboard start/end frames, Frames-to-Video + Ingredients, one action per short shot, draft-select-retake, Grease Pencil cleanup, edit/sound/captions; never one-prompt text-to-video as finished shot.
 <!-- /STANDING-RULES-2026-12-16 -->
+
+## 2026-12-18: network promos (EP01 breaks)
+`production/TRIPPEDD_EP01/breaks/`: `python3 build_promo.py promos/*.json` then `python3 gate_promos.py` (must say GATE PASS).
+Seven promos (Wizard Gang, Damn Shit's Wild, Cape Jones / Immortal Qombat in the Concrete Dragon slot, God Molecule,
+Smoke & Mirrors, In the Bushes, The Bastard). Read `PROMO-STANDARD.md` for the laws and honest state of each.
+Next: place them into the EP01 break clock with out-bump/return cards; Cape+Pantera in one shot once Cape's fight rig exists.

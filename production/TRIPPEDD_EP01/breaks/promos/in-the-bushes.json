@@ -1,0 +1,77 @@
+{
+ "id": "in-the-bushes",
+ "show": "In the Bushes",
+ "title": "IN THE BUSHES",
+ "tag": "SOMETHING IS IN THERE. IT'S BUSCH.",
+ "card_s": 3,
+ "law": "keep it handmade: the owner's own drawings, held on twos, no polish",
+ "shots": [
+  {
+   "img": "docs/series/in-the-bushes/character-art/busch concept.png",
+   "d": 2.2,
+   "zoom": [
+    1.0,
+    1.35
+   ],
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "bg": "white"
+  },
+  {
+   "flip": [
+    "docs/series/in-the-bushes/character-art/Screenshot_20260912-105143.png",
+    "docs/series/in-the-bushes/character-art/Screenshot_20260912-111539.png",
+    "docs/series/in-the-bushes/character-art/Screenshot_20260912-112031.png",
+    "docs/series/in-the-bushes/character-art/Screenshot_20260912-112302.png",
+    "docs/series/in-the-bushes/character-art/Screenshot_20260912-112349.png",
+    "docs/series/in-the-bushes/character-art/Screenshot_20260912-112438.png"
+   ],
+   "d": 2.6,
+   "hold": 4,
+   "bg": "black"
+  },
+  {
+   "img": "docs/series/in-the-bushes/character-art/Mr tree concept.png",
+   "d": 2.0,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "bg": "white"
+  },
+  {
+   "img": "docs/series/in-the-bushes/character-art/wanna be cool dad, Dad of deadpan kid.png",
+   "d": 2.2,
+   "zoom": [
+    1.0,
+    1.2
+   ],
+   "focus": [
+    0.5,
+    0.2
+   ],
+   "bg": "white"
+  },
+  {
+   "img": "docs/series/in-the-bushes/character-art/busch concept.png",
+   "d": 1.6,
+   "zoom": [
+    1.45,
+    1.75
+   ],
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "bg": "white",
+   "flash": true
+  }
+ ],
+ "music": {
+  "src": "tools/music/open-goldberg-variations/ogv-variatio-01.mp3",
+  "t": 0,
+  "vol": 0.8
+ }
+}

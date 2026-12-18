@@ -1,0 +1,77 @@
+{
+ "id": "smoke-and-mirrors",
+ "show": "Smoke & Mirrors",
+ "title": "SMOKE & MIRRORS",
+ "tag": "NO VOICES. NO MAP. KEEP WALKING.",
+ "card_s": 3,
+ "law": "voiceless, first person only, dark; the show itself carries no text or HUD (the end card is network packaging)",
+ "shots": [
+  {
+   "img": "production/TRIPPEDD_EP01/breaks/sources/smoke-and-mirrors/cropped/03-amber-runs-into-cold-depth.png",
+   "d": 2.4,
+   "zoom": [
+    1.0,
+    1.25
+   ]
+  },
+  {
+   "img": "production/TRIPPEDD_EP01/breaks/sources/smoke-and-mirrors/cropped/01-blue-corridor-amber-flanks.png",
+   "d": 2.2,
+   "zoom": [
+    1.0,
+    1.22
+   ]
+  },
+  {
+   "img": "production/TRIPPEDD_EP01/breaks/sources/smoke-and-mirrors/cropped/04-cold-volume-warm-shaft.png",
+   "d": 2.0,
+   "zoom": [
+    1.05,
+    1.25
+   ],
+   "focus": [
+    0.6,
+    0.4
+   ]
+  },
+  {
+   "img": "production/TRIPPEDD_EP01/breaks/sources/smoke-and-mirrors/cropped/05-lattice-split-temperature.png",
+   "d": 1.8,
+   "zoom": [
+    1.0,
+    1.2
+   ]
+  },
+  {
+   "img": "production/TRIPPEDD_EP01/breaks/sources/smoke-and-mirrors/cropped/02-chrome-rings-dual-temperature.png",
+   "d": 1.6,
+   "zoom": [
+    1.1,
+    1.3
+   ],
+   "flash": true
+  },
+  {
+   "img": "production/TRIPPEDD_EP01/breaks/sources/smoke-and-mirrors/cropped/06-threshold-scale-figure.png",
+   "d": 2.4,
+   "zoom": [
+    2.1,
+    2.5
+   ],
+   "focus": [
+    0.5,
+    0.62
+   ]
+  },
+  {
+   "img": "production/TRIPPEDD_EP01/breaks/sources/smoke-and-mirrors/cropped/07-PRIMARY-TARGET-chrome-cluster-amber-blade.png",
+   "d": 1.6,
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "flash": true
+  }
+ ],
+ "bed": "drone"
+}

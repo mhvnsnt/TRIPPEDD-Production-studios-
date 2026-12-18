@@ -1,0 +1,562 @@
+{
+ "cape-jones-immortal-qombat": {
+  "pass": true,
+  "checks": [
+   {
+    "check": "every source is in the repo",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "sources live in our repos, not /tmp or scratch",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "no forbidden name on screen",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "no TEMP / TTS / placeholder audio",
+    "pass": true,
+    "detail": "production/TRIPPEDD_EP01/breaks/sources/cape-jones/dance-scene-V1-EN-FINAL-20261101.mp4"
+   },
+   {
+    "check": "CC-BY music carries its credit",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "has an audio bed",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "render newer than spec and builder",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "length 12-20 s",
+    "pass": true,
+    "detail": "18.80"
+   },
+   {
+    "check": "1280x720 at 30 fps",
+    "pass": true,
+    "detail": "1280,720,30/1"
+   },
+   {
+    "check": "has audio",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "loudness -24 LUFS +/-2 (ATSC A/85)",
+    "pass": true,
+    "detail": "-24.2"
+   },
+   {
+    "check": "true peak <= -1 dBTP",
+    "pass": true,
+    "detail": "-11.2"
+   },
+   {
+    "check": "nothing frozen over 1 s before the end card",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "ends on the black network card",
+    "pass": true,
+    "detail": "24.8923"
+   },
+   {
+    "check": "proof sheet newer than render",
+    "pass": true,
+    "detail": ""
+   }
+  ]
+ },
+ "damn-shits-wild": {
+  "pass": true,
+  "checks": [
+   {
+    "check": "every source is in the repo",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "sources live in our repos, not /tmp or scratch",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "no forbidden name on screen",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "no TEMP / TTS / placeholder audio",
+    "pass": true,
+    "detail": "tools/music/ross-bugden/ross-bugden-black-heat.wav"
+   },
+   {
+    "check": "CC-BY music carries its credit",
+    "pass": true,
+    "detail": "Music: \"Black Heat\" by Ross Bugden, CC-BY 4.0 (tools/music/ross-bugden/MANIFEST.md)"
+   },
+   {
+    "check": "has an audio bed",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "render newer than spec and builder",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "length 12-20 s",
+    "pass": true,
+    "detail": "17.80"
+   },
+   {
+    "check": "1280x720 at 30 fps",
+    "pass": true,
+    "detail": "1280,720,30/1"
+   },
+   {
+    "check": "has audio",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "loudness -24 LUFS +/-2 (ATSC A/85)",
+    "pass": true,
+    "detail": "-23.6"
+   },
+   {
+    "check": "true peak <= -1 dBTP",
+    "pass": true,
+    "detail": "-6.8"
+   },
+   {
+    "check": "nothing frozen over 1 s before the end card",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "ends on the black network card",
+    "pass": true,
+    "detail": "27.6424"
+   },
+   {
+    "check": "proof sheet newer than render",
+    "pass": true,
+    "detail": ""
+   }
+  ]
+ },
+ "god-molecule": {
+  "pass": true,
+  "checks": [
+   {
+    "check": "every source is in the repo",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "sources live in our repos, not /tmp or scratch",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "no forbidden name on screen",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "no TEMP / TTS / placeholder audio",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "CC-BY music carries its credit",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "has an audio bed",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "render newer than spec and builder",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "length 12-20 s",
+    "pass": true,
+    "detail": "14.00"
+   },
+   {
+    "check": "1280x720 at 30 fps",
+    "pass": true,
+    "detail": "1280,720,30/1"
+   },
+   {
+    "check": "has audio",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "loudness -24 LUFS +/-2 (ATSC A/85)",
+    "pass": true,
+    "detail": "-23.8"
+   },
+   {
+    "check": "true peak <= -1 dBTP",
+    "pass": true,
+    "detail": "-10.2"
+   },
+   {
+    "check": "nothing frozen over 1 s before the end card",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "ends on the black network card",
+    "pass": true,
+    "detail": "25.6641"
+   },
+   {
+    "check": "proof sheet newer than render",
+    "pass": true,
+    "detail": ""
+   }
+  ]
+ },
+ "in-the-bushes": {
+  "pass": true,
+  "checks": [
+   {
+    "check": "every source is in the repo",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "sources live in our repos, not /tmp or scratch",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "no forbidden name on screen",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "no TEMP / TTS / placeholder audio",
+    "pass": true,
+    "detail": "tools/music/open-goldberg-variations/ogv-variatio-01.mp3"
+   },
+   {
+    "check": "CC-BY music carries its credit",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "has an audio bed",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "render newer than spec and builder",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "length 12-20 s",
+    "pass": true,
+    "detail": "13.60"
+   },
+   {
+    "check": "1280x720 at 30 fps",
+    "pass": true,
+    "detail": "1280,720,30/1"
+   },
+   {
+    "check": "has audio",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "loudness -24 LUFS +/-2 (ATSC A/85)",
+    "pass": true,
+    "detail": "-24.8"
+   },
+   {
+    "check": "true peak <= -1 dBTP",
+    "pass": true,
+    "detail": "-10.8"
+   },
+   {
+    "check": "nothing frozen over 1 s before the end card",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "ends on the black network card",
+    "pass": true,
+    "detail": "25.8129"
+   },
+   {
+    "check": "proof sheet newer than render",
+    "pass": true,
+    "detail": ""
+   }
+  ]
+ },
+ "smoke-and-mirrors": {
+  "pass": true,
+  "checks": [
+   {
+    "check": "every source is in the repo",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "sources live in our repos, not /tmp or scratch",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "no forbidden name on screen",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "no TEMP / TTS / placeholder audio",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "CC-BY music carries its credit",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "has an audio bed",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "render newer than spec and builder",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "length 12-20 s",
+    "pass": true,
+    "detail": "17.00"
+   },
+   {
+    "check": "1280x720 at 30 fps",
+    "pass": true,
+    "detail": "1280,720,30/1"
+   },
+   {
+    "check": "has audio",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "loudness -24 LUFS +/-2 (ATSC A/85)",
+    "pass": true,
+    "detail": "-24.0"
+   },
+   {
+    "check": "true peak <= -1 dBTP",
+    "pass": true,
+    "detail": "-11.9"
+   },
+   {
+    "check": "nothing frozen over 1 s before the end card",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "ends on the black network card",
+    "pass": true,
+    "detail": "27.8331"
+   },
+   {
+    "check": "proof sheet newer than render",
+    "pass": true,
+    "detail": ""
+   }
+  ]
+ },
+ "the-bastard": {
+  "pass": true,
+  "checks": [
+   {
+    "check": "every source is in the repo",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "sources live in our repos, not /tmp or scratch",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "no forbidden name on screen",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "no TEMP / TTS / placeholder audio",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "CC-BY music carries its credit",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "has an audio bed",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "render newer than spec and builder",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "length 12-20 s",
+    "pass": true,
+    "detail": "13.60"
+   },
+   {
+    "check": "1280x720 at 30 fps",
+    "pass": true,
+    "detail": "1280,720,30/1"
+   },
+   {
+    "check": "has audio",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "loudness -24 LUFS +/-2 (ATSC A/85)",
+    "pass": true,
+    "detail": "-25.6"
+   },
+   {
+    "check": "true peak <= -1 dBTP",
+    "pass": true,
+    "detail": "-4.3"
+   },
+   {
+    "check": "nothing frozen over 1 s before the end card",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "ends on the black network card",
+    "pass": true,
+    "detail": "25.4325"
+   },
+   {
+    "check": "proof sheet newer than render",
+    "pass": true,
+    "detail": ""
+   }
+  ]
+ },
+ "wizard-gang": {
+  "pass": true,
+  "checks": [
+   {
+    "check": "every source is in the repo",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "sources live in our repos, not /tmp or scratch",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "no forbidden name on screen",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "no TEMP / TTS / placeholder audio",
+    "pass": true,
+    "detail": "production/WIZARD_GANG_EP01/audio/kiko-pier-song-full-instrumental-v2-MASTERED.wav"
+   },
+   {
+    "check": "CC-BY music carries its credit",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "has an audio bed",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "render newer than spec and builder",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "length 12-20 s",
+    "pass": true,
+    "detail": "16.30"
+   },
+   {
+    "check": "1280x720 at 30 fps",
+    "pass": true,
+    "detail": "1280,720,30/1"
+   },
+   {
+    "check": "has audio",
+    "pass": true,
+    "detail": ""
+   },
+   {
+    "check": "loudness -24 LUFS +/-2 (ATSC A/85)",
+    "pass": true,
+    "detail": "-23.2"
+   },
+   {
+    "check": "true peak <= -1 dBTP",
+    "pass": true,
+    "detail": "-11.8"
+   },
+   {
+    "check": "nothing frozen over 1 s before the end card",
+    "pass": true,
+    "detail": "[]"
+   },
+   {
+    "check": "ends on the black network card",
+    "pass": true,
+    "detail": "25.1253"
+   },
+   {
+    "check": "proof sheet newer than render",
+    "pass": true,
+    "detail": ""
+   }
+  ]
+ }
+}

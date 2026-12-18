@@ -26,20 +26,20 @@ sc.render.engine = "BLENDER_EEVEE"
 sc.render.resolution_x, sc.render.resolution_y, sc.render.fps = W, H, FPS
 sc.frame_start, sc.frame_end = 1, int(round(SECS * FPS))
 e = sc.eevee
-e.taa_render_samples = 24
+e.taa_render_samples = opt("--samples", 10)
 e.use_ssr = True; e.use_ssr_refraction = True; e.ssr_quality = 1.0; e.ssr_thickness = 0.5
 e.use_bloom = True; e.bloom_intensity = 0.06; e.bloom_threshold = 0.9
 e.use_gtao = True; e.gtao_distance = 1.5
 e.use_soft_shadows = True; e.shadow_cube_size = "1024"; e.shadow_cascade_size = "2048"
-e.volumetric_start, e.volumetric_end = 0.1, 60; e.volumetric_tile_size = "4"
-e.volumetric_samples = 64; e.use_volumetric_lights = True; e.use_volumetric_shadows = True
+e.volumetric_start, e.volumetric_end = 0.1, 60; e.volumetric_tile_size = "8"
+e.volumetric_samples = 32; e.use_volumetric_lights = True; e.use_volumetric_shadows = True
 sc.view_settings.view_transform = "Filmic"; sc.view_settings.look = "High Contrast"
 sc.render.image_settings.file_format = "PNG"
 sc.render.filepath = os.path.join(OUT, f"{SHOT}_####")
 
 world = bpy.data.worlds.new("w"); sc.world = world; world.use_nodes = True
 wn = world.node_tree.nodes; wn["Background"].inputs[0].default_value = (0.002, 0.003, 0.006, 1); wn["Background"].inputs[1].default_value = 1
-vol = wn.new("ShaderNodeVolumePrincipled"); vol.inputs["Density"].default_value = 0.035
+vol = wn.new("ShaderNodeVolumePrincipled"); vol.inputs["Density"].default_value = opt("--fog", 0.035)  # mirrors reads better at ~0.012: the default haze buried its reflections
 vol.inputs["Anisotropy"].default_value = 0.55
 world.node_tree.links.new(vol.outputs[0], wn["World Output"].inputs["Volume"])
 
@@ -182,5 +182,6 @@ elif SHOT == "threshold":
     walk((0, 1.0, 1.62), (0, 14.6, 1.62), (0, 19, 1.4), (0, 22, 1.45))
 
 bpy.ops.scene.light_cache_bake()
+sc.frame_start = opt("--start", 1)   # resume a shot whose render was cut off part way
 bpy.ops.render.render(animation=True)
 print("RENDERED", SHOT, N, "frames ->", OUT)

@@ -33,9 +33,9 @@
     "detail": ""
    },
    {
-    "check": "render newer than spec and builder",
+    "check": "render built from this spec and builder (sha256)",
     "pass": true,
-    "detail": ""
+    "detail": "/home/user/trippedd-production-studios-/production/TRIPPEDD_EP01/breaks/out/cape-jones-immortal-qombat-promo.build.json"
    },
    {
     "check": "length 12-20 s",
@@ -73,7 +73,7 @@
     "detail": "24.8923"
    },
    {
-    "check": "proof sheet newer than render",
+    "check": "proof sheet is the one made from this render (sha256)",
     "pass": true,
     "detail": ""
    }
@@ -113,9 +113,9 @@
     "detail": ""
    },
    {
-    "check": "render newer than spec and builder",
+    "check": "render built from this spec and builder (sha256)",
     "pass": true,
-    "detail": ""
+    "detail": "/home/user/trippedd-production-studios-/production/TRIPPEDD_EP01/breaks/out/damn-shits-wild-promo.build.json"
    },
    {
     "check": "length 12-20 s",
@@ -153,7 +153,7 @@
     "detail": "27.6424"
    },
    {
-    "check": "proof sheet newer than render",
+    "check": "proof sheet is the one made from this render (sha256)",
     "pass": true,
     "detail": ""
    }
@@ -193,9 +193,9 @@
     "detail": ""
    },
    {
-    "check": "render newer than spec and builder",
+    "check": "render built from this spec and builder (sha256)",
     "pass": true,
-    "detail": ""
+    "detail": "/home/user/trippedd-production-studios-/production/TRIPPEDD_EP01/breaks/out/god-molecule-promo.build.json"
    },
    {
     "check": "length 12-20 s",
@@ -220,7 +220,7 @@
    {
     "check": "true peak <= -1 dBTP",
     "pass": true,
-    "detail": "-10.2"
+    "detail": "-11.9"
    },
    {
     "check": "nothing frozen over 1 s before the end card",
@@ -233,7 +233,7 @@
     "detail": "25.6641"
    },
    {
-    "check": "proof sheet newer than render",
+    "check": "proof sheet is the one made from this render (sha256)",
     "pass": true,
     "detail": ""
    }
@@ -273,14 +273,14 @@
     "detail": ""
    },
    {
-    "check": "render newer than spec and builder",
+    "check": "render built from this spec and builder (sha256)",
     "pass": true,
-    "detail": ""
+    "detail": "/home/user/trippedd-production-studios-/production/TRIPPEDD_EP01/breaks/out/in-the-bushes-promo.build.json"
    },
    {
     "check": "length 12-20 s",
     "pass": true,
-    "detail": "13.60"
+    "detail": "17.00"
    },
    {
     "check": "1280x720 at 30 fps",
@@ -295,7 +295,7 @@
    {
     "check": "loudness -24 LUFS +/-2 (ATSC A/85)",
     "pass": true,
-    "detail": "-24.8"
+    "detail": "-24.3"
    },
    {
     "check": "true peak <= -1 dBTP",
@@ -313,7 +313,7 @@
     "detail": "25.8129"
    },
    {
-    "check": "proof sheet newer than render",
+    "check": "proof sheet is the one made from this render (sha256)",
     "pass": true,
     "detail": ""
    }
@@ -353,9 +353,9 @@
     "detail": ""
    },
    {
-    "check": "render newer than spec and builder",
+    "check": "render built from this spec and builder (sha256)",
     "pass": true,
-    "detail": ""
+    "detail": "/home/user/trippedd-production-studios-/production/TRIPPEDD_EP01/breaks/out/smoke-and-mirrors-promo.build.json"
    },
    {
     "check": "length 12-20 s",
@@ -380,7 +380,7 @@
    {
     "check": "true peak <= -1 dBTP",
     "pass": true,
-    "detail": "-11.9"
+    "detail": "-10.2"
    },
    {
     "check": "nothing frozen over 1 s before the end card",
@@ -393,7 +393,7 @@
     "detail": "27.8331"
    },
    {
-    "check": "proof sheet newer than render",
+    "check": "proof sheet is the one made from this render (sha256)",
     "pass": true,
     "detail": ""
    }
@@ -433,9 +433,9 @@
     "detail": ""
    },
    {
-    "check": "render newer than spec and builder",
+    "check": "render built from this spec and builder (sha256)",
     "pass": true,
-    "detail": ""
+    "detail": "/home/user/trippedd-production-studios-/production/TRIPPEDD_EP01/breaks/out/the-bastard-promo.build.json"
    },
    {
     "check": "length 12-20 s",
@@ -455,12 +455,12 @@
    {
     "check": "loudness -24 LUFS +/-2 (ATSC A/85)",
     "pass": true,
-    "detail": "-25.6"
+    "detail": "-25.5"
    },
    {
     "check": "true peak <= -1 dBTP",
     "pass": true,
-    "detail": "-4.3"
+    "detail": "-2.1"
    },
    {
     "check": "nothing frozen over 1 s before the end card",
@@ -473,7 +473,7 @@
     "detail": "25.4325"
    },
    {
-    "check": "proof sheet newer than render",
+    "check": "proof sheet is the one made from this render (sha256)",
     "pass": true,
     "detail": ""
    }
@@ -513,9 +513,9 @@
     "detail": ""
    },
    {
-    "check": "render newer than spec and builder",
+    "check": "render built from this spec and builder (sha256)",
     "pass": true,
-    "detail": ""
+    "detail": "/home/user/trippedd-production-studios-/production/TRIPPEDD_EP01/breaks/out/wizard-gang-promo.build.json"
    },
    {
     "check": "length 12-20 s",
@@ -553,7 +553,7 @@
     "detail": "25.1253"
    },
    {
-    "check": "proof sheet newer than render",
+    "check": "proof sheet is the one made from this render (sha256)",
     "pass": true,
     "detail": ""
    }

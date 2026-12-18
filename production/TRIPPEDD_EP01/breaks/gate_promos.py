@@ -1,7 +1,7 @@
 """Promo gate. Every promo spec in promos/ must pass every check, or this exits 1.
    python3 gate_promos.py [promos/x.json ...]      -> gate_report.json, CREDITS.md
 Raising the bar only ever ADDS checks here (PROMO-STANDARD.md)."""
-import json,os,re,subprocess,sys,glob
+import json,os,re,subprocess,sys,glob,hashlib
 HERE=os.path.dirname(os.path.abspath(__file__));ROOT=os.path.abspath(os.path.join(HERE,'../../..'))
 FORBIDDEN=['western heart','alisa','tekken','concrete dragon']   # owner: never on screen; Concrete Dragon slot went to Cape Jones
 BAD_AUDIO=re.compile(r'temp|espeak|placeholder|scratch|tts',re.I)
@@ -23,7 +23,9 @@ def gate(spec):
     ck('CC-BY music carries its credit',not CC_BY.search(m) or 'credit' in S,S.get('credit',''))
     ck('has an audio bed',bool(m) or S.get('bed') in ('storm','drone'))
     if not os.path.exists(out): ck('render exists',False,out);return S,R
-    ck('render newer than spec and builder',os.path.getmtime(out)>=max(os.path.getmtime(spec),os.path.getmtime(f'{HERE}/build_promo.py')))
+    H=lambda f:hashlib.sha256(open(f,'rb').read()).hexdigest()
+    rec=out.replace('.mp4','.build.json');B=json.load(open(rec)) if os.path.exists(rec) else {}
+    ck('render built from this spec and builder (sha256)',B.get('spec_sha256')==H(spec) and B.get('builder_sha256')==H(f'{HERE}/build_promo.py') and B.get('render_sha256')==H(out),rec)
     dur=float(probe(out,'-show_entries','format=duration'));ck('length 12-20 s',12<=dur<=20,f'{dur:.2f}')
     v=probe(out,'-select_streams','v','-show_entries','stream=width,height,r_frame_rate');ck('1280x720 at 30 fps',v=='1280,720,30/1',v)
     ck('has audio',probe(out,'-select_streams','a','-show_entries','stream=codec_name')=='aac')
@@ -36,7 +38,7 @@ def gate(spec):
     ck('nothing frozen over 1 s before the end card',not early,early)
     lum=subprocess.run(['ffmpeg','-ss',f'{dur-card/2:.2f}','-i',out,'-frames:v','1','-vf','signalstats,metadata=print:key=lavfi.signalstats.YAVG','-f','null','-'],capture_output=True,text=True).stderr
     ya=float(re.findall(r'YAVG=([\d.]+)',lum)[-1]);ck('ends on the black network card',ya<40,ya)
-    ck('proof sheet newer than render',os.path.exists(sheet) and os.path.getmtime(sheet)>=os.path.getmtime(out))
+    ck('proof sheet is the one made from this render (sha256)',os.path.exists(sheet) and B.get('sheet_sha256')==H(sheet))
     return S,R
 if __name__=='__main__':
     specs=sys.argv[1:] or sorted(glob.glob(f'{HERE}/promos/*.json'));rep={};fails=0;credits=[]

@@ -1,0 +1,7 @@
+{
+ "spec": "production/TRIPPEDD_EP01/breaks/promos/damn-shits-wild.json",
+ "spec_sha256": "51b69c749f4107ce37c6f921b6a56aae9336d056f9aae42c27af9cd6c0d9aa77",
+ "builder_sha256": "1a6c01340e134e4ff9ab2466ef201f68002cfb13c7b79b0e41c1767197065f9c",
+ "render_sha256": "3a1669ff5b79d660a561811a3036f73a7b14d415fad19dea60ed7ab5b4bac8ee",
+ "sheet_sha256": "08fab3319de8e159cd48db9d859488ef34e997cb0c143255e3d391aced4c6c81"
+}

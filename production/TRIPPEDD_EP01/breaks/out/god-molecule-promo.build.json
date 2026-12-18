@@ -1,0 +1,7 @@
+{
+ "spec": "production/TRIPPEDD_EP01/breaks/promos/god-molecule.json",
+ "spec_sha256": "ac1344648ca9d40a12544274915d679d99637d5100aca64804d094b11ac9de3d",
+ "builder_sha256": "1a6c01340e134e4ff9ab2466ef201f68002cfb13c7b79b0e41c1767197065f9c",
+ "render_sha256": "e47adef08c362458fb1c822033eefdc54864ba75753c31a2e59c4c4e2f2e609e",
+ "sheet_sha256": "a21f980e1920119fcffed607468d3b504915d11539377180eecae6db7e123679"
+}

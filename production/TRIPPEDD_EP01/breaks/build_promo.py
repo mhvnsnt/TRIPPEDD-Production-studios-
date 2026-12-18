@@ -95,6 +95,10 @@ def build(spec_path):
         f=f'{tmp}/f{i:02d}.png';ff('-ss',f'{t:.3f}','-i',out,'-frames:v','1','-vf','scale=320:180',f);tmpf.append(f)
     cols=min(len(tmpf),6);ff(*sum((['-i',f] for f in tmpf),[]),'-filter_complex',
        ''.join(f'[{i}:v]' for i in range(len(tmpf)))+f"xstack=inputs={len(tmpf)}:layout="+'|'.join(f'{(i%cols)*320}_{(i//cols)*180}' for i in range(len(tmpf)))+f":fill=black",sheet)
-    print('ok',os.path.relpath(out,ROOT),f'{total:.1f}s',hashlib.sha256(open(out,'rb').read()).hexdigest()[:12])
+    SHA=lambda f:hashlib.sha256(open(f,'rb').read()).hexdigest()
+    # provenance record: the gate checks these hashes, not file times (git checkout rewrites mtimes)
+    json.dump({'spec':os.path.relpath(os.path.abspath(spec_path),ROOT),'spec_sha256':SHA(spec_path),'builder_sha256':SHA(__file__),
+               'render_sha256':SHA(out),'sheet_sha256':SHA(sheet)},open(out.replace('.mp4','.build.json'),'w'),indent=1)
+    print('ok',os.path.relpath(out,ROOT),f'{total:.1f}s',SHA(out)[:12])
 if __name__=='__main__':
     for p in sys.argv[1:]: build(p)

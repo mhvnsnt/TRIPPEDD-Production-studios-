@@ -35,3 +35,7 @@ Sources: git history of `production/TRIPPEDD_EP01/goodville/` (60+ commits from 
 4. **Dino head detach:** cut `dino_full.png` into a head and a body at the neck, then key the head arc on frames 266–300.
 5. **Amos punch polish:** add a 2-frame anticipation (wind-up) before frame 248 and a smear frame at 251. Follow Preston Blair's punch timing and the "Action analysis" breakdowns in `mhvnsnt/animation-research-library`.
 6. Run `render.py`. Check frames 30/120/230/252/270/330 on the contact sheet and edges on a checkerboard. Then the owner signs off. **Done = rendered mp4 + proof frames, nothing less.**
+
+
+## Update 2026-12-18: steps 2-6 done in place
+Lip flap (jaw split, kit mouths on the voice envelope), dino head detach with arc, Amos punch anticipation and smear, render, proof sheet and checkerboard edge check are all done inside `segment-dino-story/`. Nothing was regenerated. `gate.py` now enforces all of it (see GOODVILLE-STANDARD.md). Step 1 (voice take) defaults to `dangly_range_A_drunk`. Step 3 (old-head body redraw) is not needed for the head-and-shoulders FACE shot.

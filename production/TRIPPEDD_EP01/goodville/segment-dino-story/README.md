@@ -33,8 +33,15 @@ Only one arm state is ever on screen, so the beer-hold arm and the punch arm nev
 - `proof_BEFORE_old_punch_frames.png`: the old smart_frames_fixed f0250 and dino_punch_final. Look for the hard torso cut, the ghost face and the smears.
 - `proof_punch_attached.png`: the punch arm attached at the shoulder.
 
+## Round 2026-12-18 (finished per the postmortem, edited in place)
+- **Lip flap:** `build_pieces.py` splits the jaw. It inpaints the painted mouth and cigarette off `oldhead_head.png` and lifts the cigarette into its own piece. Then the voice envelope picks closed (his own painted mouth), ooh, open or yell (kit `old-head/mouth_*`, scaled to this head). The cigarette rides the lower lip, so it never blinks out.
+- **Dangly framing:** his jacket now runs off the bottom of frame. Before, it ended mid-frame on a hard edge.
+- **Dino:** the tail was floating loose. It is now attached behind his back. The head is cut at the neck: the first punch (252) knocks him back, and the second (266) pops the head off in an arc that ends off screen by 300.
+- **Punch:** wind-up 248-249, a smear on 250 and contact 251-252. The second wind-up runs 262-264, with a smear on 265 and contact on 266.
+- **Gate:** `gate.py` must print `GATE PASS` before anyone says this segment is done. It fails on a placeholder voice, rectangle crops, doubled arm states, a missing lip flap, a missing anticipation or smear, a missing head pop, a stale render or a stale proof sheet. It was checked both ways: a regressed copy of the timeline fails 5 checks.
+- Proof: `proof_contact_sheet.png` (frames 30-330) and `proof_checkerboard_edges.png` (every piece on a checkerboard).
+
 ## Known gaps (honest)
-- No lip flap yet. The kit has `old-head/mouth_*`, but the head is one piece. The next step is a jaw split on `oldhead_head.png`.
-- The voice line text in `dangly_range_A_drunk.wav` was not machine-verified. Transcription failed on this box, so the owner needs to confirm it's the dino-story read.
-- The old-head BODY source is a ghost image, so only the head is used. It needs a redraw from the key art.
-- The dino is the flat scene piece. Its head does not detach yet.
+- The voice take is `dangly_range_A_drunk`, used as the default. It is still not machine-transcribed.
+- The old-head BODY is still not used (its source is a ghost image). The FACE shot is head-and-shoulders only, which fits the shot.
+- The inpainted jaw has a faint dark smudge where the cigarette crossed the jacket edge. You only see it while the mouth is open, under the cigarette.

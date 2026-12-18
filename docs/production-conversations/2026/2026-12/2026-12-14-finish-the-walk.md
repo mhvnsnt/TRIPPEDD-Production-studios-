@@ -112,3 +112,16 @@ Owner's 16:23 and 16:25 messages are above. Everything else said in the channel 
 | trip effects | 0 | whole pass |
 | post (color/sound/master) | 30 | tooling wired, not run |
 | whole episode | ~72 | |
+
+## Round 2026-12-18 (night): Cape's TV portal, S&M real-time promo
+
+### Step log (tools in brackets)
+
+1. **Cape TV portal, 2D half.** `production/TRIPPEDD_EP01/breaks/cape-portal/portal_2d.py` assembles Cape from his sliced 2D rig in the enforced layer order (cape-jones `production/2d-parking-lot/clean-rig-cut/render_clean_rig_cut.py:figure()`), in his canonical 2D main room. He watches the TV, crouches, springs, flies into the CRT, which blooms white. 96 frames, 24 fps. [python3, PIL, numpy, ffmpeg]
+2. **Cape TV portal, 3D half, IN ENGINE.** `cape-portal/capture_wh_fight.mjs`: the Western Heart game served locally (`python3 -m http.server 8811` on a blobless sparse checkout: game, shared, packages, moveset-library, arenas, stages, roster/cyborg-x, roster/pantera), driven by headless Chrome (chrome-for-testing headless shell, `--use-gl=angle --use-angle=gl` under xvfb = Mesa llvmpipe; SwiftShader also works but slower). Method copied from the WH repo's own `docs/proof/2026-11-18/pantera-100/pantera-proof10.e2e.mjs`: `__startFight('cyborgx','pantera')`, game paused, `_update(1/60)` hand-stepped, frames read off the renderer canvas (so no HUD). Pantera's AI left on; Cape's strings pressed. 144 frames, ~3.4 s per frame. Fighter ids: Cape = `cyborgx` (model `roster/cyborg-x/attires/attire1/model-rigged.glb`, cape-jones attire1).
+   - **Checked against the standard, honestly:** Cape fights for real (blast, kick, Pantera knocked down and back up), but in the engine his body stays upright and his cape is one stiff slab skinned to the torso. That does NOT meet "full skeleton, natural full-body motion, real cloth cape". Next: Blender lane on the same model (`model-rigged-refit.glb`, 50-bone Mixamo-named skeleton, carries a CMU boxing action) with the cape separated and simulated as cloth, Pantera (`pantera.glb`, 49-bone, same naming) in the same shot.
+3. **Transformation cut:** `sources/cape-jones/portal/cape_tv_portal_transform.mp4` (10 s) = 2D portal → white CRT bloom → RGB-split + white fade into the in-engine fight. Also `cape_portal_2d.mp4` and `cape_vs_pantera_ingame.mp4`.
+4. **Cape Jones / Immortal Qombat promo rebuilt** around the transformation. Gate 15/15.
+5. **Smoke & Mirrors real-time:** all five EEVEE shots finished (`realtime/smoke_and_mirrors_eevee.py`; rings resumed with `--start 73` after the 30-minute background limit killed the first run; mirrors re-rendered at `--fog 0.012`). Encoded to `sources/smoke-and-mirrors/realtime/sm_rt_*.mp4`. Promo rebuilt: corridor, lattice, mirrors, rings, threshold, then the chrome-cluster key art. Gate 15/15.
+6. **God Molecule real-time:** void and door shots finished, Kevin at 37/84 when the cloud machine restarted; resumes next.
+7. **Session cut:** an API error stopped the turn at 18:46 UTC and the machine restarted; nothing on disk was lost. Broadcast render (275 MB) is still over GitHub's 100 MB cap, so it is NOT committed; it gets rebuilt with the smaller encoder after the last promo changes.

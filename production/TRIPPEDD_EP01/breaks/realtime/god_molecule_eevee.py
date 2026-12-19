@@ -197,5 +197,6 @@ if ONLY:
         sc.render.filepath = os.path.join(OUT, "%s_%04d.png" % (SHOT, f)); bpy.ops.render.render(write_still=True)
     print("RENDERED stills", SHOT, ONLY[0])
 else:
+    sc.frame_start = int(opt("--start", 1))  # resume a shot cut off part-way
     bpy.ops.render.render(animation=True)
     print("RENDERED", SHOT, N, "frames ->", OUT)

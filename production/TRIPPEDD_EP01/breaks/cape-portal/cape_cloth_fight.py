@@ -120,13 +120,23 @@ for o in (carm, parm): o.rotation_mode = 'XYZ'
 def side(arm):
     b = arm.data.bones['LeftArm']; return (arm.matrix_world @ b.tail_local - arm.matrix_world @ b.head_local).x
 if (side(parm) > 0) != (side(carm) > 0): parm.rotation_euler.z += math.pi
+body_p = [o for o in pobjs if o.type == 'MESH']
 bpy.context.view_layer.update()
 hc = (carm.matrix_world @ carm.data.bones['Head'].head_local).z; hp = (parm.matrix_world @ parm.data.bones['Head'].head_local).z
 kscale = hp / hc; OFF = opt('--offset', 24)
 order = [b.name for b in parm.data.bones if b.name in carm.data.bones]
 for pb in parm.pose.bones: pb.rotation_mode = 'QUATERNION'
+own = {a.name.split('_')[0]: a for a in bpy.data.actions if a.name.endswith('_' + parm.name)}
+USE_OWN = all(k in own for k in ('idle', 'medium', 'heavy', 'hit'))
+if USE_OWN:   # the game's own Pantera fight clips: play them in order on his own rig (no retarget)
+    order = []
+    parm.animation_data_create(); tr = parm.animation_data.nla_tracks.new(); t = 1
+    for k in opt('--pseq', 'idle,block,hit,medium,heavy,light,idle,idle').split(','):
+        a = own[k]; st = tr.strips.new(k, int(t), a); st.extrapolation = 'HOLD_FORWARD' if k == 'idle' else 'NOTHING'
+        t = st.frame_end + 1
+    log('pantera plays his own clips', list(own), 'until frame', t)
 hips_rest_c = carm.matrix_world @ carm.data.bones['Hips'].head_local; hips_rest_p = parm.matrix_world @ parm.data.bones['Hips'].head_local
-for f in range(1, NF + 1):
+for f in (range(1, NF + 1) if not USE_OWN else []):
     sc.frame_set(((f + OFF - 1) % NF) + 1)   # source frame, cyclic
     srcw = {n: (carm.matrix_world @ carm.pose.bones[n].matrix) for n in order}
     sc.frame_set(f)

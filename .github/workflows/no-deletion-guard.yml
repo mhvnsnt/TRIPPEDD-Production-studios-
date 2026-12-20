@@ -12,7 +12,7 @@ jobs:
     # lanes/active-a/runner-trippedd.sh (needs a registration token minted at
     # https://github.com/mhvnsnt/TRIPPEDD-Production-studios-/settings/actions/runners).
     # Until then this job queues; the flip is ready the moment it registers.
-    runs-on: [self-hosted, trippedd]
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
